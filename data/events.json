@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T00:04+01:00",
+  "updatedAt": "2026-12-02T00:04+01:00",
   "events": [
     {
       "id": "g-1a05749f727dd5d2-1",
@@ -1609,6 +1609,22 @@
         "subject": "[BEST International] [Call][IE][Branding SIM] We are looking for Hosts for Branding SIM! | DL:01/12 @ 23:59 CET",
         "receivedAt": "2026-11-17T21:41+01:00",
         "messageId": "1a1eb40398973100"
+      }
+    },
+    {
+      "id": "g-1a21d87393abf962-1",
+      "title": "Validate student accounts for Spring27",
+      "tag": "deadline",
+      "start": "2026-12-02T23:00+01:00",
+      "end": null,
+      "location": null,
+      "description": "Deadline for LBG admins to validate the BEST accounts of students who applied to Spring27 courses. Done in the BEST private area by LBG admins.",
+      "status": "confirmed",
+      "source": {
+        "from": "BEST Zagreb Board",
+        "subject": "[BEST International] [Board] [Spring27] Validation of accounts | DL Wednesday 2/12/2026 @ 23:00 CET",
+        "receivedAt": "2026-11-27T07:00+01:00",
+        "messageId": "1a21d87393abf962"
       }
     },
     {
