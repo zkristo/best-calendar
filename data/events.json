@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T00:04+01:00",
+  "updatedAt": "2026-12-03T00:04+01:00",
   "events": [
     {
       "id": "g-1a05749f727dd5d2-1",
@@ -1746,6 +1746,47 @@
       }
     },
     {
+      "id": "g-1a23613a58147dfd-1",
+      "title": "Autumn Motivational Weekend – LBG Maribor",
+      "tag": "course",
+      "start": "2026-12-04",
+      "end": "2026-12-06",
+      "location": {
+        "name": "Dom Zapotok",
+        "address": "Zapotok 4, 1292 Ig",
+        "city": "Ig, Slovenia"
+      },
+      "lbg": "Maribor",
+      "bus": "Ljubljana",
+      "fee": "€15–25",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSeYs2mVPw1A13NBcGfebG6WQWxJ7yt62Wunjx0tVTVTM94hXg/viewform",
+      "description": "Motivational weekend by LBG Maribor near Ljubljana, forwarded to LBG Zagreb. Fee €15–25; apply with the form.",
+      "status": "confirmed",
+      "source": {
+        "from": "BEST Zagreb International list",
+        "subject": "[BEST International] Fwd: [Board] PARTICIPANTS WANTED!",
+        "receivedAt": "2026-12-02T10:26+01:00",
+        "messageId": "1a23613a58147dfd"
+      }
+    },
+    {
+      "id": "g-1a23613a58147dfd-2",
+      "title": "Applications close: LBG Maribor Motivational Weekend",
+      "tag": "deadline",
+      "start": "2026-12-04T13:00+01:00",
+      "end": null,
+      "location": null,
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSeYs2mVPw1A13NBcGfebG6WQWxJ7yt62Wunjx0tVTVTM94hXg/viewform",
+      "description": "Apply with the form for LBG Maribor’s autumn Motivational Weekend (4–6 December).",
+      "status": "confirmed",
+      "source": {
+        "from": "BEST Zagreb International list",
+        "subject": "[BEST International] Fwd: [Board] PARTICIPANTS WANTED!",
+        "receivedAt": "2026-12-02T10:26+01:00",
+        "messageId": "1a23613a58147dfd"
+      }
+    },
+    {
       "id": "g-1a1f30d8c44592f4-1",
       "title": "aGA26 VA threads close",
       "tag": "deadline",
@@ -1927,6 +1968,46 @@
         "subject": "[BEST International] [Main Call][SCARLET VOL XVI] Are You Ready for a New Year’s Eve Party on the Bosphorus!",
         "receivedAt": "2026-10-03T18:23+02:00",
         "messageId": "1a1029406d87e7fc"
+      }
+    },
+    {
+      "id": "g-1a2387968af5f072-2",
+      "title": "Express interest: CE in Lyon 2027",
+      "tag": "deadline",
+      "start": "2027-01-03T23:00+01:00",
+      "end": null,
+      "location": null,
+      "description": "LBGs interested in the Lyon Cultural Exchange (14–18 April 2027) apply by email to LBG Lyon with their proposed hosting dates.",
+      "status": "confirmed",
+      "source": {
+        "from": "BEST Zagreb International list",
+        "subject": "[BEST International] Fwd: [Call][CE] LBG Lyon is looking for LBGs to do a Cultural Exchange :D !",
+        "receivedAt": "2026-12-02T21:36+01:00",
+        "messageId": "1a2387968af5f072"
+      }
+    },
+    {
+      "id": "g-1a2387968af5f072-1",
+      "title": "Cultural Exchange in Lyon 2027",
+      "tag": "social",
+      "start": "2027-04-14",
+      "end": "2027-04-18",
+      "location": {
+        "name": "LBG Lyon",
+        "city": "Lyon, France"
+      },
+      "lbg": "Lyon",
+      "airports": [
+        "LYS"
+      ],
+      "fee": "€85",
+      "description": "LBG Lyon is looking for 2–3 LBGs for a Cultural Exchange, hosting 6–8 people per LBG; fee €85 plus optional €20 alcohol fee. The partner LBG then hosts Lyon at end of February, 19–25 April or in summer 2027.",
+      "status": "confirmed",
+      "source": {
+        "from": "BEST Zagreb International list",
+        "subject": "[BEST International] Fwd: [Call][CE] LBG Lyon is looking for LBGs to do a Cultural Exchange :D !",
+        "receivedAt": "2026-12-02T21:36+01:00",
+        "messageId": "1a2387968af5f072"
       }
     }
   ]
