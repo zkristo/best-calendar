@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T00:04+01:00",
+  "updatedAt": "2026-12-05T00:03+01:00",
   "events": [
     {
       "id": "g-1a05749f727dd5d2-1",
@@ -1784,6 +1784,24 @@
         "subject": "[BEST International] Fwd: [Board] PARTICIPANTS WANTED!",
         "receivedAt": "2026-12-02T10:26+01:00",
         "messageId": "1a23613a58147dfd"
+      }
+    },
+    {
+      "id": "g-1a2415eafe45af64-1",
+      "title": "aGA26: Counter-proposals session",
+      "tag": "meeting",
+      "start": "2026-12-05T14:15+01:00",
+      "end": null,
+      "location": {
+        "name": "Online"
+      },
+      "description": "Plenary session of the online Autumn General Assembly presenting three counter-proposals (P25–P27) to proposals P22 and P24. Participants are encouraged to read the counter-proposals beforehand.",
+      "status": "confirmed",
+      "source": {
+        "from": "BEST Zagreb International list",
+        "subject": "[BEST International] [aGA26] Counter-Proposals sbmitted",
+        "receivedAt": "2026-12-04T15:02+01:00",
+        "messageId": "1a2415eafe45af64"
       }
     },
     {
