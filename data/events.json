@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T00:03+01:00",
+  "updatedAt": "2026-12-07T00:03+01:00",
   "events": [
     {
       "id": "g-1a05749f727dd5d2-1",
@@ -1961,6 +1961,38 @@
         "subject": "[BEST International] [BEST Coimbra][LBG Coimbra][Jantal'26] Save the Date of the most Christmassy event of the year!!!",
         "receivedAt": "2026-11-30T14:14+01:00",
         "messageId": "1a22c984ca00dd92"
+      }
+    },
+    {
+      "id": "g-1a24c2303b6c0529-1",
+      "title": "Apply to host TRAP39 (Trainer Camp)",
+      "tag": "deadline",
+      "start": "2026-12-28T23:59+01:00",
+      "end": null,
+      "location": null,
+      "description": "LBGs can apply to host Trainer Camp 39 in summer 2027 (between 1 July and mid-September, about 11 working days, 16–20 participants plus 6 trainers). Apply on the BEST private area and by email to the Board.",
+      "status": "confirmed",
+      "source": {
+        "from": "BEST Zagreb International list",
+        "subject": "[BEST International] [Call][IE][TRAP][Trainshop] Bring training events to your LBG this summer! | DL:28/12",
+        "receivedAt": "2026-12-06T11:35+01:00",
+        "messageId": "1a24c2303b6c0529"
+      }
+    },
+    {
+      "id": "g-1a24c2303b6c0529-2",
+      "title": "Apply to host a Trainshop in summer 2027",
+      "tag": "deadline",
+      "start": "2026-12-28T23:59+01:00",
+      "end": null,
+      "location": null,
+      "description": "LBGs can apply to host one of two Trainshops (bePROUD, beKNOWN, beMORE or beRICHER) in summer 2027, about 7 working days with 16–20 participants plus 6 trainers. Apply on the BEST private area and by email to the Board.",
+      "status": "confirmed",
+      "source": {
+        "from": "BEST Zagreb International list",
+        "subject": "[BEST International] [Call][IE][TRAP][Trainshop] Bring training events to your LBG this summer! | DL:28/12",
+        "receivedAt": "2026-12-06T11:35+01:00",
+        "messageId": "1a24c2303b6c0529"
       }
     },
     {
