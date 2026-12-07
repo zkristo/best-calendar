@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T00:03+01:00",
+  "updatedAt": "2026-12-08T00:04+01:00",
   "events": [
     {
       "id": "g-1a05749f727dd5d2-1",
@@ -1890,6 +1890,23 @@
       }
     },
     {
+      "id": "g-1a251a31c5d9ab72-1",
+      "title": "Applications close: Jantal 2026 (BEST Coimbra)",
+      "tag": "deadline",
+      "start": "2026-12-14T23:59+01:00",
+      "end": null,
+      "location": null,
+      "url": "https://forms.gle/7Ji5gfHPMSwEw1x76",
+      "description": "Deadline to sign up for Jantal, BEST Coimbra's Christmas dinner on 19 December in Coimbra. Apply via the form.",
+      "status": "confirmed",
+      "source": {
+        "from": "BEST Zagreb International list",
+        "subject": "[BEST International] [BEST Coimbra][Call][Jantal'26] HO HO HO!!! Apply for Jantal'26!!🎄🎅😍",
+        "receivedAt": "2026-12-07T18:52+01:00",
+        "messageId": "1a251a31c5d9ab72"
+      }
+    },
+    {
       "id": "g-1a1d6b9d533362bd-1",
       "title": "Cultural Exchange Patras 2026",
       "tag": "social",
@@ -1954,14 +1971,15 @@
         "OPO",
         "LIS"
       ],
-      "description": "Save the date for Jantal, the annual Christmas dinner of BEST Coimbra, with a pre-party and an after-party. Open to BESTies from all over; fee and application details to follow.",
+      "description": "Annual Christmas dinner of BEST Coimbra, open to BESTies from Portugal and abroad: pre-party at 17:45 and dinner at 20:00 at O Recanto, followed by an after-party; Christmas costumes expected. Apply via the form; payment details are in the form.",
       "status": "confirmed",
       "source": {
         "from": "BEST Zagreb International list",
         "subject": "[BEST International] [BEST Coimbra][LBG Coimbra][Jantal'26] Save the Date of the most Christmassy event of the year!!!",
         "receivedAt": "2026-11-30T14:14+01:00",
         "messageId": "1a22c984ca00dd92"
-      }
+      },
+      "url": "https://forms.gle/7Ji5gfHPMSwEw1x76"
     },
     {
       "id": "g-1a24c2303b6c0529-1",
