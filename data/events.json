@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T00:04+01:00",
+  "updatedAt": "2026-12-10T19:41+01:00",
   "events": [
     {
       "id": "g-1a05749f727dd5d2-1",
@@ -1887,6 +1887,22 @@
         "subject": "[BEST International] [CALL][MW][LBG Milan] La MoWe Nostra [Dec 11th - 13th]",
         "receivedAt": "2026-11-08T12:16+01:00",
         "messageId": "1a1bae094cc3aa68"
+      }
+    },
+    {
+      "id": "g-1a24aacd5632d5cb-1",
+      "title": "Apply as Advocacy Expert for Prototype Power",
+      "tag": "deadline",
+      "start": "2026-12-11T23:00+01:00",
+      "end": null,
+      "location": null,
+      "description": "Extended call for one Advocacy Expert to design and deliver the advocacy content of Prototype Power, a 6-day advocacy and prototyping event for 25 STEM students in Vienna in July 2027 (travel, accommodation and meals covered). Apply by email with a motivational letter as PDF; selection results around Christmas 2026.",
+      "status": "confirmed",
+      "source": {
+        "from": "BEST Zagreb Board",
+        "subject": "[BEST International] [Board] [Extended x 3][Prototype Power][Call][Advocacy Expert] Create Tech-Advocacy Prototypes Event with BEST! DL [11/12] 23:00 CEST",
+        "receivedAt": "2026-12-06T10:25+01:00",
+        "messageId": "1a24aacd5632d5cb"
       }
     },
     {
