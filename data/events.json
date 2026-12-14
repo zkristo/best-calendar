@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T19:41+01:00",
+  "updatedAt": "2026-12-15T00:03+01:00",
   "events": [
     {
       "id": "g-1a05749f727dd5d2-1",
@@ -1973,6 +1973,23 @@
       }
     },
     {
+      "id": "g-1a268d835d1bd1e9-2",
+      "title": "Apply as Participant or Extra Participant for wIPF27",
+      "tag": "deadline",
+      "start": "2026-12-18T23:59+01:00",
+      "end": null,
+      "location": null,
+      "url": "https://forms.gle/fva3wvPvrrqeR99w6",
+      "description": "Deadline to apply as a Participant (session facilitator) or Extra Participant for the Winter International Projects Forum in Bratislava, 16–21 February 2027. Apply via the form.",
+      "status": "confirmed",
+      "source": {
+        "from": "BEST Zagreb Board",
+        "subject": "[BEST International] [Board] [Call][wIPF27] Apply and Join this wIPF in Bratislava! | DL: Fr, 18/12 @ 23:59 CET",
+        "receivedAt": "2026-12-12T07:00+01:00",
+        "messageId": "1a268d835d1bd1e9"
+      }
+    },
+    {
       "id": "g-1a22c984ca00dd92-1",
       "title": "Jantal 2026 – BEST Coimbra Christmas dinner",
       "tag": "social",
@@ -2068,6 +2085,29 @@
         "subject": "[BEST International] Fwd: [Call][CE] LBG Lyon is looking for LBGs to do a Cultural Exchange :D !",
         "receivedAt": "2026-12-02T21:36+01:00",
         "messageId": "1a2387968af5f072"
+      }
+    },
+    {
+      "id": "g-1a268d835d1bd1e9-1",
+      "title": "wIPF27 – Winter International Projects Forum",
+      "tag": "meeting",
+      "start": "2027-02-16",
+      "end": "2027-02-21",
+      "location": {
+        "name": "Near Bratislava",
+        "city": "Bratislava"
+      },
+      "bus": "Bratislava",
+      "url": "https://forms.gle/fva3wvPvrrqeR99w6",
+      "description": "Four-day working forum of the International Board, hosted by LBGs Bratislava and Vienna, for about fifty participants and extra participants who facilitate sessions and support discussions. Fee €65 (optional €15 alcohol fee); apply via the form.",
+      "lbg": "Bratislava",
+      "fee": "€65",
+      "status": "confirmed",
+      "source": {
+        "from": "BEST Zagreb Board",
+        "subject": "[BEST International] [Board] [Call][wIPF27] Apply and Join this wIPF in Bratislava! | DL: Fr, 18/12 @ 23:59 CET",
+        "receivedAt": "2026-12-12T07:00+01:00",
+        "messageId": "1a268d835d1bd1e9"
       }
     },
     {
