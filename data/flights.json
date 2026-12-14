@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-14T11:55+01:00",
+ "updatedAt": "2026-12-15T00:04+01:00",
  "origin": "Zagreb",
  "events": {
   "g-1a1029406d87e7fc-1": {
@@ -1868,6 +1868,276 @@
     "Flight search ZAG→BGY failed: Kiwi search error: Something went wrong.",
     "Flight search BGY→LYS failed: Kiwi search error: Something went wrong."
    ]
+  },
+  "g-1a268d835d1bd1e9-1": {
+   "title": "wIPF27 – Winter International Projects Forum",
+   "destination": "bus:Bratislava",
+   "out": "2027-02-16",
+   "back": "2027-02-21",
+   "format": 3,
+   "mode": "bus",
+   "searchedAt": "2026-12-15T00:04+01:00",
+   "best": [
+    {
+     "total": 53.26,
+     "nights": 5,
+     "out": {
+      "airport": "Bratislava",
+      "airportName": "Bratislava",
+      "viaFlight": false,
+      "mode": "bus",
+      "total": 22.88,
+      "wait": null,
+      "overnight": false,
+      "steps": [
+       {
+        "kind": "bus",
+        "from": "Zagreb",
+        "to": "Bratislava (bus station Mlynské Nivy)",
+        "dep": "2027-02-16T06:30",
+        "arr": "2027-02-16T12:50",
+        "price": 22.88,
+        "changes": 0,
+        "url": "https://shop.flixbus.com/search?departureCity=40dea87d-8646-11e6-9066-549f350fcb0c&arrivalCity=40de54de-8646-11e6-9066-549f350fcb0c&rideDate=16.02.2027&adult=1&_locale=en",
+        "transfer": null
+       }
+      ]
+     },
+     "back": {
+      "airport": "Bratislava",
+      "airportName": "Bratislava",
+      "viaFlight": false,
+      "mode": "bus",
+      "total": 30.38,
+      "wait": null,
+      "overnight": false,
+      "steps": [
+       {
+        "kind": "bus",
+        "from": "Bratislava (bus station Mlynské Nivy)",
+        "to": "Zagreb",
+        "dep": "2027-02-21T13:55",
+        "arr": "2027-02-21T20:40",
+        "price": 30.38,
+        "changes": 0,
+        "url": "https://shop.flixbus.com/search?departureCity=40de54de-8646-11e6-9066-549f350fcb0c&arrivalCity=40dea87d-8646-11e6-9066-549f350fcb0c&rideDate=21.02.2027&adult=1&_locale=en",
+        "transfer": null
+       }
+      ]
+     }
+    },
+    {
+     "total": 51.76,
+     "nights": 5,
+     "out": {
+      "airport": "Bratislava",
+      "airportName": "Bratislava",
+      "viaFlight": false,
+      "mode": "bus",
+      "total": 21.38,
+      "wait": null,
+      "overnight": false,
+      "steps": [
+       {
+        "kind": "bus",
+        "from": "Zagreb",
+        "to": "Bratislava (bus station Mlynské Nivy)",
+        "dep": "2027-02-16T01:45",
+        "arr": "2027-02-16T08:25",
+        "price": 21.38,
+        "changes": 0,
+        "url": "https://shop.flixbus.com/search?departureCity=40dea87d-8646-11e6-9066-549f350fcb0c&arrivalCity=40de54de-8646-11e6-9066-549f350fcb0c&rideDate=15.02.2027&adult=1&_locale=en",
+        "transfer": null
+       }
+      ]
+     },
+     "back": {
+      "airport": "Bratislava",
+      "airportName": "Bratislava",
+      "viaFlight": false,
+      "mode": "bus",
+      "total": 30.38,
+      "wait": null,
+      "overnight": false,
+      "steps": [
+       {
+        "kind": "bus",
+        "from": "Bratislava (bus station Mlynské Nivy)",
+        "to": "Zagreb",
+        "dep": "2027-02-21T13:55",
+        "arr": "2027-02-21T20:40",
+        "price": 30.38,
+        "changes": 0,
+        "url": "https://shop.flixbus.com/search?departureCity=40de54de-8646-11e6-9066-549f350fcb0c&arrivalCity=40dea87d-8646-11e6-9066-549f350fcb0c&rideDate=21.02.2027&adult=1&_locale=en",
+        "transfer": null
+       }
+      ]
+     }
+    },
+    {
+     "total": 57.75,
+     "nights": 5,
+     "out": {
+      "airport": "Bratislava",
+      "airportName": "Bratislava",
+      "viaFlight": false,
+      "mode": "bus",
+      "total": 27.37,
+      "wait": null,
+      "overnight": false,
+      "steps": [
+       {
+        "kind": "bus",
+        "from": "Zagreb",
+        "to": "Bratislava (Einsteinova)",
+        "dep": "2027-02-16T08:35",
+        "arr": "2027-02-16T16:56",
+        "price": 27.37,
+        "changes": 1,
+        "url": "https://shop.flixbus.com/search?departureCity=40dea87d-8646-11e6-9066-549f350fcb0c&arrivalCity=40de54de-8646-11e6-9066-549f350fcb0c&rideDate=16.02.2027&adult=1&_locale=en",
+        "transfer": null
+       }
+      ]
+     },
+     "back": {
+      "airport": "Bratislava",
+      "airportName": "Bratislava",
+      "viaFlight": false,
+      "mode": "bus",
+      "total": 30.38,
+      "wait": null,
+      "overnight": false,
+      "steps": [
+       {
+        "kind": "bus",
+        "from": "Bratislava (bus station Mlynské Nivy)",
+        "to": "Zagreb",
+        "dep": "2027-02-21T13:55",
+        "arr": "2027-02-21T20:40",
+        "price": 30.38,
+        "changes": 0,
+        "url": "https://shop.flixbus.com/search?departureCity=40de54de-8646-11e6-9066-549f350fcb0c&arrivalCity=40dea87d-8646-11e6-9066-549f350fcb0c&rideDate=21.02.2027&adult=1&_locale=en",
+        "transfer": null
+       }
+      ]
+     }
+    }
+   ],
+   "alternative": {
+    "total": 48.76,
+    "nights": 7,
+    "out": {
+     "airport": "Bratislava",
+     "airportName": "Bratislava",
+     "viaFlight": false,
+     "mode": "bus",
+     "total": 22.38,
+     "wait": null,
+     "overnight": false,
+     "steps": [
+      {
+       "kind": "bus",
+       "from": "Zagreb",
+       "to": "Bratislava (bus station Mlynské Nivy)",
+       "dep": "2027-02-15T06:30",
+       "arr": "2027-02-15T12:50",
+       "price": 22.38,
+       "changes": 0,
+       "url": "https://shop.flixbus.com/search?departureCity=40dea87d-8646-11e6-9066-549f350fcb0c&arrivalCity=40de54de-8646-11e6-9066-549f350fcb0c&rideDate=15.02.2027&adult=1&_locale=en",
+       "transfer": null
+      }
+     ]
+    },
+    "back": {
+     "airport": "Bratislava",
+     "airportName": "Bratislava",
+     "viaFlight": false,
+     "mode": "bus",
+     "total": 26.38,
+     "wait": null,
+     "overnight": false,
+     "steps": [
+      {
+       "kind": "bus",
+       "from": "Bratislava (bus station Mlynské Nivy)",
+       "to": "Zagreb",
+       "dep": "2027-02-22T13:55",
+       "arr": "2027-02-22T20:40",
+       "price": 26.38,
+       "changes": 0,
+       "url": "https://shop.flixbus.com/search?departureCity=40de54de-8646-11e6-9066-549f350fcb0c&arrivalCity=40dea87d-8646-11e6-9066-549f350fcb0c&rideDate=22.02.2027&adult=1&_locale=en",
+       "transfer": null
+      }
+     ]
+    },
+    "arriveShift": -1,
+    "leaveShift": 1,
+    "saving": 4.5
+   },
+   "baseline": null,
+   "grid": [
+    {
+     "out": "2027-02-14",
+     "back": "2027-02-20",
+     "total": 56.25
+    },
+    {
+     "out": "2027-02-14",
+     "back": "2027-02-21",
+     "total": 57.75
+    },
+    {
+     "out": "2027-02-14",
+     "back": "2027-02-22",
+     "total": 55.25
+    },
+    {
+     "out": "2027-02-15",
+     "back": "2027-02-20",
+     "total": 49.76
+    },
+    {
+     "out": "2027-02-15",
+     "back": "2027-02-21",
+     "total": 51.26
+    },
+    {
+     "out": "2027-02-15",
+     "back": "2027-02-22",
+     "total": 48.76
+    },
+    {
+     "out": "2027-02-16",
+     "back": "2027-02-20",
+     "total": 48.76
+    },
+    {
+     "out": "2027-02-16",
+     "back": "2027-02-21",
+     "total": 50.26
+    },
+    {
+     "out": "2027-02-16",
+     "back": "2027-02-22",
+     "total": 47.76
+    },
+    {
+     "out": "2027-02-17",
+     "back": "2027-02-20",
+     "total": 50.26
+    },
+    {
+     "out": "2027-02-17",
+     "back": "2027-02-21",
+     "total": 51.76
+    },
+    {
+     "out": "2027-02-17",
+     "back": "2027-02-22",
+     "total": 49.26
+    }
+   ],
+   "warnings": []
   }
  }
 }
