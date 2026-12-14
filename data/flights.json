@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-13T11:09+01:00",
+ "updatedAt": "2026-12-14T11:55+01:00",
  "origin": "Zagreb",
  "events": {
   "g-1a1029406d87e7fc-1": {
@@ -9,16 +9,16 @@
    "back": "2026-12-31",
    "format": 3,
    "mode": "flight",
-   "searchedAt": "2026-12-13T11:09+01:00",
+   "searchedAt": "2026-12-14T11:55+01:00",
    "best": [
     {
-     "total": 281.49,
+     "total": 306.55,
      "nights": 2,
      "out": {
       "airport": "BUD",
       "airportName": "Budapest",
       "viaFlight": false,
-      "total": 147.12,
+      "total": 173.18,
       "wait": "4h50 at the airport before take-off · 🌙 overnight wait",
       "overnight": true,
       "steps": [
@@ -47,7 +47,7 @@
         "arr": "2026-12-29T06:53",
         "approxArrival": true,
         "minutes": 113,
-        "price": 104.74,
+        "price": 130.8,
         "carriers": [
          "Wizz Air"
         ],
@@ -61,7 +61,7 @@
       "airport": "BUD",
       "airportName": "Budapest",
       "viaFlight": false,
-      "total": 134.37,
+      "total": 133.37,
       "wait": "bus leaves 6h06 after landing",
       "overnight": false,
       "steps": [
@@ -90,7 +90,7 @@
         "to": "Zagreb",
         "dep": "2026-12-31T17:55",
         "arr": "2026-12-31T22:15",
-        "price": 38.38,
+        "price": 37.38,
         "changes": 0,
         "url": "https://shop.flixbus.com/search?departureCity=40de6527-8646-11e6-9066-549f350fcb0c&arrivalCity=40dea87d-8646-11e6-9066-549f350fcb0c&rideDate=31.12.2026&adult=1&_locale=en",
         "transfer": {
@@ -102,118 +102,25 @@
      }
     },
     {
-     "total": 334.5,
+     "total": 313.25,
      "nights": 2,
      "out": {
-      "airport": "BUD",
-      "airportName": "Budapest",
+      "airport": "LJU",
+      "airportName": "Ljubljana",
       "viaFlight": false,
-      "total": 147.12,
-      "wait": "4h50 at the airport before take-off · 🌙 overnight wait",
-      "overnight": true,
-      "steps": [
-       {
-        "kind": "bus",
-        "from": "Zagreb",
-        "to": "Budapest Népliget",
-        "dep": "2026-12-28T18:50",
-        "arr": "2026-12-28T23:10",
-        "price": 36.38,
-        "changes": 0,
-        "url": "https://shop.flixbus.com/search?departureCity=40dea87d-8646-11e6-9066-549f350fcb0c&arrivalCity=40de6527-8646-11e6-9066-549f350fcb0c&rideDate=28.12.2026&adult=1&_locale=en",
-        "transfer": {
-         "minutes": 60,
-         "price": 6
-        }
-       },
-       {
-        "kind": "flight",
-        "hop": false,
-        "from": "BUD",
-        "to": "IST",
-        "fromName": "BUD",
-        "toName": "IST",
-        "dep": "2026-12-29T05:00",
-        "arr": "2026-12-29T06:53",
-        "approxArrival": true,
-        "minutes": 113,
-        "price": 104.74,
-        "carriers": [
-         "Wizz Air"
-        ],
-        "via": [],
-        "source": "wizz",
-        "url": "https://wizzair.com/en-gb/booking/select-flight/BUD/IST/2026-12-29/null/1/0/0/null"
-       }
-      ]
-     },
-     "back": {
-      "airport": "TSF",
-      "airportName": "Treviso",
-      "viaFlight": false,
-      "total": 187.38,
-      "wait": "bus leaves 2h50 after landing",
+      "total": 179.88,
+      "wait": "3h at the airport before take-off",
       "overnight": false,
       "steps": [
        {
-        "kind": "flight",
-        "hop": false,
-        "from": "SAW",
-        "to": "TSF",
-        "fromName": "Sabiha Gökçen International",
-        "toName": "Treviso",
-        "dep": "2026-12-31T10:30",
-        "arr": "2026-12-31T17:55",
-        "approxArrival": false,
-        "minutes": 565,
-        "price": 137.0,
-        "carriers": [
-         "Pegasus",
-         "Ryanair"
-        ],
-        "via": [
-         "OTP"
-        ],
-        "source": "kiwi",
-        "url": "https://kiwi.com/u/uukprzwg7q"
-       },
-       {
-        "kind": "bus",
-        "from": "Treviso - Airport Canova",
-        "to": "Zagreb",
-        "dep": "2026-12-31T20:45",
-        "arr": "2027-01-01T03:00",
-        "price": 50.38,
-        "changes": 1,
-        "url": "https://shop.flixbus.com/search?departureCity=0f3e7731-1464-463f-897f-019f79155692&arrivalCity=40dea87d-8646-11e6-9066-549f350fcb0c&rideDate=31.12.2026&adult=1&_locale=en",
-        "transfer": {
-         "minutes": 5,
-         "price": 0
-        }
-       }
-      ]
-     }
-    },
-    {
-     "total": 368.25,
-     "nights": 2,
-     "out": {
-      "airport": "TRS",
-      "airportName": "Trieste",
-      "viaFlight": false,
-      "total": 233.88,
-      "wait": "4h25 at the airport before take-off · 🌙 overnight wait",
-      "overnight": true,
-      "steps": [
-       {
         "kind": "bus",
         "from": "Zagreb",
-        "to": "Trieste (Autostazione)",
-        "dep": "2026-12-28T20:40",
-        "arr": "2026-12-29T00:45",
-        "price": 25.88,
+        "to": "Ljubljana",
+        "dep": "2026-12-29T07:30",
+        "arr": "2026-12-29T09:40",
+        "price": 15.88,
         "changes": 0,
-        "url": "https://shop.flixbus.com/search?departureCity=40dea87d-8646-11e6-9066-549f350fcb0c&arrivalCity=40de9f2f-8646-11e6-9066-549f350fcb0c&rideDate=28.12.2026&adult=1&_locale=en",
+        "url": "https://shop.flixbus.com/search?departureCity=40dea87d-8646-11e6-9066-549f350fcb0c&arrivalCity=40de8044-8646-11e6-9066-549f350fcb0c&rideDate=29.12.2026&adult=1&_locale=en",
         "transfer": {
          "minutes": 50,
          "price": 5
@@ -222,24 +129,24 @@
        {
         "kind": "flight",
         "hop": false,
-        "from": "TRS",
+        "from": "LJU",
         "to": "SAW",
-        "fromName": "Trieste – Friuli Venezia Giulia",
+        "fromName": "Ljubljana Jože Pučnik",
         "toName": "Sabiha Gökçen International",
-        "dep": "2026-12-29T06:00",
-        "arr": "2026-12-29T22:35",
+        "dep": "2026-12-29T13:30",
+        "arr": "2026-12-29T21:00",
         "approxArrival": false,
-        "minutes": 875,
-        "price": 203.0,
+        "minutes": 330,
+        "price": 159.0,
         "carriers": [
-         "Ryanair",
-         "AJet"
+         "Wizz Air",
+         "Pegasus"
         ],
         "via": [
-         "STN"
+         "SKP"
         ],
         "source": "kiwi",
-        "url": "https://kiwi.com/u/dfxxwm7tsy"
+        "url": "https://kiwi.com/u/dutf8f6v4b"
        }
       ]
      },
@@ -247,7 +154,7 @@
       "airport": "BUD",
       "airportName": "Budapest",
       "viaFlight": false,
-      "total": 134.37,
+      "total": 133.37,
       "wait": "bus leaves 6h06 after landing",
       "overnight": false,
       "steps": [
@@ -276,7 +183,7 @@
         "to": "Zagreb",
         "dep": "2026-12-31T17:55",
         "arr": "2026-12-31T22:15",
-        "price": 38.38,
+        "price": 37.38,
         "changes": 0,
         "url": "https://shop.flixbus.com/search?departureCity=40de6527-8646-11e6-9066-549f350fcb0c&arrivalCity=40dea87d-8646-11e6-9066-549f350fcb0c&rideDate=31.12.2026&adult=1&_locale=en",
         "transfer": {
@@ -286,11 +193,104 @@
        }
       ]
      }
+    },
+    {
+     "total": 434.56,
+     "nights": 2,
+     "out": {
+      "airport": "BUD",
+      "airportName": "Budapest",
+      "viaFlight": false,
+      "total": 173.18,
+      "wait": "4h50 at the airport before take-off · 🌙 overnight wait",
+      "overnight": true,
+      "steps": [
+       {
+        "kind": "bus",
+        "from": "Zagreb",
+        "to": "Budapest Népliget",
+        "dep": "2026-12-28T18:50",
+        "arr": "2026-12-28T23:10",
+        "price": 36.38,
+        "changes": 0,
+        "url": "https://shop.flixbus.com/search?departureCity=40dea87d-8646-11e6-9066-549f350fcb0c&arrivalCity=40de6527-8646-11e6-9066-549f350fcb0c&rideDate=28.12.2026&adult=1&_locale=en",
+        "transfer": {
+         "minutes": 60,
+         "price": 6
+        }
+       },
+       {
+        "kind": "flight",
+        "hop": false,
+        "from": "BUD",
+        "to": "IST",
+        "fromName": "BUD",
+        "toName": "IST",
+        "dep": "2026-12-29T05:00",
+        "arr": "2026-12-29T06:53",
+        "approxArrival": true,
+        "minutes": 113,
+        "price": 130.8,
+        "carriers": [
+         "Wizz Air"
+        ],
+        "via": [],
+        "source": "wizz",
+        "url": "https://wizzair.com/en-gb/booking/select-flight/BUD/IST/2026-12-29/null/1/0/0/null"
+       }
+      ]
+     },
+     "back": {
+      "airport": "TRS",
+      "airportName": "Trieste",
+      "viaFlight": false,
+      "total": 261.38,
+      "wait": "bus leaves 2h35 after landing",
+      "overnight": false,
+      "steps": [
+       {
+        "kind": "flight",
+        "hop": false,
+        "from": "SAW",
+        "to": "TRS",
+        "fromName": "Sabiha Gökçen International",
+        "toName": "Trieste – Friuli Venezia Giulia",
+        "dep": "2026-12-31T11:20",
+        "arr": "2026-12-31T14:30",
+        "approxArrival": false,
+        "minutes": 310,
+        "price": 223.0,
+        "carriers": [
+         "AJet",
+         "ITA Airways"
+        ],
+        "via": [
+         "FCO"
+        ],
+        "source": "kiwi",
+        "url": "https://kiwi.com/u/n6przssfj3"
+       },
+       {
+        "kind": "bus",
+        "from": "Trieste (Autostazione)",
+        "to": "Zagreb",
+        "dep": "2026-12-31T17:05",
+        "arr": "2026-12-31T21:00",
+        "price": 33.38,
+        "changes": 0,
+        "url": "https://shop.flixbus.com/search?departureCity=40de9f2f-8646-11e6-9066-549f350fcb0c&arrivalCity=40dea87d-8646-11e6-9066-549f350fcb0c&rideDate=31.12.2026&adult=1&_locale=en",
+        "transfer": {
+         "minutes": 50,
+         "price": 5
+        }
+       }
+      ]
+     }
     }
    ],
    "alternative": {
     "total": 172.75,
-    "nights": 4,
+    "nights": 3,
     "out": {
      "airport": "BUD",
      "airportName": "Budapest",
@@ -349,8 +349,8 @@
        "to": "BUD",
        "fromName": "IST",
        "toName": "BUD",
-       "dep": "2027-01-01T09:55",
-       "arr": "2027-01-01T11:48",
+       "dep": "2026-12-31T09:55",
+       "arr": "2026-12-31T11:48",
        "approxArrival": true,
        "minutes": 113,
        "price": 89.99,
@@ -359,17 +359,17 @@
        ],
        "via": [],
        "source": "wizz",
-       "url": "https://wizzair.com/en-gb/booking/select-flight/IST/BUD/2027-01-01/null/1/0/0/null"
+       "url": "https://wizzair.com/en-gb/booking/select-flight/IST/BUD/2026-12-31/null/1/0/0/null"
       },
       {
        "kind": "bus",
        "from": "Budapest Népliget",
        "to": "Zagreb",
-       "dep": "2027-01-01T17:55",
-       "arr": "2027-01-01T22:15",
+       "dep": "2026-12-31T17:55",
+       "arr": "2026-12-31T22:15",
        "price": 37.38,
        "changes": 0,
-       "url": "https://shop.flixbus.com/search?departureCity=40de6527-8646-11e6-9066-549f350fcb0c&arrivalCity=40dea87d-8646-11e6-9066-549f350fcb0c&rideDate=01.01.2027&adult=1&_locale=en",
+       "url": "https://shop.flixbus.com/search?departureCity=40de6527-8646-11e6-9066-549f350fcb0c&arrivalCity=40dea87d-8646-11e6-9066-549f350fcb0c&rideDate=31.12.2026&adult=1&_locale=en",
        "transfer": {
         "minutes": 60,
         "price": 6
@@ -378,8 +378,8 @@
      ]
     },
     "arriveShift": -1,
-    "leaveShift": 1,
-    "saving": 108.74
+    "leaveShift": 0,
+    "saving": 133.8
    },
    "baseline": null,
    "grid": [
@@ -391,27 +391,27 @@
     {
      "out": "2026-12-28",
      "back": "2026-12-31",
-     "total": 173.75
+     "total": 172.75
     },
     {
      "out": "2026-12-28",
      "back": "2027-01-01",
-     "total": 172.75
+     "total": 180.75
     },
     {
      "out": "2026-12-29",
      "back": "2026-12-30",
-     "total": 292.49
+     "total": 318.55
     },
     {
      "out": "2026-12-29",
      "back": "2026-12-31",
-     "total": 268.25
+     "total": 306.55
     },
     {
      "out": "2026-12-29",
      "back": "2027-01-01",
-     "total": 267.25
+     "total": 314.55
     },
     {
      "out": "2026-12-30",
@@ -421,39 +421,40 @@
     {
      "out": "2026-12-30",
      "back": "2026-12-31",
-     "total": 176.75
+     "total": 175.75
     },
     {
      "out": "2026-12-30",
      "back": "2027-01-01",
-     "total": 175.75
+     "total": 183.75
     }
    ],
    "warnings": [
-    "Flight search LJU→IST,SAW failed: Kiwi search error: Something went wrong.",
-    "Flight search ZAG→IST,SAW failed: Kiwi search error: Something went wrong.",
-    "Flight search VCE→IST,SAW failed: Kiwi search error: Something went wrong.",
     "Flight search GRZ→IST,SAW failed: Kiwi search error: Something went wrong.",
+    "Flight search ZAG→IST,SAW failed: Kiwi search error: Something went wrong.",
+    "Flight search TRS→IST,SAW failed: Kiwi search error: Something went wrong.",
+    "Flight search VCE→IST,SAW failed: Kiwi search error: Something went wrong.",
+    "Flight search TSF→IST,SAW failed: Kiwi search error: Something went wrong.",
     "Flight search VIE→IST,SAW failed: Kiwi search error: Something went wrong.",
     "Flight search BTS→IST,SAW failed: Kiwi search error: Something went wrong.",
-    "Flight search TSF→IST,SAW failed: Kiwi search error: Something went wrong.",
-    "Flight search SPU→IST,SAW failed: Kiwi search error: Something went wrong.",
-    "Flight search BUD→IST,SAW failed: Kiwi search error: Something went wrong.",
     "Flight search BEG→IST,SAW failed: Kiwi search error: Something went wrong.",
+    "Flight search BUD→IST,SAW failed: Kiwi search error: Something went wrong.",
+    "Flight search SPU→IST,SAW failed: Kiwi search error: Something went wrong.",
     "Flight search ZAD→IST,SAW failed: Kiwi search error: Something went wrong.",
     "Flight search OSI→IST,SAW failed: Kiwi search error: Something went wrong.",
-    "Flight search IST,SAW→ZAG failed: Kiwi search error: Something went wrong.",
     "Flight search IST,SAW→LJU failed: Kiwi search error: Something went wrong.",
+    "Flight search IST,SAW→ZAG failed: Kiwi search error: Something went wrong.",
     "Flight search IST,SAW→GRZ failed: Kiwi search error: Something went wrong.",
-    "Flight search IST,SAW→TRS failed: Kiwi search error: Something went wrong.",
     "Flight search IST,SAW→VCE failed: Kiwi search error: Something went wrong.",
-    "Flight search IST,SAW→BTS failed: Kiwi search error: Something went wrong.",
     "Flight search IST,SAW→VIE failed: Kiwi search error: Something went wrong.",
-    "Flight search IST,SAW→ZAD failed: Kiwi search error: Something went wrong.",
+    "Flight search IST,SAW→TSF failed: Kiwi search error: Something went wrong.",
+    "Flight search IST,SAW→BTS failed: Kiwi search error: Something went wrong.",
     "Flight search IST,SAW→BUD failed: Kiwi search error: Something went wrong.",
+    "Flight search IST,SAW→ZAD failed: Kiwi search error: Something went wrong.",
     "Flight search IST,SAW→BEG failed: Kiwi search error: Something went wrong.",
     "Flight search IST,SAW→SPU failed: Kiwi search error: Something went wrong.",
     "Flight search IST,SAW→OSI failed: Kiwi search error: Something went wrong.",
+    "Flight search ZAG→Europe under €50 failed: Kiwi search error: Something went wrong.",
     "Flight search Europe→ZAG under €50 failed: Kiwi search error: Something went wrong."
    ]
   },
@@ -464,16 +465,16 @@
    "back": "2026-12-21",
    "format": 3,
    "mode": "flight",
-   "searchedAt": "2026-12-13T11:09+01:00",
+   "searchedAt": "2026-12-14T11:55+01:00",
    "best": [
     {
-     "total": 158.24,
+     "total": 145.35,
      "nights": 4,
      "out": {
       "airport": "BUD",
       "airportName": "Budapest",
       "viaFlight": false,
-      "total": 100.57,
+      "total": 90.98,
       "wait": "5h45 at the airport before take-off · 🌙 overnight wait",
       "overnight": true,
       "steps": [
@@ -483,7 +484,7 @@
         "to": "Budapest Népliget",
         "dep": "2026-12-16T18:50",
         "arr": "2026-12-16T23:10",
-        "price": 25.38,
+        "price": 26.38,
         "changes": 0,
         "url": "https://shop.flixbus.com/search?departureCity=40dea87d-8646-11e6-9066-549f350fcb0c&arrivalCity=40de6527-8646-11e6-9066-549f350fcb0c&rideDate=16.12.2026&adult=1&_locale=en",
         "transfer": {
@@ -502,7 +503,7 @@
         "arr": "2026-12-17T08:55",
         "approxArrival": false,
         "minutes": 120,
-        "price": 69.19,
+        "price": 58.6,
         "carriers": [
          "Wizz Air"
         ],
@@ -516,7 +517,7 @@
       "airport": "VCE",
       "airportName": "Venice Marco Polo",
       "viaFlight": false,
-      "total": 57.67,
+      "total": 54.37,
       "wait": "bus leaves 6h after landing · 🌙 overnight wait",
       "overnight": true,
       "steps": [
@@ -531,7 +532,7 @@
         "arr": "2026-12-22T01:05",
         "approxArrival": false,
         "minutes": 140,
-        "price": 23.29,
+        "price": 19.99,
         "carriers": [
          "Ryanair"
         ],
@@ -557,13 +558,13 @@
      }
     },
     {
-     "total": 179.83,
+     "total": 171.84,
      "nights": 4,
      "out": {
       "airport": "BUD",
       "airportName": "Budapest",
       "viaFlight": false,
-      "total": 100.57,
+      "total": 90.98,
       "wait": "5h45 at the airport before take-off · 🌙 overnight wait",
       "overnight": true,
       "steps": [
@@ -573,7 +574,7 @@
         "to": "Budapest Népliget",
         "dep": "2026-12-16T18:50",
         "arr": "2026-12-16T23:10",
-        "price": 25.38,
+        "price": 26.38,
         "changes": 0,
         "url": "https://shop.flixbus.com/search?departureCity=40dea87d-8646-11e6-9066-549f350fcb0c&arrivalCity=40de6527-8646-11e6-9066-549f350fcb0c&rideDate=16.12.2026&adult=1&_locale=en",
         "transfer": {
@@ -592,7 +593,7 @@
         "arr": "2026-12-17T08:55",
         "approxArrival": false,
         "minutes": 120,
-        "price": 69.19,
+        "price": 58.6,
         "carriers": [
          "Wizz Air"
         ],
@@ -606,8 +607,8 @@
       "airport": "BTS",
       "airportName": "Bratislava",
       "viaFlight": false,
-      "total": 79.26,
-      "wait": "bus leaves 5h05 after landing · 🌙 overnight wait",
+      "total": 80.86,
+      "wait": "bus leaves 3h35 after landing · 🌙 overnight wait",
       "overnight": true,
       "steps": [
        {
@@ -621,7 +622,7 @@
         "arr": "2026-12-22T01:05",
         "approxArrival": false,
         "minutes": 135,
-        "price": 27.89,
+        "price": 29.99,
         "carriers": [
          "Wizz Air"
         ],
@@ -633,9 +634,9 @@
         "kind": "bus",
         "from": "Bratislava (bus station Mlynské Nivy)",
         "to": "Zagreb",
-        "dep": "2026-12-22T06:10",
-        "arr": "2026-12-22T14:45",
-        "price": 49.87,
+        "dep": "2026-12-22T04:40",
+        "arr": "2026-12-22T12:00",
+        "price": 49.37,
         "changes": 1,
         "url": "https://shop.flixbus.com/search?departureCity=40de54de-8646-11e6-9066-549f350fcb0c&arrivalCity=40dea87d-8646-11e6-9066-549f350fcb0c&rideDate=22.12.2026&adult=1&_locale=en",
         "transfer": {
@@ -647,133 +648,139 @@
      }
     },
     {
-     "total": 187.57,
+     "total": 174.74,
      "nights": 4,
      "out": {
-      "airport": "BUD",
-      "airportName": "Budapest",
+      "airport": "VIE",
+      "airportName": "Vienna",
       "viaFlight": false,
-      "total": 100.57,
-      "wait": "5h45 at the airport before take-off · 🌙 overnight wait",
+      "total": 120.37,
+      "wait": "6h40 at the airport before take-off · 🌙 overnight wait",
       "overnight": true,
       "steps": [
        {
         "kind": "bus",
         "from": "Zagreb",
-        "to": "Budapest Népliget",
-        "dep": "2026-12-16T18:50",
-        "arr": "2026-12-16T23:10",
-        "price": 25.38,
+        "to": "Vienna Erdberg (VIB)",
+        "dep": "2026-12-16T23:30",
+        "arr": "2026-12-17T04:35",
+        "price": 29.88,
         "changes": 0,
-        "url": "https://shop.flixbus.com/search?departureCity=40dea87d-8646-11e6-9066-549f350fcb0c&arrivalCity=40de6527-8646-11e6-9066-549f350fcb0c&rideDate=16.12.2026&adult=1&_locale=en",
+        "url": "https://shop.flixbus.com/search?departureCity=40dea87d-8646-11e6-9066-549f350fcb0c&arrivalCity=40de1f31-8646-11e6-9066-549f350fcb0c&rideDate=16.12.2026&adult=1&_locale=en",
         "transfer": {
-         "minutes": 60,
-         "price": 6
+         "minutes": 40,
+         "price": 4.5
         }
        },
        {
         "kind": "flight",
         "hop": false,
-        "from": "BUD",
+        "from": "VIE",
         "to": "ATH",
-        "fromName": "Budapest Ferenc Liszt International",
+        "fromName": "Vienna International Airport",
         "toName": "Athens International",
-        "dep": "2026-12-17T05:55",
-        "arr": "2026-12-17T08:55",
+        "dep": "2026-12-17T11:55",
+        "arr": "2026-12-17T15:10",
         "approxArrival": false,
-        "minutes": 120,
-        "price": 69.19,
+        "minutes": 135,
+        "price": 85.99,
         "carriers": [
-         "Wizz Air"
+         "Ryanair"
         ],
         "via": [],
-        "source": "wizz",
-        "url": "https://wizzair.com/en-gb/booking/select-flight/BUD/ATH/2026-12-17/null/1/0/0/null"
+        "source": "ryanair",
+        "url": "https://www.ryanair.com/gb/en/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2026-12-17&isReturn=false&originIata=VIE&destinationIata=ATH"
        }
       ]
      },
      "back": {
-      "airport": "ZAG",
-      "airportName": "Zagreb",
+      "airport": "VCE",
+      "airportName": "Venice Marco Polo",
       "viaFlight": false,
-      "total": 87.0,
-      "wait": null,
-      "overnight": false,
+      "total": 54.37,
+      "wait": "bus leaves 6h after landing · 🌙 overnight wait",
+      "overnight": true,
       "steps": [
        {
         "kind": "flight",
         "hop": false,
         "from": "ATH",
-        "to": "ZAG",
+        "to": "VCE",
         "fromName": "Athens International",
-        "toName": "Zagreb",
-        "dep": "2026-12-21T09:40",
-        "arr": "2026-12-21T21:25",
+        "toName": "Venice Marco Polo",
+        "dep": "2026-12-21T23:45",
+        "arr": "2026-12-22T01:05",
         "approxArrival": false,
-        "minutes": 765,
-        "price": 79.0,
+        "minutes": 140,
+        "price": 19.99,
         "carriers": [
          "Ryanair"
         ],
-        "via": [
-         "MLA"
-        ],
-        "source": "kiwi",
-        "url": "https://kiwi.com/u/zm3d986s37"
+        "via": [],
+        "source": "ryanair",
+        "url": "https://www.ryanair.com/gb/en/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2026-12-21&isReturn=false&originIata=ATH&destinationIata=VCE"
        },
        {
-        "kind": "transfer",
-        "text": "Zagreb airport → home",
-        "minutes": 45,
-        "price": 8
+        "kind": "bus",
+        "from": "Venice (Airport VCE)",
+        "to": "Zagreb",
+        "dep": "2026-12-22T07:05",
+        "arr": "2026-12-22T12:50",
+        "price": 34.38,
+        "changes": 0,
+        "url": "https://shop.flixbus.com/search?departureCity=b2a6981d-00be-40c6-9141-57e4977b409f&arrivalCity=40dea87d-8646-11e6-9066-549f350fcb0c&rideDate=22.12.2026&adult=1&_locale=en",
+        "transfer": {
+         "minutes": 5,
+         "price": 0
+        }
        }
       ]
      }
     }
    ],
    "alternative": {
-    "total": 153.02,
+    "total": 145.35,
     "nights": 3,
     "out": {
-     "airport": "BTS",
-     "airportName": "Bratislava",
+     "airport": "BUD",
+     "airportName": "Budapest",
      "viaFlight": false,
-     "total": 95.35,
-     "wait": "3h at the airport before take-off",
-     "overnight": false,
+     "total": 90.98,
+     "wait": "5h45 at the airport before take-off · 🌙 overnight wait",
+     "overnight": true,
      "steps": [
       {
        "kind": "bus",
        "from": "Zagreb",
-       "to": "Bratislava (bus station Mlynské Nivy)",
-       "dep": "2026-12-18T06:30",
-       "arr": "2026-12-18T12:50",
-       "price": 37.38,
+       "to": "Budapest Népliget",
+       "dep": "2026-12-17T18:50",
+       "arr": "2026-12-17T23:10",
+       "price": 26.38,
        "changes": 0,
-       "url": "https://shop.flixbus.com/search?departureCity=40dea87d-8646-11e6-9066-549f350fcb0c&arrivalCity=40de54de-8646-11e6-9066-549f350fcb0c&rideDate=18.12.2026&adult=1&_locale=en",
+       "url": "https://shop.flixbus.com/search?departureCity=40dea87d-8646-11e6-9066-549f350fcb0c&arrivalCity=40de6527-8646-11e6-9066-549f350fcb0c&rideDate=17.12.2026&adult=1&_locale=en",
        "transfer": {
-        "minutes": 35,
-        "price": 1.5
+        "minutes": 60,
+        "price": 6
        }
       },
       {
        "kind": "flight",
        "hop": false,
-       "from": "BTS",
+       "from": "BUD",
        "to": "ATH",
-       "fromName": "Bratislava Airport",
+       "fromName": "Budapest Ferenc Liszt International",
        "toName": "Athens International",
-       "dep": "2026-12-18T16:25",
-       "arr": "2026-12-18T19:35",
+       "dep": "2026-12-18T05:55",
+       "arr": "2026-12-18T08:55",
        "approxArrival": false,
-       "minutes": 130,
-       "price": 56.47,
+       "minutes": 120,
+       "price": 58.6,
        "carriers": [
-        "Ryanair"
+        "Wizz Air"
        ],
        "via": [],
-       "source": "ryanair",
-       "url": "https://www.ryanair.com/gb/en/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2026-12-18&isReturn=false&originIata=BTS&destinationIata=ATH"
+       "source": "wizz",
+       "url": "https://wizzair.com/en-gb/booking/select-flight/BUD/ATH/2026-12-18/null/1/0/0/null"
       }
      ]
     },
@@ -781,7 +788,7 @@
      "airport": "VCE",
      "airportName": "Venice Marco Polo",
      "viaFlight": false,
-     "total": 57.67,
+     "total": 54.37,
      "wait": "bus leaves 6h after landing · 🌙 overnight wait",
      "overnight": true,
      "steps": [
@@ -796,7 +803,7 @@
        "arr": "2026-12-22T01:05",
        "approxArrival": false,
        "minutes": 140,
-       "price": 23.29,
+       "price": 19.99,
        "carriers": [
         "Ryanair"
        ],
@@ -822,74 +829,76 @@
     },
     "arriveShift": 1,
     "leaveShift": 0,
-    "saving": 5.22
+    "saving": 0.0
    },
    "baseline": null,
    "grid": [
     {
      "out": "2026-12-16",
      "back": "2026-12-20",
-     "total": 165.73
+     "total": 175.73
     },
     {
      "out": "2026-12-16",
      "back": "2026-12-21",
-     "total": 158.53
+     "total": 163.23
     },
     {
      "out": "2026-12-16",
      "back": "2026-12-22",
-     "total": 182.72
+     "total": 187.72
     },
     {
      "out": "2026-12-17",
      "back": "2026-12-20",
-     "total": 165.44
+     "total": 157.85
     },
     {
      "out": "2026-12-17",
      "back": "2026-12-21",
-     "total": 158.24
+     "total": 145.35
     },
     {
      "out": "2026-12-17",
      "back": "2026-12-22",
-     "total": 182.43
+     "total": 169.84
     },
     {
      "out": "2026-12-18",
      "back": "2026-12-20",
-     "total": 160.22
+     "total": 157.85
     },
     {
      "out": "2026-12-18",
      "back": "2026-12-21",
-     "total": 153.02
+     "total": 145.35
     },
     {
      "out": "2026-12-18",
      "back": "2026-12-22",
-     "total": 177.21
+     "total": 169.84
     }
    ],
    "warnings": [
-    "Flight search BGY→ZAG failed: Kiwi search error: Something went wrong.",
-    "Flight search ATH,GPA→BGY failed: Kiwi search error: Something went wrong.",
-    "Flight search ZAG→MLA failed: Kiwi search error: Something went wrong.",
-    "Flight search MLA→ATH,GPA failed: Kiwi search error: Something went wrong.",
-    "Flight search ZAG→STN failed: Kiwi search error: Something went wrong.",
-    "Flight search ZAG→FKB failed: Kiwi search error: Something went wrong.",
-    "Flight search ZAG→BSL failed: Kiwi search error: Something went wrong.",
     "Flight search BSL→ATH,GPA failed: Kiwi search error: Something went wrong.",
-    "Flight search STN→ATH,GPA failed: Kiwi search error: Something went wrong.",
-    "Flight search FKB→ATH,GPA failed: Kiwi search error: Something went wrong.",
     "Flight search ZAG→NRN failed: Kiwi search error: Something went wrong.",
     "Flight search NRN→ATH,GPA failed: Kiwi search error: Something went wrong.",
-    "Flight search ZAG→DUB failed: Kiwi search error: Something went wrong.",
+    "Flight search ZAG→CRL failed: Kiwi search error: Something went wrong.",
     "Flight search CRL→ATH,GPA failed: Kiwi search error: Something went wrong.",
-    "Flight search ZAG→EIN failed: Kiwi search error: Something went wrong.",
+    "Flight search ZAG→DUB failed: Kiwi search error: Something went wrong.",
     "Flight search DUB→ATH,GPA failed: Kiwi search error: Something went wrong.",
-    "Flight search ZAG→CRL failed: Kiwi search error: Something went wrong."
+    "Flight search ZAG→EIN failed: Kiwi search error: Something went wrong.",
+    "Flight search EIN→ATH,GPA failed: Kiwi search error: Something went wrong.",
+    "Flight search ATH,GPA→AGP failed: Kiwi search error: Something went wrong.",
+    "Flight search AGP→ZAG failed: Kiwi search error: Something went wrong.",
+    "Flight search ATH,GPA→FCO failed: Kiwi search error: Something went wrong.",
+    "Flight search FCO→ZAG failed: Kiwi search error: Something went wrong.",
+    "Flight search ATH,GPA→WMI failed: Kiwi search error: Something went wrong.",
+    "Flight search WMI→ZAG failed: Kiwi search error: Something went wrong.",
+    "Flight search ATH,GPA→MLA failed: Kiwi search error: Something went wrong.",
+    "Flight search ATH,GPA→BGY failed: Kiwi search error: Something went wrong.",
+    "Flight search MLA→ZAG failed: Kiwi search error: Something went wrong.",
+    "Flight search BGY→ZAG failed: Kiwi search error: Something went wrong."
    ]
   },
   "g-1a20c920e050ebb7-1": {
@@ -899,196 +908,16 @@
    "back": "2026-12-21",
    "format": 3,
    "mode": "flight",
-   "searchedAt": "2026-12-13T11:09+01:00",
+   "searchedAt": "2026-12-14T11:55+01:00",
    "best": [
     {
-     "total": 153.02,
-     "nights": 3,
-     "out": {
-      "airport": "BTS",
-      "airportName": "Bratislava",
-      "viaFlight": false,
-      "total": 95.35,
-      "wait": "3h at the airport before take-off",
-      "overnight": false,
-      "steps": [
-       {
-        "kind": "bus",
-        "from": "Zagreb",
-        "to": "Bratislava (bus station Mlynské Nivy)",
-        "dep": "2026-12-18T06:30",
-        "arr": "2026-12-18T12:50",
-        "price": 37.38,
-        "changes": 0,
-        "url": "https://shop.flixbus.com/search?departureCity=40dea87d-8646-11e6-9066-549f350fcb0c&arrivalCity=40de54de-8646-11e6-9066-549f350fcb0c&rideDate=18.12.2026&adult=1&_locale=en",
-        "transfer": {
-         "minutes": 35,
-         "price": 1.5
-        }
-       },
-       {
-        "kind": "flight",
-        "hop": false,
-        "from": "BTS",
-        "to": "ATH",
-        "fromName": "BTS",
-        "toName": "ATH",
-        "dep": "2026-12-18T16:25",
-        "arr": "2026-12-18T19:35",
-        "approxArrival": false,
-        "minutes": null,
-        "price": 56.47,
-        "carriers": [
-         "Ryanair"
-        ],
-        "via": [],
-        "source": "ryanair",
-        "url": "https://www.ryanair.com/gb/en/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2026-12-18&isReturn=false&originIata=BTS&destinationIata=ATH"
-       }
-      ]
-     },
-     "back": {
-      "airport": "VCE",
-      "airportName": "Venice Marco Polo",
-      "viaFlight": false,
-      "total": 57.67,
-      "wait": "bus leaves 6h after landing · 🌙 overnight wait",
-      "overnight": true,
-      "steps": [
-       {
-        "kind": "flight",
-        "hop": false,
-        "from": "ATH",
-        "to": "VCE",
-        "fromName": "ATH",
-        "toName": "VCE",
-        "dep": "2026-12-21T23:45",
-        "arr": "2026-12-22T01:05",
-        "approxArrival": false,
-        "minutes": null,
-        "price": 23.29,
-        "carriers": [
-         "Ryanair"
-        ],
-        "via": [],
-        "source": "ryanair",
-        "url": "https://www.ryanair.com/gb/en/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2026-12-21&isReturn=false&originIata=ATH&destinationIata=VCE"
-       },
-       {
-        "kind": "bus",
-        "from": "Venice (Airport VCE)",
-        "to": "Zagreb",
-        "dep": "2026-12-22T07:05",
-        "arr": "2026-12-22T12:50",
-        "price": 34.38,
-        "changes": 0,
-        "url": "https://shop.flixbus.com/search?departureCity=b2a6981d-00be-40c6-9141-57e4977b409f&arrivalCity=40dea87d-8646-11e6-9066-549f350fcb0c&rideDate=22.12.2026&adult=1&_locale=en",
-        "transfer": {
-         "minutes": 5,
-         "price": 0
-        }
-       }
-      ]
-     }
-    },
-    {
-     "total": 158.54,
-     "nights": 3,
-     "out": {
-      "airport": "VCE",
-      "airportName": "Venice Marco Polo",
-      "viaFlight": false,
-      "total": 100.87,
-      "wait": "5h15 at the airport before take-off",
-      "overnight": false,
-      "steps": [
-       {
-        "kind": "bus",
-        "from": "Zagreb",
-        "to": "Venice (Airport VCE)",
-        "dep": "2026-12-18T07:30",
-        "arr": "2026-12-18T13:45",
-        "price": 30.88,
-        "changes": 0,
-        "url": "https://shop.flixbus.com/search?departureCity=40dea87d-8646-11e6-9066-549f350fcb0c&arrivalCity=b2a6981d-00be-40c6-9141-57e4977b409f&rideDate=18.12.2026&adult=1&_locale=en",
-        "transfer": {
-         "minutes": 5,
-         "price": 0
-        }
-       },
-       {
-        "kind": "flight",
-        "hop": false,
-        "from": "VCE",
-        "to": "ATH",
-        "fromName": "VCE",
-        "toName": "ATH",
-        "dep": "2026-12-18T19:05",
-        "arr": "2026-12-18T21:18",
-        "approxArrival": true,
-        "minutes": 133,
-        "price": 69.99,
-        "carriers": [
-         "Wizz Air"
-        ],
-        "via": [],
-        "source": "wizz",
-        "url": "https://wizzair.com/en-gb/booking/select-flight/VCE/ATH/2026-12-18/null/1/0/0/null"
-       }
-      ]
-     },
-     "back": {
-      "airport": "VCE",
-      "airportName": "Venice Marco Polo",
-      "viaFlight": false,
-      "total": 57.67,
-      "wait": "bus leaves 6h after landing · 🌙 overnight wait",
-      "overnight": true,
-      "steps": [
-       {
-        "kind": "flight",
-        "hop": false,
-        "from": "ATH",
-        "to": "VCE",
-        "fromName": "ATH",
-        "toName": "VCE",
-        "dep": "2026-12-21T23:45",
-        "arr": "2026-12-22T01:05",
-        "approxArrival": false,
-        "minutes": null,
-        "price": 23.29,
-        "carriers": [
-         "Ryanair"
-        ],
-        "via": [],
-        "source": "ryanair",
-        "url": "https://www.ryanair.com/gb/en/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2026-12-21&isReturn=false&originIata=ATH&destinationIata=VCE"
-       },
-       {
-        "kind": "bus",
-        "from": "Venice (Airport VCE)",
-        "to": "Zagreb",
-        "dep": "2026-12-22T07:05",
-        "arr": "2026-12-22T12:50",
-        "price": 34.38,
-        "changes": 0,
-        "url": "https://shop.flixbus.com/search?departureCity=b2a6981d-00be-40c6-9141-57e4977b409f&arrivalCity=40dea87d-8646-11e6-9066-549f350fcb0c&rideDate=22.12.2026&adult=1&_locale=en",
-        "transfer": {
-         "minutes": 5,
-         "price": 0
-        }
-       }
-      ]
-     }
-    },
-    {
-     "total": 173.89,
+     "total": 145.35,
      "nights": 3,
      "out": {
       "airport": "BUD",
       "airportName": "Budapest",
       "viaFlight": false,
-      "total": 116.22,
+      "total": 90.98,
       "wait": "5h45 at the airport before take-off · 🌙 overnight wait",
       "overnight": true,
       "steps": [
@@ -1117,7 +946,7 @@
         "arr": "2026-12-18T07:56",
         "approxArrival": true,
         "minutes": 121,
-        "price": 83.84,
+        "price": 58.6,
         "carriers": [
          "Wizz Air"
         ],
@@ -1131,7 +960,7 @@
       "airport": "VCE",
       "airportName": "Venice Marco Polo",
       "viaFlight": false,
-      "total": 57.67,
+      "total": 54.37,
       "wait": "bus leaves 6h after landing · 🌙 overnight wait",
       "overnight": true,
       "steps": [
@@ -1146,7 +975,187 @@
         "arr": "2026-12-22T01:05",
         "approxArrival": false,
         "minutes": null,
-        "price": 23.29,
+        "price": 19.99,
+        "carriers": [
+         "Ryanair"
+        ],
+        "via": [],
+        "source": "ryanair",
+        "url": "https://www.ryanair.com/gb/en/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2026-12-21&isReturn=false&originIata=ATH&destinationIata=VCE"
+       },
+       {
+        "kind": "bus",
+        "from": "Venice (Airport VCE)",
+        "to": "Zagreb",
+        "dep": "2026-12-22T07:05",
+        "arr": "2026-12-22T12:50",
+        "price": 34.38,
+        "changes": 0,
+        "url": "https://shop.flixbus.com/search?departureCity=b2a6981d-00be-40c6-9141-57e4977b409f&arrivalCity=40dea87d-8646-11e6-9066-549f350fcb0c&rideDate=22.12.2026&adult=1&_locale=en",
+        "transfer": {
+         "minutes": 5,
+         "price": 0
+        }
+       }
+      ]
+     }
+    },
+    {
+     "total": 155.24,
+     "nights": 3,
+     "out": {
+      "airport": "VCE",
+      "airportName": "Venice Marco Polo",
+      "viaFlight": false,
+      "total": 100.87,
+      "wait": "5h15 at the airport before take-off",
+      "overnight": false,
+      "steps": [
+       {
+        "kind": "bus",
+        "from": "Zagreb",
+        "to": "Venice (Airport VCE)",
+        "dep": "2026-12-18T07:30",
+        "arr": "2026-12-18T13:45",
+        "price": 30.88,
+        "changes": 0,
+        "url": "https://shop.flixbus.com/search?departureCity=40dea87d-8646-11e6-9066-549f350fcb0c&arrivalCity=b2a6981d-00be-40c6-9141-57e4977b409f&rideDate=18.12.2026&adult=1&_locale=en",
+        "transfer": {
+         "minutes": 5,
+         "price": 0
+        }
+       },
+       {
+        "kind": "flight",
+        "hop": false,
+        "from": "VCE",
+        "to": "ATH",
+        "fromName": "Venice Marco Polo",
+        "toName": "Athens International",
+        "dep": "2026-12-18T19:05",
+        "arr": "2026-12-18T22:20",
+        "approxArrival": false,
+        "minutes": 135,
+        "price": 69.99,
+        "carriers": [
+         "Wizz Air Malta"
+        ],
+        "via": [],
+        "source": "wizz",
+        "url": "https://wizzair.com/en-gb/booking/select-flight/VCE/ATH/2026-12-18/null/1/0/0/null"
+       }
+      ]
+     },
+     "back": {
+      "airport": "VCE",
+      "airportName": "Venice Marco Polo",
+      "viaFlight": false,
+      "total": 54.37,
+      "wait": "bus leaves 6h after landing · 🌙 overnight wait",
+      "overnight": true,
+      "steps": [
+       {
+        "kind": "flight",
+        "hop": false,
+        "from": "ATH",
+        "to": "VCE",
+        "fromName": "ATH",
+        "toName": "VCE",
+        "dep": "2026-12-21T23:45",
+        "arr": "2026-12-22T01:05",
+        "approxArrival": false,
+        "minutes": null,
+        "price": 19.99,
+        "carriers": [
+         "Ryanair"
+        ],
+        "via": [],
+        "source": "ryanair",
+        "url": "https://www.ryanair.com/gb/en/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2026-12-21&isReturn=false&originIata=ATH&destinationIata=VCE"
+       },
+       {
+        "kind": "bus",
+        "from": "Venice (Airport VCE)",
+        "to": "Zagreb",
+        "dep": "2026-12-22T07:05",
+        "arr": "2026-12-22T12:50",
+        "price": 34.38,
+        "changes": 0,
+        "url": "https://shop.flixbus.com/search?departureCity=b2a6981d-00be-40c6-9141-57e4977b409f&arrivalCity=40dea87d-8646-11e6-9066-549f350fcb0c&rideDate=22.12.2026&adult=1&_locale=en",
+        "transfer": {
+         "minutes": 5,
+         "price": 0
+        }
+       }
+      ]
+     }
+    },
+    {
+     "total": 161.24,
+     "nights": 3,
+     "out": {
+      "airport": "BTS",
+      "airportName": "Bratislava",
+      "viaFlight": false,
+      "total": 106.87,
+      "wait": "6h30 at the airport before take-off",
+      "overnight": false,
+      "steps": [
+       {
+        "kind": "bus",
+        "from": "Zagreb",
+        "to": "Bratislava (bus station Mlynské Nivy)",
+        "dep": "2026-12-18T06:30",
+        "arr": "2026-12-18T12:50",
+        "price": 39.38,
+        "changes": 0,
+        "url": "https://shop.flixbus.com/search?departureCity=40dea87d-8646-11e6-9066-549f350fcb0c&arrivalCity=40de54de-8646-11e6-9066-549f350fcb0c&rideDate=18.12.2026&adult=1&_locale=en",
+        "transfer": {
+         "minutes": 35,
+         "price": 1.5
+        }
+       },
+       {
+        "kind": "flight",
+        "hop": false,
+        "from": "BTS",
+        "to": "ATH",
+        "fromName": "BTS",
+        "toName": "ATH",
+        "dep": "2026-12-18T19:55",
+        "arr": "2026-12-18T22:06",
+        "approxArrival": true,
+        "minutes": 132,
+        "price": 65.99,
+        "carriers": [
+         "Wizz Air"
+        ],
+        "via": [],
+        "source": "wizz",
+        "url": "https://wizzair.com/en-gb/booking/select-flight/BTS/ATH/2026-12-18/null/1/0/0/null"
+       }
+      ]
+     },
+     "back": {
+      "airport": "VCE",
+      "airportName": "Venice Marco Polo",
+      "viaFlight": false,
+      "total": 54.37,
+      "wait": "bus leaves 6h after landing · 🌙 overnight wait",
+      "overnight": true,
+      "steps": [
+       {
+        "kind": "flight",
+        "hop": false,
+        "from": "ATH",
+        "to": "VCE",
+        "fromName": "ATH",
+        "toName": "VCE",
+        "dep": "2026-12-21T23:45",
+        "arr": "2026-12-22T01:05",
+        "approxArrival": false,
+        "minutes": null,
+        "price": 19.99,
         "carriers": [
          "Ryanair"
         ],
@@ -1173,13 +1182,13 @@
     }
    ],
    "alternative": {
-    "total": 148.81,
+    "total": 144.85,
     "nights": 2,
     "out": {
      "airport": "VCE",
      "airportName": "Venice Marco Polo",
      "viaFlight": false,
-     "total": 91.14,
+     "total": 90.48,
      "wait": "5h55 at the airport before take-off",
      "overnight": false,
      "steps": [
@@ -1189,7 +1198,7 @@
        "to": "Venice (Airport VCE)",
        "dep": "2026-12-19T07:30",
        "arr": "2026-12-19T13:45",
-       "price": 37.38,
+       "price": 36.38,
        "changes": 0,
        "url": "https://shop.flixbus.com/search?departureCity=40dea87d-8646-11e6-9066-549f350fcb0c&arrivalCity=b2a6981d-00be-40c6-9141-57e4977b409f&rideDate=19.12.2026&adult=1&_locale=en",
        "transfer": {
@@ -1202,13 +1211,13 @@
        "hop": false,
        "from": "VCE",
        "to": "ATH",
-       "fromName": "VCE",
-       "toName": "ATH",
+       "fromName": "Venice Marco Polo",
+       "toName": "Athens International",
        "dep": "2026-12-19T19:45",
        "arr": "2026-12-19T22:55",
        "approxArrival": false,
-       "minutes": null,
-       "price": 53.76,
+       "minutes": 130,
+       "price": 54.1,
        "carriers": [
         "Ryanair"
        ],
@@ -1222,7 +1231,7 @@
      "airport": "VCE",
      "airportName": "Venice Marco Polo",
      "viaFlight": false,
-     "total": 57.67,
+     "total": 54.37,
      "wait": "bus leaves 6h after landing · 🌙 overnight wait",
      "overnight": true,
      "steps": [
@@ -1237,7 +1246,7 @@
        "arr": "2026-12-22T01:05",
        "approxArrival": false,
        "minutes": null,
-       "price": 23.29,
+       "price": 19.99,
        "carriers": [
         "Ryanair"
        ],
@@ -1263,100 +1272,104 @@
     },
     "arriveShift": 1,
     "leaveShift": 0,
-    "saving": 4.21
+    "saving": 0.5
    },
    "baseline": null,
    "grid": [
     {
      "out": "2026-12-17",
      "back": "2026-12-20",
-     "total": 165.44
+     "total": 157.85
     },
     {
      "out": "2026-12-17",
      "back": "2026-12-21",
-     "total": 158.24
+     "total": 145.35
     },
     {
      "out": "2026-12-17",
      "back": "2026-12-22",
-     "total": 182.43
+     "total": 169.84
     },
     {
      "out": "2026-12-18",
      "back": "2026-12-20",
-     "total": 160.22
+     "total": 157.85
     },
     {
      "out": "2026-12-18",
      "back": "2026-12-21",
-     "total": 153.02
+     "total": 145.35
     },
     {
      "out": "2026-12-18",
      "back": "2026-12-22",
-     "total": 177.21
+     "total": 169.84
     },
     {
      "out": "2026-12-19",
      "back": "2026-12-20",
-     "total": 156.01
+     "total": 157.35
     },
     {
      "out": "2026-12-19",
      "back": "2026-12-21",
-     "total": 148.81
+     "total": 144.85
     },
     {
      "out": "2026-12-19",
      "back": "2026-12-22",
-     "total": 173.0
+     "total": 169.34
     }
    ],
    "warnings": [
-    "Flight search LJU→GPA,ATH failed: Kiwi search error: Something went wrong.",
-    "Flight search VCE→GPA,ATH failed: Kiwi search error: Something went wrong.",
-    "Flight search BTS→GPA,ATH failed: Kiwi search error: Something went wrong.",
     "Flight search TSF→GPA,ATH failed: Kiwi search error: Something went wrong.",
-    "Flight search BEG→GPA,ATH failed: Kiwi search error: Something went wrong.",
-    "Flight search SPU→GPA,ATH failed: Kiwi search error: Something went wrong.",
-    "Flight search ZAD→GPA,ATH failed: Kiwi search error: Something went wrong.",
+    "Flight search VIE→GPA,ATH failed: Kiwi search error: Something went wrong.",
+    "Flight search BTS→GPA,ATH failed: Kiwi search error: Something went wrong.",
     "Flight search BUD→GPA,ATH failed: Kiwi search error: Something went wrong.",
+    "Flight search BEG→GPA,ATH failed: Kiwi search error: Something went wrong.",
+    "Flight search ZAD→GPA,ATH failed: Kiwi search error: Something went wrong.",
+    "Flight search SPU→GPA,ATH failed: Kiwi search error: Something went wrong.",
     "Flight search OSI→GPA,ATH failed: Kiwi search error: Something went wrong.",
     "Flight search GPA,ATH→ZAG failed: Kiwi search error: Something went wrong.",
+    "Flight search GPA,ATH→LJU failed: Kiwi search error: Something went wrong.",
     "Flight search GPA,ATH→GRZ failed: Kiwi search error: Something went wrong.",
     "Flight search GPA,ATH→TRS failed: Kiwi search error: Something went wrong.",
-    "Flight search GPA,ATH→VCE failed: Kiwi search error: Something went wrong.",
-    "Flight search GPA,ATH→LJU failed: Kiwi search error: Something went wrong.",
+    "Flight search GPA,ATH→TSF failed: Kiwi search error: Something went wrong.",
     "Flight search GPA,ATH→VIE failed: Kiwi search error: Something went wrong.",
+    "Flight search GPA,ATH→VCE failed: Kiwi search error: Something went wrong.",
     "Flight search GPA,ATH→BTS failed: Kiwi search error: Something went wrong.",
     "Flight search GPA,ATH→BUD failed: Kiwi search error: Something went wrong.",
     "Flight search GPA,ATH→BEG failed: Kiwi search error: Something went wrong.",
-    "Flight search GPA,ATH→ZAD failed: Kiwi search error: Something went wrong.",
-    "Flight search GPA,ATH→TSF failed: Kiwi search error: Something went wrong.",
     "Flight search GPA,ATH→SPU failed: Kiwi search error: Something went wrong.",
+    "Flight search GPA,ATH→ZAD failed: Kiwi search error: Something went wrong.",
     "Flight search GPA,ATH→OSI failed: Kiwi search error: Something went wrong.",
     "Flight search GPA,ATH→AGP failed: Kiwi search error: Something went wrong.",
+    "Flight search GPA,ATH→FCO failed: Kiwi search error: Something went wrong.",
+    "Flight search AGP→ZAG failed: Kiwi search error: Something went wrong.",
+    "Flight search WMI→ZAG failed: Kiwi search error: Something went wrong.",
+    "Flight search FCO→ZAG failed: Kiwi search error: Something went wrong.",
     "Flight search GPA,ATH→WMI failed: Kiwi search error: Something went wrong.",
     "Flight search GPA,ATH→MLA failed: Kiwi search error: Something went wrong.",
-    "Flight search GPA,ATH→FCO failed: Kiwi search error: Something went wrong.",
-    "Flight search BGY→ZAG failed: Kiwi search error: Something went wrong.",
-    "Flight search ZAG→MLA failed: Kiwi search error: Something went wrong.",
     "Flight search GPA,ATH→BGY failed: Kiwi search error: Something went wrong.",
-    "Flight search MLA→GPA,ATH failed: Kiwi search error: Something went wrong.",
+    "Flight search MLA→ZAG failed: Kiwi search error: Something went wrong.",
+    "Flight search BGY→ZAG failed: Kiwi search error: Something went wrong.",
     "Flight search ZAG→FKB failed: Kiwi search error: Something went wrong.",
+    "Flight search ZAG→MLA failed: Kiwi search error: Something went wrong.",
     "Flight search FKB→GPA,ATH failed: Kiwi search error: Something went wrong.",
+    "Flight search MLA→GPA,ATH failed: Kiwi search error: Something went wrong.",
     "Flight search ZAG→BSL failed: Kiwi search error: Something went wrong.",
-    "Flight search BSL→GPA,ATH failed: Kiwi search error: Something went wrong.",
     "Flight search ZAG→NRN failed: Kiwi search error: Something went wrong.",
+    "Flight search BSL→GPA,ATH failed: Kiwi search error: Something went wrong.",
+    "Flight search NRN→GPA,ATH failed: Kiwi search error: Something went wrong.",
     "Flight search ZAG→CRL failed: Kiwi search error: Something went wrong.",
     "Flight search CRL→GPA,ATH failed: Kiwi search error: Something went wrong.",
     "Flight search ZAG→STN failed: Kiwi search error: Something went wrong.",
     "Flight search STN→GPA,ATH failed: Kiwi search error: Something went wrong.",
-    "Flight search DUB→GPA,ATH failed: Kiwi search error: Something went wrong.",
     "Flight search ZAG→DUB failed: Kiwi search error: Something went wrong.",
-    "Flight search NRN→GPA,ATH failed: Kiwi search error: Something went wrong.",
-    "Flight search ZAG→PFO failed: Kiwi search error: Something went wrong."
+    "Flight search DUB→GPA,ATH failed: Kiwi search error: Something went wrong.",
+    "Flight search ZAG→PFO failed: Kiwi search error: Something went wrong.",
+    "Flight search PFO→GPA,ATH failed: Kiwi search error: Something went wrong."
    ]
   },
   "g-1a22c984ca00dd92-1": {
@@ -1366,16 +1379,16 @@
    "back": "2026-12-19",
    "format": 3,
    "mode": "flight",
-   "searchedAt": "2026-12-13T11:09+01:00",
+   "searchedAt": "2026-12-14T11:55+01:00",
    "best": [
     {
-     "total": 278.24,
+     "total": 257.52,
      "nights": 0,
      "out": {
       "airport": "BUD",
       "airportName": "Budapest",
       "viaFlight": false,
-      "total": 164.58,
+      "total": 152.08,
       "wait": "6h45 at the airport before take-off · 🌙 overnight wait",
       "overnight": true,
       "steps": [
@@ -1385,7 +1398,7 @@
         "to": "Budapest Airport",
         "dep": "2026-12-18T23:59",
         "arr": "2026-12-19T04:50",
-        "price": 44.38,
+        "price": 43.38,
         "changes": 0,
         "url": "https://shop.flixbus.com/search?departureCity=40dea87d-8646-11e6-9066-549f350fcb0c&arrivalCity=07a78aaa-755f-4071-bb35-739b1fc741e6&rideDate=18.12.2026&adult=1&_locale=en",
         "transfer": {
@@ -1404,7 +1417,7 @@
         "arr": "2026-12-19T14:35",
         "approxArrival": false,
         "minutes": null,
-        "price": 120.2,
+        "price": 108.7,
         "carriers": [
          "Ryanair"
         ],
@@ -1418,7 +1431,7 @@
       "airport": "VIE",
       "airportName": "Vienna",
       "viaFlight": false,
-      "total": 113.66,
+      "total": 105.44,
       "wait": "bus leaves 2h05 after landing",
       "overnight": false,
       "steps": [
@@ -1433,7 +1446,7 @@
         "arr": "2026-12-19T21:05",
         "approxArrival": false,
         "minutes": null,
-        "price": 78.28,
+        "price": 69.56,
         "carriers": [
          "Ryanair"
         ],
@@ -1447,7 +1460,7 @@
         "to": "Zagreb",
         "dep": "2026-12-19T23:10",
         "arr": "2026-12-20T04:05",
-        "price": 30.88,
+        "price": 31.38,
         "changes": 0,
         "url": "https://shop.flixbus.com/search?departureCity=40de1f31-8646-11e6-9066-549f350fcb0c&arrivalCity=40dea87d-8646-11e6-9066-549f350fcb0c&rideDate=19.12.2026&adult=1&_locale=en",
         "transfer": {
@@ -1459,13 +1472,13 @@
      }
     },
     {
-     "total": 278.95,
+     "total": 273.45,
      "nights": 0,
      "out": {
       "airport": "BUD",
       "airportName": "Budapest",
       "viaFlight": false,
-      "total": 164.58,
+      "total": 152.08,
       "wait": "6h45 at the airport before take-off · 🌙 overnight wait",
       "overnight": true,
       "steps": [
@@ -1475,7 +1488,7 @@
         "to": "Budapest Airport",
         "dep": "2026-12-18T23:59",
         "arr": "2026-12-19T04:50",
-        "price": 44.38,
+        "price": 43.38,
         "changes": 0,
         "url": "https://shop.flixbus.com/search?departureCity=40dea87d-8646-11e6-9066-549f350fcb0c&arrivalCity=07a78aaa-755f-4071-bb35-739b1fc741e6&rideDate=18.12.2026&adult=1&_locale=en",
         "transfer": {
@@ -1494,7 +1507,7 @@
         "arr": "2026-12-19T14:35",
         "approxArrival": false,
         "minutes": null,
-        "price": 120.2,
+        "price": 108.7,
         "carriers": [
          "Ryanair"
         ],
@@ -1508,7 +1521,7 @@
       "airport": "BUD",
       "airportName": "Budapest",
       "viaFlight": false,
-      "total": 114.37,
+      "total": 121.37,
       "wait": "bus leaves 1h29 after landing · 🌙 overnight wait",
       "overnight": true,
       "steps": [
@@ -1523,7 +1536,7 @@
         "arr": "2026-12-19T23:25",
         "approxArrival": true,
         "minutes": 226,
-        "price": 79.99,
+        "price": 85.99,
         "carriers": [
          "Wizz Air"
         ],
@@ -1537,7 +1550,7 @@
         "to": "Zagreb",
         "dep": "2026-12-20T00:55",
         "arr": "2026-12-20T05:45",
-        "price": 34.38,
+        "price": 35.38,
         "changes": 0,
         "url": "https://shop.flixbus.com/search?departureCity=07a78aaa-755f-4071-bb35-739b1fc741e6&arrivalCity=40dea87d-8646-11e6-9066-549f350fcb0c&rideDate=19.12.2026&adult=1&_locale=en",
         "transfer": {
@@ -1549,90 +1562,93 @@
      }
     },
     {
-     "total": 311.14,
+     "total": 284.24,
      "nights": 0,
      "out": {
-      "airport": "VIE",
-      "airportName": "Vienna",
+      "airport": "BTS",
+      "airportName": "Bratislava",
       "viaFlight": false,
-      "total": 197.48,
-      "wait": "7h at the airport before take-off · 🌙 overnight wait",
+      "total": 162.87,
+      "wait": "4h30 at the airport before take-off · 🌙 overnight wait",
       "overnight": true,
       "steps": [
        {
         "kind": "bus",
         "from": "Zagreb",
-        "to": "Vienna Erdberg (VIB)",
+        "to": "Bratislava centre (Most SNP)",
         "dep": "2026-12-18T18:30",
-        "arr": "2026-12-18T23:55",
-        "price": 27.38,
-        "changes": 0,
-        "url": "https://shop.flixbus.com/search?departureCity=40dea87d-8646-11e6-9066-549f350fcb0c&arrivalCity=40de1f31-8646-11e6-9066-549f350fcb0c&rideDate=18.12.2026&adult=1&_locale=en",
+        "arr": "2026-12-19T02:10",
+        "price": 48.37,
+        "changes": 1,
+        "url": "https://shop.flixbus.com/search?departureCity=40dea87d-8646-11e6-9066-549f350fcb0c&arrivalCity=40de54de-8646-11e6-9066-549f350fcb0c&rideDate=18.12.2026&adult=1&_locale=en",
         "transfer": {
-         "minutes": 40,
-         "price": 4.5
+         "minutes": 35,
+         "price": 1.5
         }
        },
        {
         "kind": "flight",
         "hop": false,
-        "from": "VIE",
-        "to": "LIS",
-        "fromName": "VIE",
-        "toName": "LIS",
-        "dep": "2026-12-19T07:35",
-        "arr": "2026-12-19T10:20",
+        "from": "BTS",
+        "to": "OPO",
+        "fromName": "Bratislava Airport",
+        "toName": "Porto",
+        "dep": "2026-12-19T07:15",
+        "arr": "2026-12-19T17:40",
         "approxArrival": false,
-        "minutes": null,
-        "price": 165.6,
+        "minutes": 685,
+        "price": 113.0,
         "carriers": [
-         "Ryanair"
+         "Ryanair",
+         "Wizz Air"
         ],
-        "via": [],
-        "source": "ryanair",
-        "url": "https://www.ryanair.com/gb/en/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2026-12-19&isReturn=false&originIata=VIE&destinationIata=LIS"
+        "via": [
+         "WMI"
+        ],
+        "source": "kiwi",
+        "url": "https://kiwi.com/u/dh4dqfd3xv"
        }
       ]
      },
      "back": {
-      "airport": "VIE",
-      "airportName": "Vienna",
+      "airport": "BUD",
+      "airportName": "Budapest",
       "viaFlight": false,
-      "total": 113.66,
-      "wait": "bus leaves 2h05 after landing",
-      "overnight": false,
+      "total": 121.37,
+      "wait": "bus leaves 1h29 after landing · 🌙 overnight wait",
+      "overnight": true,
       "steps": [
        {
         "kind": "flight",
         "hop": false,
-        "from": "OPO",
-        "to": "VIE",
-        "fromName": "OPO",
-        "toName": "VIE",
-        "dep": "2026-12-19T16:50",
-        "arr": "2026-12-19T21:05",
-        "approxArrival": false,
-        "minutes": null,
-        "price": 78.28,
+        "from": "LIS",
+        "to": "BUD",
+        "fromName": "LIS",
+        "toName": "BUD",
+        "dep": "2026-12-19T19:40",
+        "arr": "2026-12-19T23:25",
+        "approxArrival": true,
+        "minutes": 226,
+        "price": 85.99,
         "carriers": [
-         "Ryanair"
+         "Wizz Air"
         ],
         "via": [],
-        "source": "ryanair",
-        "url": "https://www.ryanair.com/gb/en/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2026-12-19&isReturn=false&originIata=OPO&destinationIata=VIE"
+        "source": "wizz",
+        "url": "https://wizzair.com/en-gb/booking/select-flight/LIS/BUD/2026-12-19/null/1/0/0/null"
        },
        {
         "kind": "bus",
-        "from": "Vienna Erdberg (VIB)",
+        "from": "Budapest Airport",
         "to": "Zagreb",
-        "dep": "2026-12-19T23:10",
-        "arr": "2026-12-20T04:05",
-        "price": 30.88,
+        "dep": "2026-12-20T00:55",
+        "arr": "2026-12-20T05:45",
+        "price": 35.38,
         "changes": 0,
-        "url": "https://shop.flixbus.com/search?departureCity=40de1f31-8646-11e6-9066-549f350fcb0c&arrivalCity=40dea87d-8646-11e6-9066-549f350fcb0c&rideDate=19.12.2026&adult=1&_locale=en",
+        "url": "https://shop.flixbus.com/search?departureCity=07a78aaa-755f-4071-bb35-739b1fc741e6&arrivalCity=40dea87d-8646-11e6-9066-549f350fcb0c&rideDate=19.12.2026&adult=1&_locale=en",
         "transfer": {
-         "minutes": 40,
-         "price": 4.5
+         "minutes": 5,
+         "price": 0
         }
        }
       ]
@@ -1640,7 +1656,7 @@
     }
    ],
    "alternative": {
-    "total": 214.08,
+    "total": 229.59,
     "nights": 2,
     "out": {
      "airport": "BUD",
@@ -1686,41 +1702,41 @@
      ]
     },
     "back": {
-     "airport": "VIE",
-     "airportName": "Vienna",
+     "airport": "BUD",
+     "airportName": "Budapest",
      "viaFlight": false,
-     "total": 87.86,
-     "wait": "bus leaves 55m after landing",
-     "overnight": false,
+     "total": 103.37,
+     "wait": "bus leaves 1h29 after landing · 🌙 overnight wait",
+     "overnight": true,
      "steps": [
       {
        "kind": "flight",
        "hop": false,
-       "from": "OPO",
-       "to": "VIE",
-       "fromName": "OPO",
-       "toName": "VIE",
-       "dep": "2026-12-20T06:30",
-       "arr": "2026-12-20T10:45",
-       "approxArrival": false,
-       "minutes": null,
-       "price": 32.99,
+       "from": "LIS",
+       "to": "BUD",
+       "fromName": "LIS",
+       "toName": "BUD",
+       "dep": "2026-12-20T19:40",
+       "arr": "2026-12-20T23:25",
+       "approxArrival": true,
+       "minutes": 226,
+       "price": 69.99,
        "carriers": [
-        "Ryanair"
+        "Wizz Air"
        ],
        "via": [],
-       "source": "ryanair",
-       "url": "https://www.ryanair.com/gb/en/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2026-12-20&isReturn=false&originIata=OPO&destinationIata=VIE"
+       "source": "wizz",
+       "url": "https://wizzair.com/en-gb/booking/select-flight/LIS/BUD/2026-12-20/null/1/0/0/null"
       },
       {
        "kind": "bus",
-       "from": "Vienna Airport",
+       "from": "Budapest Airport",
        "to": "Zagreb",
-       "dep": "2026-12-20T11:40",
-       "arr": "2026-12-20T20:00",
-       "price": 54.87,
-       "changes": 1,
-       "url": "https://shop.flixbus.com/search?departureCity=40df34e5-8646-11e6-9066-549f350fcb0c&arrivalCity=40dea87d-8646-11e6-9066-549f350fcb0c&rideDate=20.12.2026&adult=1&_locale=en",
+       "dep": "2026-12-21T00:55",
+       "arr": "2026-12-21T05:45",
+       "price": 33.38,
+       "changes": 0,
+       "url": "https://shop.flixbus.com/search?departureCity=07a78aaa-755f-4071-bb35-739b1fc741e6&arrivalCity=40dea87d-8646-11e6-9066-549f350fcb0c&rideDate=20.12.2026&adult=1&_locale=en",
        "transfer": {
         "minutes": 5,
         "price": 0
@@ -1730,84 +1746,69 @@
     },
     "arriveShift": -1,
     "leaveShift": 1,
-    "saving": 64.16
+    "saving": 27.93
    },
    "baseline": null,
    "grid": [
     {
      "out": "2026-12-18",
      "back": "2026-12-18",
-     "total": 233.74
+     "total": 266.74
     },
     {
      "out": "2026-12-18",
      "back": "2026-12-19",
-     "total": 239.88
+     "total": 231.66
     },
     {
      "out": "2026-12-18",
      "back": "2026-12-20",
-     "total": 214.08
+     "total": 229.59
     },
     {
      "out": "2026-12-19",
      "back": "2026-12-19",
-     "total": 278.24
+     "total": 257.52
     },
     {
      "out": "2026-12-19",
      "back": "2026-12-20",
-     "total": 214.5
+     "total": 236.24
     },
     {
      "out": "2026-12-20",
      "back": "2026-12-20",
-     "total": 245.06
+     "total": 236.56
     }
    ],
    "warnings": [
-    "Flight search GRZ→OPO,LIS failed: Kiwi search error: Something went wrong.",
-    "Flight search ZAG→OPO,LIS failed: Kiwi search error: Something went wrong.",
     "Flight search LJU→OPO,LIS failed: Kiwi search error: Something went wrong.",
-    "Flight search VCE→OPO,LIS failed: Kiwi search error: Something went wrong.",
     "Flight search TRS→OPO,LIS failed: Kiwi search error: Something went wrong.",
-    "Flight search TSF→OPO,LIS failed: Kiwi search error: Something went wrong.",
+    "Flight search ZAG→OPO,LIS failed: Kiwi search error: Something went wrong.",
+    "Flight search GRZ→OPO,LIS failed: Kiwi search error: Something went wrong.",
+    "Flight search VCE→OPO,LIS failed: Kiwi search error: Something went wrong.",
     "Flight search VIE→OPO,LIS failed: Kiwi search error: Something went wrong.",
+    "Flight search TSF→OPO,LIS failed: Kiwi search error: Something went wrong.",
     "Flight search BUD→OPO,LIS failed: Kiwi search error: Something went wrong.",
-    "Flight search BTS→OPO,LIS failed: Kiwi search error: Something went wrong.",
     "Flight search BEG→OPO,LIS failed: Kiwi search error: Something went wrong.",
     "Flight search ZAD→OPO,LIS failed: Kiwi search error: Something went wrong.",
     "Flight search SPU→OPO,LIS failed: Kiwi search error: Something went wrong.",
     "Flight search OSI→OPO,LIS failed: Kiwi search error: Something went wrong.",
     "Flight search OPO,LIS→ZAG failed: Kiwi search error: Something went wrong.",
+    "Flight search OPO,LIS→LJU failed: Kiwi search error: Something went wrong.",
     "Flight search OPO,LIS→GRZ failed: Kiwi search error: Something went wrong.",
     "Flight search OPO,LIS→TRS failed: Kiwi search error: Something went wrong.",
     "Flight search OPO,LIS→VCE failed: Kiwi search error: Something went wrong.",
     "Flight search OPO,LIS→TSF failed: Kiwi search error: Something went wrong.",
     "Flight search OPO,LIS→VIE failed: Kiwi search error: Something went wrong.",
-    "Flight search OPO,LIS→LJU failed: Kiwi search error: Something went wrong.",
-    "Flight search OPO,LIS→BUD failed: Kiwi search error: Something went wrong.",
     "Flight search OPO,LIS→BTS failed: Kiwi search error: Something went wrong.",
     "Flight search OPO,LIS→BEG failed: Kiwi search error: Something went wrong.",
+    "Flight search OPO,LIS→BUD failed: Kiwi search error: Something went wrong.",
     "Flight search OPO,LIS→ZAD failed: Kiwi search error: Something went wrong.",
+    "Flight search OPO,LIS→SPU failed: Kiwi search error: Something went wrong.",
     "Flight search OPO,LIS→OSI failed: Kiwi search error: Something went wrong.",
-    "Flight search Europe→ZAG under €50 failed: Kiwi search error: Something went wrong.",
-    "Flight search FKB→OPO,LIS failed: Kiwi search error: Something went wrong.",
-    "Flight search ZAG→FKB failed: Kiwi search error: Something went wrong.",
-    "Flight search ZAG→CRL failed: Kiwi search error: Something went wrong.",
-    "Flight search CRL→OPO,LIS failed: Kiwi search error: Something went wrong.",
-    "Flight search ZAG→BSL failed: Kiwi search error: Something went wrong.",
-    "Flight search BSL→OPO,LIS failed: Kiwi search error: Something went wrong.",
-    "Flight search ZAG→NRN failed: Kiwi search error: Something went wrong.",
-    "Flight search NRN→OPO,LIS failed: Kiwi search error: Something went wrong.",
-    "Flight search ZAG→GOT failed: Kiwi search error: Something went wrong.",
-    "Flight search GOT→OPO,LIS failed: Kiwi search error: Something went wrong.",
-    "Flight search ZAG→STN failed: Kiwi search error: Something went wrong.",
-    "Flight search ZAG→MLA failed: Kiwi search error: Something went wrong.",
-    "Flight search MLA→OPO,LIS failed: Kiwi search error: Something went wrong.",
-    "Flight search ZAG→BVA failed: Kiwi search error: Something went wrong.",
-    "Flight search BVA→OPO,LIS failed: Kiwi search error: Something went wrong.",
-    "Flight search STN→OPO,LIS failed: Kiwi search error: Something went wrong."
+    "Flight search ZAG→Europe under €50 failed: Kiwi search error: Something went wrong.",
+    "Flight search Europe→ZAG under €50 failed: Kiwi search error: Something went wrong."
    ]
   },
   "g-1a2387968af5f072-1": {
@@ -1817,281 +1818,55 @@
    "back": "2027-04-18",
    "format": 3,
    "mode": "flight",
-   "searchedAt": "2026-12-13T11:09+01:00",
-   "best": [
-    {
-     "total": 380.26,
-     "nights": 4,
-     "out": {
-      "airport": "GRZ",
-      "airportName": "Graz",
-      "viaFlight": false,
-      "total": 246.38,
-      "wait": "3h05 at the airport before take-off",
-      "overnight": false,
-      "steps": [
-       {
-        "kind": "bus",
-        "from": "Zagreb",
-        "to": "Graz Webling",
-        "dep": "2027-04-14T06:30",
-        "arr": "2027-04-14T09:15",
-        "price": 15.38,
-        "changes": 0,
-        "url": "https://shop.flixbus.com/search?departureCity=40dea87d-8646-11e6-9066-549f350fcb0c&arrivalCity=40de3c97-8646-11e6-9066-549f350fcb0c&rideDate=14.04.2027&adult=1&_locale=en",
-        "transfer": {
-         "minutes": 30,
-         "price": 3
-        }
-       },
-       {
-        "kind": "flight",
-        "hop": false,
-        "from": "GRZ",
-        "to": "LYS",
-        "fromName": "Graz",
-        "toName": "Lyon–Saint-Exupéry",
-        "dep": "2027-04-14T12:50",
-        "arr": "2027-04-14T23:55",
-        "approxArrival": false,
-        "minutes": 665,
-        "price": 228.0,
-        "carriers": [
-         "Lufthansa",
-         "easyJet"
-        ],
-        "via": [
-         "FRA",
-         "LHR"
-        ],
-        "source": "kiwi",
-        "url": "https://kiwi.com/u/q4hdhx6cgx"
-       }
-      ]
-     },
-     "back": {
-      "airport": "ZAD",
-      "airportName": "Zadar",
-      "viaFlight": false,
-      "total": 133.88,
-      "wait": "bus leaves 1h25 after landing",
-      "overnight": false,
-      "steps": [
-       {
-        "kind": "flight",
-        "hop": false,
-        "from": "LYS",
-        "to": "ZAD",
-        "fromName": "Lyon–Saint-Exupéry",
-        "toName": "Zadar",
-        "dep": "2027-04-18T14:10",
-        "arr": "2027-04-19T13:05",
-        "approxArrival": false,
-        "minutes": 1375,
-        "price": 119.0,
-        "carriers": [
-         "easyJet",
-         "Ryanair"
-        ],
-        "via": [
-         "PRG"
-        ],
-        "source": "kiwi",
-        "url": "https://kiwi.com/u/528gk2c5nu"
-       },
-       {
-        "kind": "bus",
-        "from": "Zadar",
-        "to": "Zagreb",
-        "dep": "2027-04-19T14:30",
-        "arr": "2027-04-19T18:15",
-        "price": 9.88,
-        "changes": 0,
-        "url": "https://shop.flixbus.com/search?departureCity=40e12563-8646-11e6-9066-549f350fcb0c&arrivalCity=40dea87d-8646-11e6-9066-549f350fcb0c&rideDate=19.04.2027&adult=1&_locale=en",
-        "transfer": {
-         "minutes": 30,
-         "price": 5
-        }
-       }
-      ]
-     }
-    }
-   ],
-   "alternative": {
-    "total": 308.26,
-    "nights": 5,
-    "out": {
-     "airport": "GRZ",
-     "airportName": "Graz",
-     "viaFlight": false,
-     "total": 207.38,
-     "wait": "2h05 at the airport before take-off",
-     "overnight": false,
-     "steps": [
-      {
-       "kind": "bus",
-       "from": "Zagreb",
-       "to": "Graz Webling",
-       "dep": "2027-04-13T10:30",
-       "arr": "2027-04-13T13:15",
-       "price": 15.38,
-       "changes": 0,
-       "url": "https://shop.flixbus.com/search?departureCity=40dea87d-8646-11e6-9066-549f350fcb0c&arrivalCity=40de3c97-8646-11e6-9066-549f350fcb0c&rideDate=13.04.2027&adult=1&_locale=en",
-       "transfer": {
-        "minutes": 30,
-        "price": 3
-       }
-      },
-      {
-       "kind": "flight",
-       "hop": false,
-       "from": "GRZ",
-       "to": "LYS",
-       "fromName": "Graz",
-       "toName": "Lyon–Saint-Exupéry",
-       "dep": "2027-04-13T15:50",
-       "arr": "2027-04-14T09:05",
-       "approxArrival": false,
-       "minutes": 1035,
-       "price": 189.0,
-       "carriers": [
-        "Eurowings",
-        "Vueling"
-       ],
-       "via": [
-        "DUS",
-        "BCN"
-       ],
-       "source": "kiwi",
-       "url": "https://kiwi.com/u/rkt9d4x7g7"
-      }
-     ]
-    },
-    "back": {
-     "airport": "ZAD",
-     "airportName": "Zadar",
-     "viaFlight": false,
-     "total": 100.88,
-     "wait": "bus leaves 2h15 after landing",
-     "overnight": false,
-     "steps": [
-      {
-       "kind": "flight",
-       "hop": false,
-       "from": "LYS",
-       "to": "ZAD",
-       "fromName": "Lyon–Saint-Exupéry",
-       "toName": "Zadar",
-       "dep": "2027-04-19T17:50",
-       "arr": "2027-04-20T09:15",
-       "approxArrival": false,
-       "minutes": 925,
-       "price": 86.0,
-       "carriers": [
-        "Volotea",
-        "Ryanair"
-       ],
-       "via": [
-        "PRG"
-       ],
-       "source": "kiwi",
-       "url": "https://kiwi.com/u/3cfu6uc9rn"
-      },
-      {
-       "kind": "bus",
-       "from": "Zadar",
-       "to": "Zagreb",
-       "dep": "2027-04-20T11:30",
-       "arr": "2027-04-20T15:15",
-       "price": 9.88,
-       "changes": 0,
-       "url": "https://shop.flixbus.com/search?departureCity=40e12563-8646-11e6-9066-549f350fcb0c&arrivalCity=40dea87d-8646-11e6-9066-549f350fcb0c&rideDate=20.04.2027&adult=1&_locale=en",
-       "transfer": {
-        "minutes": 30,
-        "price": 5
-       }
-      }
-     ]
-    },
-    "arriveShift": 0,
-    "leaveShift": 1,
-    "saving": 72.0
-   },
+   "searchedAt": "2026-12-14T11:55+01:00",
+   "best": [],
+   "alternative": null,
    "baseline": null,
-   "grid": [
-    {
-     "out": "2027-04-13",
-     "back": "2027-04-17",
-     "total": 380.76
-    },
-    {
-     "out": "2027-04-13",
-     "back": "2027-04-18",
-     "total": 341.26
-    },
-    {
-     "out": "2027-04-13",
-     "back": "2027-04-19",
-     "total": 308.26
-    },
-    {
-     "out": "2027-04-14",
-     "back": "2027-04-17",
-     "total": 419.76
-    },
-    {
-     "out": "2027-04-14",
-     "back": "2027-04-18",
-     "total": 380.26
-    },
-    {
-     "out": "2027-04-14",
-     "back": "2027-04-19",
-     "total": 347.26
-    },
-    {
-     "out": "2027-04-15",
-     "back": "2027-04-17",
-     "total": 408.76
-    },
-    {
-     "out": "2027-04-15",
-     "back": "2027-04-18",
-     "total": 369.26
-    },
-    {
-     "out": "2027-04-15",
-     "back": "2027-04-19",
-     "total": 336.26
-    }
-   ],
+   "grid": [],
    "warnings": [
-    "Flight search TRS→LYS failed: Kiwi search error: Something went wrong.",
     "Flight search LJU→LYS failed: Kiwi search error: Something went wrong.",
-    "Flight search VCE→LYS failed: Kiwi search error: Something went wrong.",
-    "Flight search TSF→LYS failed: Kiwi search error: Something went wrong.",
     "Flight search ZAG→LYS failed: Kiwi search error: Something went wrong.",
+    "Flight search GRZ→LYS failed: Kiwi search error: Something went wrong.",
+    "Flight search TSF→LYS failed: Kiwi search error: Something went wrong.",
+    "Flight search VCE→LYS failed: Kiwi search error: Something went wrong.",
     "Flight search VIE→LYS failed: Kiwi search error: Something went wrong.",
     "Flight search BTS→LYS failed: Kiwi search error: Something went wrong.",
     "Flight search BUD→LYS failed: Kiwi search error: Something went wrong.",
     "Flight search BEG→LYS failed: Kiwi search error: Something went wrong.",
-    "Flight search SPU→LYS failed: Kiwi search error: Something went wrong.",
     "Flight search ZAD→LYS failed: Kiwi search error: Something went wrong.",
+    "Flight search SPU→LYS failed: Kiwi search error: Something went wrong.",
+    "Flight search OSI→LYS failed: Kiwi search error: Something went wrong.",
     "Flight search LYS→ZAG failed: Kiwi search error: Something went wrong.",
     "Flight search LYS→LJU failed: Kiwi search error: Something went wrong.",
-    "Flight search LYS→TRS failed: Kiwi search error: Something went wrong.",
     "Flight search LYS→GRZ failed: Kiwi search error: Something went wrong.",
+    "Flight search LYS→TRS failed: Kiwi search error: Something went wrong.",
     "Flight search LYS→VCE failed: Kiwi search error: Something went wrong.",
-    "Flight search OSI→LYS failed: Kiwi search error: Something went wrong.",
     "Flight search LYS→TSF failed: Kiwi search error: Something went wrong.",
     "Flight search LYS→VIE failed: Kiwi search error: Something went wrong.",
     "Flight search LYS→BTS failed: Kiwi search error: Something went wrong.",
     "Flight search LYS→BUD failed: Kiwi search error: Something went wrong.",
     "Flight search LYS→BEG failed: Kiwi search error: Something went wrong.",
+    "Flight search LYS→ZAD failed: Kiwi search error: Something went wrong.",
     "Flight search LYS→SPU failed: Kiwi search error: Something went wrong.",
     "Flight search LYS→OSI failed: Kiwi search error: Something went wrong.",
-    "Flight search ZAG→Europe under €50 failed: Kiwi search error: Something went wrong.",
-    "Flight search Europe→ZAG under €50 failed: Kiwi search error: Something went wrong."
+    "No return flights found from LYS to the nearby airports around 2027-04-18.",
+    "Flight search Europe→ZAG under €50 failed: Kiwi search error: Something went wrong.",
+    "Flight search ZAG→MLA failed: Kiwi search error: Something went wrong.",
+    "Flight search NAP→LYS failed: Kiwi search error: Something went wrong.",
+    "Flight search ZAG→NAP failed: Kiwi search error: Something went wrong.",
+    "Flight search MLA→LYS failed: Kiwi search error: Something went wrong.",
+    "Flight search WMI→LYS failed: Kiwi search error: Something went wrong.",
+    "Flight search AGP→LYS failed: Kiwi search error: Something went wrong.",
+    "Flight search ZAG→WMI failed: Kiwi search error: Something went wrong.",
+    "Flight search ZAG→AGP failed: Kiwi search error: Something went wrong.",
+    "Flight search ZAG→PFO failed: Kiwi search error: Something went wrong.",
+    "Flight search PFO→LYS failed: Kiwi search error: Something went wrong.",
+    "Flight search ZAG→FCO failed: Kiwi search error: Something went wrong.",
+    "Flight search FCO→LYS failed: Kiwi search error: Something went wrong.",
+    "Flight search ZAG→CRL failed: Kiwi search error: Something went wrong.",
+    "Flight search CRL→LYS failed: Kiwi search error: Something went wrong.",
+    "Flight search ZAG→BGY failed: Kiwi search error: Something went wrong.",
+    "Flight search BGY→LYS failed: Kiwi search error: Something went wrong."
    ]
   }
  }
