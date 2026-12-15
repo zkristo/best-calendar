@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15T17:55+01:00",
+ "updatedAt": "2026-12-16T00:04+01:00",
  "origin": "Zagreb",
  "events": {
   "g-1a1029406d87e7fc-1": {
@@ -1455,17 +1455,17 @@
    "back": "2027-02-21",
    "format": 3,
    "mode": "bus",
-   "searchedAt": "2026-12-15T00:04+01:00",
+   "searchedAt": "2026-12-16T00:04+01:00",
    "best": [
     {
-     "total": 53.26,
+     "total": 52.76,
      "nights": 5,
      "out": {
       "airport": "Bratislava",
       "airportName": "Bratislava",
       "viaFlight": false,
       "mode": "bus",
-      "total": 22.88,
+      "total": 22.38,
       "wait": null,
       "overnight": false,
       "steps": [
@@ -1475,7 +1475,7 @@
         "to": "Bratislava (bus station Mlynské Nivy)",
         "dep": "2027-02-16T06:30",
         "arr": "2027-02-16T12:50",
-        "price": 22.88,
+        "price": 22.38,
         "changes": 0,
         "url": "https://shop.flixbus.com/search?departureCity=40dea87d-8646-11e6-9066-549f350fcb0c&arrivalCity=40de54de-8646-11e6-9066-549f350fcb0c&rideDate=16.02.2027&adult=1&_locale=en",
         "transfer": null
@@ -1651,7 +1651,7 @@
     },
     "arriveShift": -1,
     "leaveShift": 1,
-    "saving": 4.5
+    "saving": 4.0
    },
    "baseline": null,
    "grid": [
