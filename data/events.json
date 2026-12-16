@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T00:03+01:00",
+  "updatedAt": "2026-12-17T00:03+01:00",
   "events": [
     {
       "id": "g-1a05749f727dd5d2-1",
@@ -2072,6 +2072,23 @@
       }
     },
     {
+      "id": "g-1a2810b32fb5246f-2",
+      "title": "Applications close: Erlangen Winter Motivational Weekend",
+      "tag": "deadline",
+      "start": "2026-12-31T23:59+01:00",
+      "end": null,
+      "location": null,
+      "description": "Application deadline for the Erlangen Winter Motivational Weekend (15–18 January 2027). Apply via the form; wait for the invitation before booking travel.",
+      "status": "confirmed",
+      "url": "https://forms.gle/rNKkmSwU8ASHRDd36",
+      "source": {
+        "from": "BEST Zagreb International list",
+        "subject": "[BEST International] [Call][MW] BEST Erlangen is calling for participants for our Winter Motivational Weekend!",
+        "receivedAt": "2026-12-16T23:48+01:00",
+        "messageId": "1a2810b32fb5246f"
+      }
+    },
+    {
       "id": "g-1a2387968af5f072-2",
       "title": "Express interest: CE in Lyon 2027",
       "tag": "deadline",
@@ -2085,6 +2102,31 @@
         "subject": "[BEST International] Fwd: [Call][CE] LBG Lyon is looking for LBGs to do a Cultural Exchange :D !",
         "receivedAt": "2026-12-02T21:36+01:00",
         "messageId": "1a2387968af5f072"
+      }
+    },
+    {
+      "id": "g-1a2810b32fb5246f-1",
+      "title": "Winter Motivational Weekend 2027 – Erlangen",
+      "tag": "course",
+      "start": "2027-01-15",
+      "end": "2027-01-18",
+      "location": {
+        "name": "Forest lodge",
+        "city": "Schnaittach (near Erlangen), Germany"
+      },
+      "lbg": "Erlangen",
+      "airports": [
+        "NUE"
+      ],
+      "description": "Winter Motivational Weekend hosted by LBG Erlangen for members of other LBGs, with training sessions, games and a party. Fee €50 early bird (plus optional €10 alcohol fee), paid only after the invitation; apply via the form.",
+      "fee": "€50",
+      "status": "confirmed",
+      "url": "https://forms.gle/rNKkmSwU8ASHRDd36",
+      "source": {
+        "from": "BEST Zagreb International list",
+        "subject": "[BEST International] [Call][MW] BEST Erlangen is calling for participants for our Winter Motivational Weekend!",
+        "receivedAt": "2026-12-16T23:48+01:00",
+        "messageId": "1a2810b32fb5246f"
       }
     },
     {
