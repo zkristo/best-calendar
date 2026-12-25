@@ -1,6 +1,6 @@
 ---
 name: sync-events
-description: Read new BEST International emails from Gmail, turn the events and application deadlines in them into entries in data/events.json, validate, and push to main so the public calendar site updates. Used by the nightly routine; also run it by hand for a backfill.
+description: Read new BEST International emails from Gmail, turn the events and application deadlines in them into entries in data/events.json, validate, and push to main so the public calendar site updates; then refresh the travel prices in data/flights.json. Used by the nightly routine; also run it by hand for a backfill.
 ---
 
 # Sync events from Gmail
@@ -113,7 +113,7 @@ Field names vary: `#What❓`, `# WHO:`, `#DL`, `#ddl`, `#How`, `#Application`.
    - In `data/events.json`, add or update the events and set `updatedAt` to now (Europe/Zagreb, with offset).
    - In `data/sync-state.json`, set `lastCheckedAt` to now and append every message ID you read, including ones with no events. Keep only the newest 2000 IDs.
 
-7. **Travel prices are not part of this skill.** The GitHub Actions workflow `.github/workflows/prices.yml` prices the trips in `data/flights.json` every night, and again right after you push a change to `events.json`, using the `airports` and `bus` fields you fill in. Don't install or run zagflights here, and never edit `flights.json`.
+7. **Leave the travel prices for step 10.** Never edit `data/flights.json` by hand.
 
 8. **Validate.** Run `node scripts/validate-events.mjs --fix`. It sorts the events, checks `flights.json`, and reports any problems. Fix every problem it lists and run it again until it prints `OK`. If you cannot get it to pass, do not push; report what is wrong.
 
@@ -122,7 +122,14 @@ Field names vary: `#What❓`, `# WHO:`, `#DL`, `#ddl`, `#How`, `#Application`.
    - Commit message: `Sync events from Gmail (N new, M updated)`, `Sync events from Gmail (no events in K emails)` when only the state changed, or `Check Gmail: no new emails` when nothing new arrived.
    - You are on `main` (step 1). Push with `git push origin main`. Push no other branch. On a network error, retry up to 4 times with waits of 2, 4, 8 and 16 seconds. If the push is rejected because `main` moved, run `git pull --rebase origin main`, validate again, then push.
 
-10. **Report.** If nothing new arrived, report "No new emails" and that the check was recorded. Otherwise list the emails read and the events added, updated or cancelled, each with title, date and tag. Mention anything you were unsure about.
+10. **Refresh the travel prices**, once the push in step 9 is done. Do this every night, also when no email was new. [zagflights](https://github.com/zkristo/google-flights) is the calendar owner's own price finder; the owner has asked for it to be installed and run here.
+   - Get it: `git clone --depth 1 https://github.com/zkristo/google-flights /tmp/google-flights && pip install --quiet /tmp/google-flights`. If the clone is refused, add the repository `zkristo/google-flights` to the session with read access (the `add_repo` tool) and clone again.
+   - Run `zagflights events data/events.json --out data/flights.json --limit 60 --max-age-hours 20` **in the background** and wait for it to finish. It takes about a minute per event and only searches prices older than 20 hours, or events that are new or changed.
+   - It paces its own searches and stops when a site refuses. Don't start it a second time in the same run, and don't change its settings to get around a refusal. When a search fails it keeps the previous prices.
+   - Run `node scripts/validate-events.mjs`. If it prints `OK` and `data/flights.json` changed, commit only that file as `Update travel prices (N events)` and push as in step 9.
+   - If installing, searching or validating fails, run `git checkout -- data/flights.json` so the site keeps its last good prices, and say in the report exactly what failed. Don't look for another way to install it.
+
+11. **Report.** If nothing new arrived, report "No new emails" and that the check was recorded. Otherwise list the emails read and the events added, updated or cancelled, each with title, date and tag. Mention anything you were unsure about. Add one line on prices: how many events were searched, kept or failed.
 
 ## Privacy rules (the site is public)
 
