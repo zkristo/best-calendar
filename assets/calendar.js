@@ -5,7 +5,7 @@
    Event times are local to the event, with their UTC offset, the way the emails state them. */
 
 const DATA_URL = "data/events.json";
-const FLIGHTS_URL = "data/flights.json"; // cheapest trips from Zagreb, written by the prices workflow (optional)
+const FLIGHTS_URL = "data/flights.json"; // ways there and home from Zagreb, day by day (optional)
 const STATE_URL = "data/sync-state.json"; // when the nightly routine last checked Gmail (optional)
 const REFRESH_MS = 10 * 60 * 1000;
 
@@ -110,7 +110,7 @@ function ago(absMin) {
 /* ---------- Data ---------- */
 let EVENTS = [];
 let BY_ID = {};
-let FLIGHTS = {};          // event id → cheapest trips from Zagreb (data/flights.json)
+let FLIGHTS = {};          // event id → ways there and home, day by day (data/flights.json)
 let flightsOrigin = "Zagreb";
 let updatedAt = null;      // when an email last changed the calendar
 let checkedAt = null;      // when the routine last looked for new emails, changes or not
@@ -287,19 +287,17 @@ function feeRange(e) { // the fee in euros as [low, high]; "€18/night" counts 
   const n = m[3] ? Math.max(e.eDay - e.sDay, 1) : 1;
   return [+m[1] * n, +(m[2] ?? m[1]) * n];
 }
-function tripLine(e, t, icon) {
-  const a = firstTimed(t.out)?.a, b = lastTimed(t.back)?.b;
+function tripLine(e, t) { // the days are home to home
   const fee = feeRange(e);
   const sum = fee && fee[1] > 0
     ? `<span class="ev-sum">= ${euro(Math.round((fee[0] + fee[1]) / 2) + t.total)}</span>` : "";
-  return `<span class="ev-trip">${svg(icon, 14)}${a && b ? `<span>${fmtRange(a.day, b.day)}</span>` : ""}${priceTag(t.total)}${sum}</span>`;
+  return `<span class="ev-trip">${svg(tripIcon(t), 14)}<span>${fmtRange(startOf(t.there).day, endOf(t.home).day)}</span>${priceTag(t.total)}${sum}</span>`;
 }
 const dlKind = (d) => (d.title.includes(":") ? d.title.slice(0, d.title.indexOf(":")) : d.title);
 function evRow(e) {
-  const fl = !e.cancelled && !isClosed(e) ? FLIGHTS[e.id] : null; // no trips to plan once applications are closed
-  const icon = fl?.mode === "bus" ? "bus" : "plane";
-  // the best trip on the event's dates, then the second option (±1 day, or the next one on the same dates)
-  const trips = [fl?.best?.[0], fl?.alternative || fl?.best?.[1]].filter(Boolean);
+  // the trip on the event's days, then the cheapest days when they save something worth mentioning
+  const t = e.cancelled || isClosed(e) ? null : tripsOf(e); // no trips to plan once applications are closed
+  const trips = !t ? [] : t.event.total - t.cheapest.total >= 5 ? [t.event, t.cheapest] : [t.event];
   const when = e.multi ? fmtRange(e.sDay, e.eDay)
     : e.allDay ? ""
     : e.dl ? `Due ${fmtTime(e.s.min)}`
@@ -319,7 +317,7 @@ function evRow(e) {
   return `<button class="${cls}" type="button" data-id="${esc(e.id)}">
     <span class="ev-title">${e.dl ? svg("flag", 15) : ""}${isClosed(e) ? `<span class="ev-closed">Closed</span>` : ""}${esc(e.title)}${e.cancelled ? " (cancelled)" : ""}${e.isNew ? " " + NEW : ""}</span>
     ${meta.length ? `<span class="ev-meta">${meta.join("")}</span>` : ""}
-    ${trips.length ? `<span class="ev-trips">${trips.map((t) => tripLine(e, t, icon)).join("")}</span>` : ""}
+    ${trips.length ? `<span class="ev-trips">${trips.map((t) => tripLine(e, t)).join("")}</span>` : ""}
     ${links.length ? `<span class="ev-dls">${links.join("")}</span>` : ""}
   </button>`;
 }
@@ -509,14 +507,14 @@ function setAgenda(open) {
 }
 const scrollToToday = () => document.getElementById(`ag-${TODAY}`)?.scrollIntoView({ behavior: "smooth", block: "start" });
 
-const tripFare = (e) => (e.cancelled || isClosed(e) ? null : FLIGHTS[e.id]?.best?.[0]?.total ?? null);
+const tripFare = (e) => (e.cancelled || isClosed(e) ? null : tripsOf(e)?.event.total ?? null); // on the event's days
 function barText(e) {
   if (e.dl) { // a deadline names the event it belongs to, in that event's colour
     const f = e.forEv;
     const what = f ? [`<b>${esc(tagOf(f))}</b>`, placeOf(f) && `<span>${esc(placeOf(f))}</span>`] : [`<span>${esc(dlShort(e.title))}</span>`];
     return svg("flag", 11) + what.filter(Boolean).join("");
   }
-  const fare = tripFare(e), tier = tierOf(fare), city = placeOf(e), mode = FLIGHTS[e.id]?.mode;
+  const fare = tripFare(e), tier = tierOf(fare), city = placeOf(e);
   if (isClosed(e)) {
     const words = [`<b>${esc(tagOf(e))}</b>`, city && esc(city), e.fee && esc(feeOf(e))].filter(Boolean).join("&ensp;");
     return `${svg("ban", 11)}<span class="x">${words}</span>`;
@@ -527,7 +525,7 @@ function barText(e) {
     city && `<span>${esc(city)}</span>`,
     left && `<span class="mi-due">${svg("flag", 10)}${left.short}</span>`,
     e.fee && `<span class="mi-fee">${esc(feeOf(e))}</span>`,
-    fare != null && `<span class="mi-p${tier ? " tier-" + tier : ""}">${svg(mode === "bus" ? "bus" : "plane", 11)}€${Math.round(fare)}</span>`,
+    fare != null && `<span class="mi-p${tier ? " tier-" + tier : ""}">${svg(tripIcon(tripsOf(e).event), 11)}€${Math.round(fare)}</span>`,
   ].filter(Boolean).join("");
 }
 function monthItem(it, w0) {
@@ -592,18 +590,54 @@ function fmtReceived(r) {
   return `${when}, ${fmtTime(r.min)}`;
 }
 
-/* ---------- Getting there (data/flights.json) ---------- */
+/* ---------- Getting there (data/flights.json) ----------
+   Every event lists the days you could arrive ("there") and the days you could head home ("home"), each with
+   up to three options, cheapest first. The two directions are separate tickets, so a trip is any way there
+   with any way home that leaves after you've arrived. */
 const euro = (n) => "€" + (Math.round(n * 100) / 100).toFixed(2).replace(/\.00$/, "");
-const BOOK = { ryanair: "Ryanair", wizz: "Wizz Air", kiwi: "Kiwi.com" };
+const SELLER = { ryanair: "Ryanair", wizz: "Wizz Air", easyjet: "easyJet", kiwi: "Kiwi.com" };
+const wall = (w) => w.day * 1440 + w.min;
+const timedSteps = (leg) =>
+  (leg?.steps || []).filter((s) => s.kind !== "transfer")
+    .map((s) => ({ s, a: parseWhen(s.dep), b: parseWhen(s.arr) }))
+    .filter((x) => x.a && x.b && x.a.min !== null && x.b.min !== null);
+const startOf = (leg) => timedSteps(leg)[0].a;
+const endOf = (leg) => timedSteps(leg).at(-1).b;
+const fits = (there, home) => wall(startOf(home)) > wall(endOf(there));
+const flies = (leg) => leg.steps.some((s) => s.kind === "flight");
+const tripIcon = (t) => (flies(t.there) || flies(t.home) ? "plane" : "bus");
+
+let TRIPS = new Map(); // event id → { event, cheapest }, worked out once per load
+function readDays(list) { // [{ day: "2027-04-14", options }] → day numbers, and only options with usable times
+  return (Array.isArray(list) ? list : [])
+    .map((d) => ({ day: parseWhen(d.day)?.day, options: (d.options || []).filter((o) => typeof o.total === "number" && timedSteps(o).length) }))
+    .filter((d) => d.day != null);
+}
+/* The trip on the event's own days (or the nearest days that have one), and the cheapest trip on any days */
+function tripsOf(e) {
+  if (TRIPS.has(e.id)) return TRIPS.get(e.id);
+  const f = FLIGHTS[e.id], all = [];
+  for (const a of f?.there || []) for (const b of f?.home || []) {
+    a.options.forEach((there, i) => b.options.forEach((home, k) => {
+      if (!fits(there, home)) return;
+      all.push({ there, home, total: there.total + home.total, off: Math.abs(a.day - e.sDay) + Math.abs(b.day - e.eDay),
+        pick: { there: [a.day, i], home: [b.day, k] } });
+    }));
+  }
+  const first = (...by) => all.reduce((m, t) => { for (const k of by) if (t[k] !== m[k]) return t[k] < m[k] ? t : m; return m; }, all[0]);
+  const trips = all.length ? { event: first("off", "total"), cheapest: first("total", "off") } : null;
+  TRIPS.set(e.id, trips);
+  return trips;
+}
 
 /* Price colours: every trip price is compared with the other events' trips.
    Cheapest third green, middle third yellow, priciest third red. */
 const TIER_WORD = { cheap: "cheap", mid: "mid-priced", dear: "pricey" };
 let TIER_CUTS = null; // [top of the cheap third, top of the middle third], or null when too few prices
 function computeTiers() {
-  const ref = Object.entries(FLIGHTS)
-    .filter(([id]) => BY_ID[id] && !BY_ID[id].cancelled)
-    .map(([, f]) => f?.best?.[0]?.total ?? f?.alternative?.total)
+  const ref = Object.keys(FLIGHTS)
+    .filter((id) => BY_ID[id] && !BY_ID[id].cancelled)
+    .map((id) => tripsOf(BY_ID[id])?.event.total)
     .filter((n) => typeof n === "number")
     .sort((a, b) => a - b);
   const n = ref.length;
@@ -619,177 +653,193 @@ function priceTag(n) {
 /* ---------- Travel line: riding, waiting, riding, drawn to scale ----------
    dep/arr are local clock times where each step happens. Waits are always measured in one place, so
    they are exact; flights use their real air time ("minutes") because their two ends can be in different
-   time zones. */
+   time zones. A connecting flight is drawn as its parts, with the wait between them. */
 const fmtDur = (min) => {
   const h = Math.floor(min / 60), m = Math.round(min % 60);
   return h ? (m ? `${h}h ${pad(m)}m` : `${h}h`) : `${m}m`;
 };
-const wall = (w) => w.day * 1440 + w.min;
-const timedSteps = (leg) =>
-  (leg?.steps || []).filter((s) => s.kind !== "transfer")
-    .map((s) => ({ s, a: parseWhen(s.dep), b: parseWhen(s.arr) }))
-    .filter((x) => x.a && x.b && x.a.min !== null && x.b.min !== null);
-const firstTimed = (leg) => timedSteps(leg)[0];
-const lastTimed = (leg) => timedSteps(leg).at(-1);
 function overnight(a, b) { // does the local span a..b touch 00:00–06:00?
   for (let d = Math.floor(a / 1440); d <= Math.floor(b / 1440); d++) if (d * 1440 < b && d * 1440 + 360 > a) return true;
   return false;
 }
 function legSegments(leg) {
-  const timed = timedSteps(leg);
   const segs = [];
-  timed.forEach((x, i) => {
-    if (i) {
-      const prev = timed[i - 1];
-      const from = wall(prev.b), to = wall(x.a);
-      const tr = (prev.s.kind === "bus" && prev.s.transfer) || (x.s.kind === "bus" && x.s.transfer) || null;
-      if (to > from) segs.push({ kind: overnight(from, to) ? "night" : "wait", min: to - from, a: prev.b, b: x.a, transfer: tr?.minutes || 0 });
+  let prev = null;
+  for (const { s, a, b } of timedSteps(leg)) {
+    const parts = s.kind === "flight" && s.parts?.length > 1
+      ? s.parts.map((p) => ({ a: parseWhen(p.dep), b: parseWhen(p.arr), real: p.minutes }))
+      : [{ a, b, real: s.minutes, approx: s.kind === "flight" && (typeof s.minutes !== "number" || s.approxArrival) }];
+    for (const p of parts) {
+      if (prev && wall(p.a) > wall(prev)) {
+        segs.push({ kind: overnight(wall(prev), wall(p.a)) ? "night" : "wait", min: wall(p.a) - wall(prev), a: prev, b: p.a });
+      }
+      segs.push({ kind: s.kind === "flight" ? "flight" : "bus", min: Math.max(p.real ?? wall(p.b) - wall(p.a), 0), a: p.a, b: p.b, approx: p.approx });
+      prev = p.b;
     }
-    const real = x.s.kind === "flight" && typeof x.s.minutes === "number" ? x.s.minutes : null;
-    const approx = x.s.kind === "flight" && (real === null || x.s.approxArrival);
-    segs.push({ kind: x.s.kind === "flight" ? "flight" : "bus", min: Math.max(real ?? wall(x.b) - wall(x.a), 0), a: x.a, b: x.b, approx, step: x.s });
-  });
-  return { timed, segs };
-}
-const placeFrom = (s) => (s.kind === "flight" ? s.fromName || s.from : s.from);
-const placeTo = (s) => (s.kind === "flight" ? s.toName || s.to : s.to);
-function segText(g) {
-  if (g.kind === "wait" || g.kind === "night") {
-    return `wait ${fmtDur(g.min)}${g.kind === "night" ? " overnight" : ""}${g.transfer ? ` (incl. ${g.transfer} min transfer)` : ""}`;
   }
-  return `${g.kind === "bus" ? "bus" : "flight"} ${g.approx ? "≈" : ""}${fmtDur(g.min)}`;
+  return segs;
 }
-function legTimeline(label, leg) {
-  const { timed, segs } = legSegments(leg);
-  if (!timed.length) return legHtml(label, leg);
-  const first = timed[0], last = timed.at(-1);
-  const refDay = first.a.day;
-  const total = segs.reduce((n, g) => n + g.min, 0);
-  const home = (leg.steps || []).find((s) => s.kind === "transfer");
-  const note = segs.map(segText).join(" · "); // for screen readers; the bar says the same
-  const ICONS = { bus: "bus", flight: "plane", night: "moon" };
-  const bar = segs.map((g) => {
-    const what = g.kind === "night" ? "Overnight wait" : g.kind === "wait" ? "Wait" : g.kind === "bus" ? "Bus" : "Flight";
-    const tip = `${what} ${fmtTime(g.a.min)}–${fmtTime(g.b.min)} (${g.approx ? "≈" : ""}${fmtDur(g.min)})${g.transfer ? `, incl. ${g.transfer} min transfer` : ""}`;
-    return `<i class="seg ${g.kind}" style="flex-grow:${Math.max(g.min, 1)}" title="${esc(tip)}">${ICONS[g.kind] ? svg(ICONS[g.kind], 12) : ""}<span>${g.approx ? "≈" : ""}${fmtDur(g.min)}</span></i>`;
-  }).join("");
-  return `<div class="tl">
-    <p class="tl-head"><span><b>${label}</b> · ${fmtDay(refDay)}</span><span class="tl-dur">${fmtDur(total)} total</span></p>
-    <div class="tl-ends">
-      <span class="tl-end"><b>${clock(first.a, refDay)}</b><span>${esc(placeFrom(first.s))}</span></span>
-      <span class="tl-end r"><b>${clock(last.b, refDay)}</b><span>${esc(placeTo(last.s))}</span></span>
-    </div>
-    <div class="tl-bar" aria-hidden="true">${bar}</div>
-    <p class="vh">${esc(note[0].toUpperCase() + note.slice(1))}</p>
-    ${home && home.minutes ? `<p class="tl-home">${svg("car", 13)}${esc(home.text)} · ${fmtDur(home.minutes)}</p>` : ""}
-  </div>`;
-}
-function bookHtml(t) {
-  const n = [...t.out.steps, ...t.back.steps].filter((s) => s.kind !== "transfer").length;
-  return `<details class="trip-book"><summary>Tickets and booking links (${n})</summary>
-    <div class="trip-book-body">${legHtml("Out", t.out)}${legHtml("Back", t.back)}</div>
-  </details>`;
+const SEG = { bus: ["Bus", "bus"], flight: ["Flight", "plane"], wait: ["Wait"], night: ["Overnight wait", "moon"] };
+function lineHtml(leg) {
+  const segs = legSegments(leg);
+  if (segs.length < 2) return ""; // one ride: the line above says it all
+  const dur = (g) => (g.approx ? "≈" : "") + fmtDur(g.min);
+  const bar = segs.map((g) =>
+    `<i class="seg ${g.kind}" style="flex-grow:${Math.max(g.min, 1)}" title="${SEG[g.kind][0]} ${fmtTime(g.a.min)}–${fmtTime(g.b.min)} (${dur(g)})">${SEG[g.kind][1] ? svg(SEG[g.kind][1], 12) : ""}<span>${dur(g)}</span></i>`).join("");
+  return `<div class="tl-bar" aria-hidden="true">${bar}</div><p class="vh">${segs.map((g) => `${SEG[g.kind][0]} ${dur(g)}`).join(", ")}</p>`;
 }
 
-function clock(w, refDay) {
-  const shift = w.day - refDay;
-  return fmtTime(w.min) + (shift ? `<small>${shift > 0 ? "+" : ""}${shift}</small>` : "");
+/* ---------- One way of getting there or home ---------- */
+const plural = (n, word) => `${n} ${word}${n === 1 ? "" : "s"}`;
+/* "20:45", or "Tue 20:45" when the journey runs over midnight */
+const stamp = (w, days) => `${days ? WD[info(w.day).wd] + " " : ""}${fmtTime(w.min)}`;
+const crossesMidnight = (leg) => startOf(leg).day !== endOf(leg).day;
+const cityOf = (city, name, code) => city || name || code;
+function howText(leg, way) { // "bus, then flight from Venice"
+  const flights = leg.steps.filter((s) => s.kind === "flight"), bus = leg.steps.find((s) => s.kind === "bus");
+  if (!flights.length) return bus.changes ? `bus with ${plural(bus.changes, "change")}` : "direct bus";
+  if (flights.length > 1) return `two flights via ${cityOf(flights[0].toCity, flights[0].toName, leg.airportName)}`;
+  const stops = flights[0].via?.length || 0;
+  const flight = stops ? `flight with ${plural(stops, "stop")}` : bus ? "flight" : "direct flight";
+  if (!bus) return flight;
+  return way === "there" ? `bus, then ${flight} from ${leg.airportName}` : `${flight} to ${leg.airportName}, then bus`;
 }
-function bookLink(url, label) {
-  const u = url ? safeUrl(url) : null;
-  return u ? `<a href="${esc(u.href)}" target="_blank" rel="noopener">${esc(label)} ${svg("ext", 13)}</a>` : "";
-}
-function stepHtml(st, refDay) {
-  if (st.kind === "transfer") {
-    return `<li class="st">${svg("car", 16)}<div><b>${esc(st.text)}</b><span>${st.minutes} min · ${euro(st.price)}</span></div></li>`;
-  }
-  const a = parseWhen(st.dep), b = parseWhen(st.arr);
+function stepHtml(s, days) {
+  const flight = s.kind === "flight", a = parseWhen(s.dep), b = parseWhen(s.arr);
   if (!a || !b) return "";
-  if (st.kind === "bus") {
-    const extra = [st.changes ? `${st.changes} change${st.changes > 1 ? "s" : ""}` : "",
-      st.transfer ? `then ${st.transfer.minutes} min to the terminal${st.transfer.price ? ` (${euro(st.transfer.price)})` : ""}` : ""].filter(Boolean);
-    return `<li class="st">${svg("bus", 16)}<div><b>${esc(st.from)} ${clock(a, refDay)} → ${esc(st.to)} ${clock(b, refDay)}</b>
-      <span>FlixBus · ${euro(st.price)}${extra.length ? " · " + esc(extra.join(", ")) : ""}</span>${bookLink(st.url, "Book bus")}</div></li>`;
+  const stops = flight ? (s.parts || []).slice(0, -1).map((p, i) => {
+    const wait = wall(parseWhen(s.parts[i + 1].dep)) - wall(parseWhen(p.arr));
+    return `change in ${cityOf(p.toCity, p.toName, p.to)} (${fmtDur(wait)})`;
+  }) : [];
+  const airline = (s.carriers || []).join(" + "), seller = SELLER[s.source] || "Kiwi.com";
+  const by = flight
+    ? [airline === seller ? airline : `${airline}, sold by ${seller}`, ...(stops.length ? stops : s.via?.length ? [`via ${s.via.join(", ")}`] : [])]
+    : ["FlixBus", s.changes ? plural(s.changes, "change") : ""];
+  const url = s.url ? safeUrl(s.url) : null;
+  const place = (city, name, code) => esc(cityOf(city, name, code) === code ? code : `${cityOf(city, name)} (${code})`);
+  return `<li class="st">${svg(flight ? "plane" : "bus", 16)}
+    <div>
+      <p><b>${stamp(a, days)}</b> <span>${flight ? place(s.fromCity, s.fromName, s.from) : esc(s.from)}</span></p>
+      <p><b>${s.approxArrival ? "≈" : ""}${stamp(b, days)}</b> <span>${flight ? place(s.toCity, s.toName, s.to) : esc(s.to)}</span></p>
+      <small>${esc(by.filter(Boolean).join(", "))}</small>
+    </div>
+    ${url ? `<a class="book" href="${esc(url.href)}" target="_blank" rel="noopener" aria-label="Book the ${flight ? "flight" : "bus"}, ${euro(s.price)}, opens ${esc(flight ? seller : "FlixBus")}">Book ${euro(s.price)}</a>` : `<span class="st-p">${euro(s.price)}</span>`}
+  </li>`;
+}
+function groundHtml(text, minutes, price) {
+  return `<li class="st ground">${svg("car", 16)}<div><small>${esc(text)}, ${minutes} min</small></div>${price ? `<span class="st-p">${euro(price)}</span>` : ""}</li>`;
+}
+function stepsHtml(leg, way) {
+  const days = crossesMidnight(leg);
+  return `<ol class="steps">${leg.steps.map((s) => {
+    if (s.kind === "transfer") return groundHtml(way === "there" ? "Home to Zagreb airport" : "Zagreb airport to home", s.minutes, s.price);
+    const row = stepHtml(s, days);
+    if (s.kind !== "bus" || !s.transfer) return row;
+    return way === "there" ? row + groundHtml("Bus stop to the terminal", s.transfer.minutes, s.transfer.price)
+      : groundHtml("Terminal to the bus stop", s.transfer.minutes, s.transfer.price) + row;
+  }).join("")}</ol>`;
+}
+function optionHtml(leg, way, i, on, alone) {
+  const days = crossesMidnight(leg);
+  const head = `<span class="opt-t">${stamp(startOf(leg), days)}<i aria-hidden="true">–</i><span class="vh"> to </span>${stamp(endOf(leg), days)}</span>
+    <span class="opt-p">${euro(leg.total)}</span>
+    <span class="opt-how">${fmtDur(leg.minutes)}, ${esc(howText(leg, way))}</span>`;
+  return `<div class="opt${on ? " is-on" : ""}">
+    ${alone ? `<div class="opt-head">${head}</div>` : `<button class="opt-head" type="button" data-trip="${way}:opt:${i}" aria-pressed="${on}"><i class="dot" aria-hidden="true"></i>${head}</button>`}
+    ${on ? `<div class="opt-body">${lineHtml(leg)}${stepsHtml(leg, way)}</div>` : ""}
+  </div>`;
+}
+
+/* ---------- Choosing the days ----------
+   A strip of four calendar days for each direction, with the event's own bar running over the days it's on. */
+let pick = null; // the open event's choice: { id, there: [day, option index], home: [day, option index] }
+const optionOf = (f, way) => f[way].find((d) => d.day === pick[way][0])?.options[pick[way][1]];
+function choose(f, way, day, i) {
+  pick[way] = [day, i];
+  if (way === "home") return;
+  const there = optionOf(f, "there");
+  if (fits(there, optionOf(f, "home"))) return;
+  for (const d of f.home) { // arriving later than the way home leaves: take the first way home that still works
+    const k = d.options.findIndex((o) => fits(there, o));
+    if (k >= 0) { pick.home = [d.day, k]; return; }
   }
-  const via = st.via && st.via.length ? ` · via ${esc(st.via.join(", "))}` : "";
-  const hop = st.hop ? `<em>Separate first flight</em> · ` : "";
-  return `<li class="st">${svg("plane", 16)}<div><b>${esc(st.from)} ${clock(a, refDay)} → ${esc(st.to)} ${st.approxArrival ? "≈" : ""}${clock(b, refDay)}</b>
-    <span>${hop}${esc((st.carriers || []).join(", "))}${via} · ${euro(st.price)}</span>${bookLink(st.url, `Book on ${BOOK[st.source] || "Kiwi.com"}`)}</div></li>`;
 }
-function legHtml(label, leg) {
-  const main = mainStep(leg);
-  const refDay = main.dep ? parseWhen(main.dep)?.day : null;
-  if (refDay == null) return "";
-  const via = leg.mode === "bus" ? "by FlixBus" : leg.viaFlight ? `fly via ${leg.airport}` : `via ${leg.airportName}`;
-  return `<div class="trip-leg">
-    <p class="trip-leg-head"><span><b>${label}</b> · ${fmtDay(refDay)} · ${esc(via)}</span><span>${euro(leg.total)}</span></p>
-    <ol class="steps">${leg.steps.map((s) => stepHtml(s, refDay)).join("")}</ol>
-    ${leg.wait ? `<p class="trip-note">${esc(leg.wait)}</p>` : ""}
+function stripHtml(e, f, way) {
+  const list = f[way], there = optionOf(f, "there");
+  const usable = (d) => (way === "home" ? d.options.filter((o) => fits(there, o)) : d.options.filter((o) => f.home.some((h) => h.options.some((x) => fits(o, x)))));
+  const from = list.map((d) => Math.min(...usable(d).map((o) => o.total)));
+  const lows = from.filter(Number.isFinite), low = Math.min(...lows), varied = Math.max(...lows) - low >= 1;
+  const on = list.map((d, i) => (d.day >= e.sDay && d.day <= e.eDay ? i : -1)).filter((i) => i >= 0);
+  const cells = list.map((d, i) => {
+    const x = info(d.day), ok = Number.isFinite(from[i]), first = i === 0 || x.d === 1;
+    const why = d.options.length ? "before you arrive" : "nothing found";
+    return `<button class="day" type="button" data-trip="${way}:day:${d.day}" aria-pressed="${d.day === pick[way][0]}"${ok ? "" : " disabled"}
+      aria-label="${way === "there" ? "Arrive" : "Leave"} ${fmtDay(d.day)}, ${ok ? `from ${euro(from[i])}` : why}">
+      <span>${WD[x.wd]}</span><b>${x.d}${first ? `<small>${MON[x.m]}</small>` : ""}</b>
+      <em${ok && varied && from[i] - low < 1 ? ' class="low"' : ""}>${ok ? `€${Math.round(from[i])}` : "–"}</em></button>`;
+  }).join("");
+  const word = e.sDay === e.eDay ? "Event" : way === "there" ? "Event starts" : "Event ends";
+  const bar = on.length
+    ? `<i class="strip-ev${e.sDay >= list[0].day ? " starts" : ""}${e.eDay <= list.at(-1).day ? " ends" : ""}" style="grid-column:${on[0] + 1}/${on.at(-1) + 2}" aria-hidden="true">${word}</i>` : "";
+  return `<div class="strip ${way}">${bar}${cells}</div>`;
+}
+function wayHtml(e, f, way) {
+  const [day, at] = pick[way], there = optionOf(f, "there");
+  const options = f[way].find((d) => d.day === day).options.map((leg, i) => [leg, i]).filter(([leg]) => way === "there" || fits(there, leg));
+  return `<div class="way" role="group" aria-label="${way === "there" ? "Getting there" : "Going home"}">
+    <h4>${way === "there" ? "Arrive" : "Leave"} <span>${fmtDay(day)}</span></h4>
+    ${stripHtml(e, f, way)}
+    <div class="opts">${options.map(([leg, i]) => optionHtml(leg, way, i, i === at, options.length === 1)).join("")}</div>
   </div>`;
 }
-function routeLine(t) {
-  const part = (leg, dir) => {
-    const fl = leg.steps.filter((s) => s.kind === "flight").map((s) => `${s.from}→${s.to}`).join(", ");
-    const bus = leg.steps.some((s) => s.kind === "bus");
-    return (dir === "out" ? [bus && `bus to ${leg.airport}`, fl] : [fl, bus && "bus home"]).filter(Boolean).join(", ");
-  };
-  return `${part(t.out, "out")} · ${part(t.back, "back")}`;
+function presetsHtml(e, trips, total) { // jump between the event's own days and the cheapest ones
+  const { event, cheapest } = trips;
+  if (event.total - cheapest.total < 1) return "";
+  const same = (t) => String([t.pick.there, t.pick.home]) === String([pick.there, pick.home]);
+  const button = (t, key, word) =>
+    `<button type="button" data-trip="preset:${key}" aria-pressed="${same(t)}"><span>${word}</span><b>€${Math.round(t.total)}</b></button>`;
+  return `<div class="presets">${button(event, "event", event.off ? "Closest days" : "Event days")}${button(cheapest, "cheapest", "Cheapest days")}</div>`;
 }
-const mainStep = (leg) =>
-  leg.steps.find((s) => s.kind === "flight" && !s.hop) || leg.steps.find((s) => s.kind === "flight")
-  || leg.steps.find((s) => s.kind === "bus") || {};
-function shiftText(n, verb, when) {
-  const d = Math.abs(n) === 1 ? "a day" : `${Math.abs(n)} days`;
-  return `${verb} ${d} ${n < 0 ? "early" : "late"}${when ? ` (${fmtDay(when.day)})` : ""}`;
-}
-function tripHtml(t, tag, title, sub, cls = "") {
-  return `<div class="trip-opt">
-    <p class="trip-opt-head"><span class="trip-tag${cls}">${tag}</span><span>${title}</span></p>
-    <div class="trip-total">${priceTag(t.total)}<span>${sub}</span></div>
-    ${legTimeline("Out", t.out)}
-    ${legTimeline("Back", t.back)}
-    ${bookHtml(t)}
-  </div>`;
-}
-function altHtml(alt, hasBest, e, bus) {
-  const dep = parseWhen(mainStep(alt.out).dep);
-  const changes = [
-    alt.arriveShift ? shiftText(alt.arriveShift, "arrive", parseWhen(mainStep(alt.out).arr))
-      : dep && dep.day < e.sDay ? `${bus ? "leave" : "fly out"} the day before (${fmtDay(dep.day)})` : "",
-    alt.leaveShift ? shiftText(alt.leaveShift, "leave", parseWhen(mainStep(alt.back).dep)) : "",
-  ].filter(Boolean).join(", ");
-  const title = changes ? changes[0].toUpperCase() + changes.slice(1) : "Other dates";
-  const s = alt.saving;
-  const diff = s == null ? "" : s >= 0.5 ? `<strong class="save">${euro(s)} cheaper</strong> · ` : s <= -0.5 ? `<strong class="dearer">${euro(-s)} more</strong> · ` : "same price · ";
-  return tripHtml(alt, hasBest ? "Option 2 · ±1 day" : "Closest dates", esc(title), `${diff}${esc(routeLine(alt))}`, " alt");
+function tripInner(e) {
+  const f = FLIGHTS[e.id], trips = tripsOf(e);
+  const checked = parseWhen(f.searchedAt);
+  const when = checked && checked.min !== null ? `Prices checked ${ago(checked.abs)}` : "Prices";
+  const head = `<h3 class="trip-head">${svg(trips ? tripIcon(trips.event) : "plane", 16)} Getting there from Zagreb</h3>`;
+  if (!trips) return `${head}<p class="trip-note">Nothing found for these days yet. ${when === "Prices" ? "" : when + ". "}They're searched again every night.</p>`;
+  const there = optionOf(f, "there"), home = optionOf(f, "home"), total = there.total + home.total;
+  const at = (w) => `${fmtDay(w.day)}, ${fmtTime(w.min)}`;
+  return `${head}
+    <div class="trip-sum">${priceTag(total)}<dl><dt>Out</dt><dd>${at(startOf(there))}</dd><dt>Back</dt><dd>${at(endOf(home))}</dd></dl></div>
+    ${presetsHtml(e, trips, total)}
+    ${wayHtml(e, f, "there")}
+    ${wayHtml(e, f, "home")}
+    <p class="trip-note">${when}, for one person with a small bag. They change quickly, so check before you pay. Every bus and flight is its own ticket and won't wait if the one before is late. The last stretch to the venue isn't included.${f.missed ? " Some flight searches got no answer this time, so there may be something cheaper." : ""}</p>`;
 }
 function flightsHtml(e) {
-  const f = FLIGHTS[e.id];
-  if (!f || e.cancelled) return "";
-  const checked = parseWhen(f.searchedAt);
-  const when = checked && checked.min !== null ? `Prices checked ${ago(checked.abs)}. ` : "";
-  const bus = f.mode === "bus";
-  const head = `<p class="trip-head">${svg(bus ? "bus" : "plane", 16)} Getting there${bus ? " by bus" : ""}</p>`;
-  const best = f.best && f.best[0];
-  const alt = f.alternative;
-  if (!best && !alt) {
-    return `<section class="trip">${head}<p class="trip-note">${bus ? "No FlixBus rides found for these dates yet." : "No bus + flight combination found for these dates yet."} ${esc(when)}</p></section>`;
-  }
-  const baseline = best && f.baseline && f.baseline > best.total + 0.5
-    ? `<p class="trip-note">Flying both ways on these dates: ${euro(f.baseline)}</p>` : "";
-  const more = (f.best || []).slice(1);
-  return `<section class="trip">
-    ${head}
-    ${best ? tripHtml(best, "Option 1 · event dates", `Arrive ${fmtDay(e.sDay)}, leave ${fmtDay(e.eDay)}`, bus ? "cheapest FlixBus there and back · 1 person" : "cheapest door to door · 1 person, small bag") : `<p class="trip-note">Nothing fits the event's dates exactly; here is the closest.</p>`}
-    ${alt ? altHtml(alt, !!best, e, bus) : ""}
-    ${baseline}
-    ${more.length ? `<details class="trip-more"><summary>${more.length} more option${more.length > 1 ? "s" : ""} on the event dates</summary>
-      ${more.map((t) => `<div class="trip-alt"><p class="trip-total sm">${priceTag(t.total)}<span>${esc(routeLine(t))}</span></p>${legTimeline("Out", t.out)}${legTimeline("Back", t.back)}${bookHtml(t)}</div>`).join("")}
-    </details>` : ""}
-    ${TIER_CUTS ? `<p class="trip-foot">Price colours compare with the other events' trips: green is the cheapest third, yellow the middle, red the priciest.</p>` : ""}
-    <p class="trip-foot">${esc(when)}${bus ? "Live FlixBus fares change quickly; check the booking page before you buy." : "Live fares from Ryanair, Wizz Air, Kiwi.com and FlixBus change quickly. Every leg is a separate ticket, so a late bus or flight won't be waited for."}</p>
-  </section>`;
+  if (!FLIGHTS[e.id] || e.cancelled) return "";
+  const trips = tripsOf(e);
+  pick = trips && { id: e.id, there: [...trips.event.pick.there], home: [...trips.event.pick.home] };
+  return `<section class="trip" id="trip" aria-live="off">${tripInner(e)}</section>`;
 }
+document.getElementById("drawer").addEventListener("click", (ev) => {
+  const b = ev.target.closest("[data-trip]");
+  if (!b || !pick) return;
+  const e = BY_ID[pick.id], f = FLIGHTS[pick.id], [way, kind, value] = b.dataset.trip.split(":");
+  if (way === "preset") {
+    const t = tripsOf(e)[kind];
+    pick = { id: e.id, there: [...t.pick.there], home: [...t.pick.home] };
+  } else if (kind === "day") {
+    const d = f[way].find((x) => x.day === +value), there = optionOf(f, "there");
+    const i = d.options.findIndex((o) => (way === "home" ? fits(there, o) : f.home.some((h) => h.options.some((x) => fits(o, x)))));
+    choose(f, way, d.day, i);
+  } else {
+    choose(f, way, pick[way][0], +value);
+  }
+  const section = document.getElementById("trip");
+  section.innerHTML = tripInner(e);
+  fitBars(section);
+  section.querySelector(`[data-trip="${b.dataset.trip}"]`)?.focus({ preventScroll: true });
+});
 
 function openEvent(id) {
   const e = BY_ID[id];
@@ -860,6 +910,7 @@ function fitBars(root) {
   for (const bar of root.querySelectorAll(".tl-bar")) {
     if (bar.scrollWidth > bar.clientWidth + 1) bar.classList.add("tight");
     if (bar.scrollWidth > bar.clientWidth + 1) bar.classList.add("tighter");
+    if (bar.scrollWidth > bar.clientWidth + 1) bar.classList.add("tightest");
   }
 }
 function showDrawer() {
@@ -982,6 +1033,8 @@ async function loadFlights() {
     if (!res.ok) return;
     const data = await res.json();
     FLIGHTS = data && typeof data.events === "object" && data.events ? data.events : {};
+    for (const f of Object.values(FLIGHTS)) for (const way of ["there", "home"]) f[way] = readDays(f[way]);
+    TRIPS = new Map();
     flightsOrigin = (data && data.origin) || "Zagreb";
   } catch {
     // travel prices are optional; the calendar works without them

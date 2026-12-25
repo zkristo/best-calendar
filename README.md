@@ -63,18 +63,20 @@ The site and this repo are public, so the data never contains email addresses or
 
 ## Travel prices
 
-Each upcoming event abroad shows the cheapest way to get there from Zagreb and back.
+Each upcoming event abroad shows how to get there from Zagreb and back, with a price for every exact day you could travel.
 
-- **Event list:** the round-trip price, when you arrive and when you leave, and the ±1 day price when it's at least €5 cheaper.
-- **Event details:** each option leads with the price and big departure/arrival times, then a travel line drawn to scale for each direction: riding, waiting (hatched; purple when it runs through the night), riding again. Flights use their real time in the air, so time zones don't stretch them. The bus and flight tickets with booking links are one click below.
-- **Price colours:** every price is coloured against the other events' trips: green for the cheapest third, yellow for the middle, red for the priciest third.
+- **Event details:** pick the day you arrive (two days before the event starts … the day after) and the day you leave (the day before it ends … two days after). Each day shows its cheapest price, and the event's own days are marked above them. The chosen day lists up to three ways to travel, cheapest first, with a button to book each bus and flight. The total and the exact times you leave and return to Zagreb are at the top.
+  - **Event days / Cheapest days** jumps between the event's own dates and the cheapest pair of days.
+  - Dearer ways are only listed when they're clearly faster, and slower ones only when they really save something.
+  - Journeys with a change are drawn to scale: riding, waiting (purple when it runs through the night), riding again. Flights use their real time in the air, so time zones don't stretch them.
+- **Calendar and event list:** the round trip on the event's own days. The list adds the cheapest days when they save at least €5.
+- **Price colours:** a round trip is coloured against the other events' trips: green for the cheapest third, yellow for the middle, red for the priciest third. In the day picker, green marks the cheapest days.
 
-- **Where the prices come from:** the workflow installs [zagflights](https://github.com/zkristo/google-flights) (public) and runs `zagflights events data/events.json --out data/flights.json`. It combines:
-  - live FlixBus buses to nearby airports (Zagreb, Ljubljana, Graz, Venice, Treviso, Trieste, Vienna, Bratislava, Budapest, Belgrade and others);
-  - Kiwi.com flights, with Ryanair and Wizz Air fares taken from the airlines themselves;
+- **Where the prices come from:** [zagflights](https://github.com/zkristo/google-flights) (public), run as `zagflights events data/events.json --out data/flights.json`. It combines:
+  - live FlixBus buses to nearby airports (Zagreb, Ljubljana, Venice, Treviso, Trieste, Bologna, Bergamo, Vienna, Bratislava, Budapest, Belgrade and others), and all the way to the event's city;
+  - Kiwi.com flights, with Ryanair, Wizz Air and easyJet fares taken from the airlines themselves;
   - cheap first flights out of Zagreb.
-  The way out and the way back are priced separately, so you can fly into one airport and out of another.
-- **Which dates:** option 1 arrives on the event's first day and leaves on its last day. Option 2 is always shown: the cheapest trip that is a day off, e.g. "Arrive a day late (Sat 7 Nov) · €50 cheaper", or "€12 more" when the event dates are already the cheapest.
+  Every airport and every day is searched on its own. The way out and the way back are priced separately, so you can fly into one airport and out of another.
 - **Which events:** in-person events with an `airports` list (bus + flight) or a `bus` city (FlixBus alone, for places an easy bus ride from Zagreb such as Ljubljana, Budapest, Graz, Vienna, Trieste or Belgrade). The routine fills in one of the two when it adds an event.
 - **How fresh:** every night the workflow re-prices each event whose prices are older than 20 hours, so every event is re-checked once a day. New or changed events are priced as soon as the routine adds them. The site shows when each price was checked. To refresh by hand, open the repo's **Actions** tab, pick **Travel prices** and press **Run workflow**.
 

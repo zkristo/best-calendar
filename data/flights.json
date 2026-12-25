@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T04:17+01:00",
+ "updatedAt": "2026-12-25T15:24+01:00",
  "origin": "Zagreb",
  "events": {
   "g-1a1029406d87e7fc-1": {
@@ -7,408 +7,590 @@
    "destination": "IST,SAW",
    "out": "2026-12-29",
    "back": "2026-12-31",
-   "format": 3,
-   "mode": "flight",
-   "searchedAt": "2026-12-25T04:17+01:00",
-   "best": [
+   "format": 4,
+   "searchedAt": "2026-12-25T15:23+01:00",
+   "there": [
     {
-     "total": 264.38,
-     "nights": 2,
-     "out": {
-      "airport": "ZAG",
-      "airportName": "Zagreb",
-      "viaFlight": false,
-      "total": 159.0,
-      "wait": null,
-      "overnight": false,
-      "steps": [
-       {
-        "kind": "transfer",
-        "text": "Home → Zagreb airport",
-        "minutes": 45,
-        "price": 8
-       },
-       {
-        "kind": "flight",
-        "hop": false,
-        "from": "ZAG",
-        "to": "SAW",
-        "fromName": "Zagreb",
-        "toName": "Sabiha Gökçen International",
-        "dep": "2026-12-29T09:30",
-        "arr": "2026-12-29T13:40",
-        "approxArrival": false,
-        "minutes": 130,
-        "price": 151.0,
-        "carriers": [
-         "Pegasus"
-        ],
-        "via": [],
-        "source": "kiwi",
-        "url": "https://kiwi.com/u/m6yjpk77gr"
-       }
-      ]
-     },
-     "back": {
-      "airport": "VIE",
-      "airportName": "Vienna",
-      "viaFlight": false,
-      "total": 105.38,
-      "wait": "bus leaves 1h55 after landing",
-      "overnight": false,
-      "steps": [
-       {
-        "kind": "flight",
-        "hop": false,
-        "from": "SAW",
-        "to": "VIE",
-        "fromName": "Sabiha Gökçen International",
-        "toName": "Vienna International Airport",
-        "dep": "2026-12-31T12:30",
-        "arr": "2026-12-31T13:00",
-        "approxArrival": false,
-        "minutes": 150,
-        "price": 67.0,
-        "carriers": [
-         "AJet"
-        ],
-        "via": [],
-        "source": "kiwi",
-        "url": "https://kiwi.com/u/7tx7mcsmry"
-       },
-       {
-        "kind": "bus",
-        "from": "Vienna Airport",
-        "to": "Zagreb",
-        "dep": "2026-12-31T14:55",
-        "arr": "2026-12-31T20:40",
-        "price": 38.38,
-        "changes": 0,
-        "url": "https://shop.flixbus.com/search?departureCity=40df34e5-8646-11e6-9066-549f350fcb0c&arrivalCity=40dea87d-8646-11e6-9066-549f350fcb0c&rideDate=31.12.2026&adult=1&_locale=en",
-        "transfer": {
-         "minutes": 5,
-         "price": 0
-        }
-       }
-      ]
-     }
-    },
-    {
-     "total": 266.0,
-     "nights": 2,
-     "out": {
-      "airport": "ZAG",
-      "airportName": "Zagreb",
-      "viaFlight": false,
-      "total": 159.0,
-      "wait": null,
-      "overnight": false,
-      "steps": [
-       {
-        "kind": "transfer",
-        "text": "Home → Zagreb airport",
-        "minutes": 45,
-        "price": 8
-       },
-       {
-        "kind": "flight",
-        "hop": false,
-        "from": "ZAG",
-        "to": "SAW",
-        "fromName": "Zagreb",
-        "toName": "Sabiha Gökçen International",
-        "dep": "2026-12-29T09:30",
-        "arr": "2026-12-29T13:40",
-        "approxArrival": false,
-        "minutes": 130,
-        "price": 151.0,
-        "carriers": [
-         "Pegasus"
-        ],
-        "via": [],
-        "source": "kiwi",
-        "url": "https://kiwi.com/u/m6yjpk77gr"
-       }
-      ]
-     },
-     "back": {
-      "airport": "ZAG",
-      "airportName": "Zagreb",
-      "viaFlight": false,
-      "total": 107.0,
-      "wait": null,
-      "overnight": false,
-      "steps": [
-       {
-        "kind": "flight",
-        "hop": false,
-        "from": "SAW",
-        "to": "ZAG",
-        "fromName": "Sabiha Gökçen International",
-        "toName": "Zagreb",
-        "dep": "2026-12-31T13:50",
-        "arr": "2026-12-31T14:00",
-        "approxArrival": false,
-        "minutes": 130,
-        "price": 99.0,
-        "carriers": [
-         "Pegasus"
-        ],
-        "via": [],
-        "source": "kiwi",
-        "url": "https://kiwi.com/u/njrgnts73q"
-       },
-       {
-        "kind": "transfer",
-        "text": "Zagreb airport → home",
-        "minutes": 45,
-        "price": 8
-       }
-      ]
-     }
-    },
-    {
-     "total": 270.18,
-     "nights": 2,
-     "out": {
-      "airport": "BUD",
-      "airportName": "Budapest",
-      "viaFlight": false,
-      "total": 164.8,
-      "wait": "6h35 at the airport before take-off · 🌙 overnight wait",
-      "overnight": true,
-      "steps": [
-       {
-        "kind": "bus",
-        "from": "Zagreb",
-        "to": "Budapest Népliget",
-        "dep": "2026-12-28T17:05",
-        "arr": "2026-12-28T21:25",
-        "price": 37.38,
-        "changes": 0,
-        "url": "https://shop.flixbus.com/search?departureCity=40dea87d-8646-11e6-9066-549f350fcb0c&arrivalCity=40de6527-8646-11e6-9066-549f350fcb0c&rideDate=28.12.2026&adult=1&_locale=en",
-        "transfer": {
-         "minutes": 60,
-         "price": 6
-        }
-       },
-       {
-        "kind": "flight",
-        "hop": false,
-        "from": "BUD",
-        "to": "IST",
-        "fromName": "Budapest Ferenc Liszt International",
-        "toName": "Istanbul Airport",
-        "dep": "2026-12-29T05:00",
-        "arr": "2026-12-29T09:15",
-        "approxArrival": false,
-        "minutes": 135,
-        "price": 121.42,
-        "carriers": [
-         "Wizz Air"
-        ],
-        "via": [],
-        "source": "wizz",
-        "url": "https://wizzair.com/en-gb/booking/select-flight/BUD/IST/2026-12-29/null/1/0/0/null"
-       }
-      ]
-     },
-     "back": {
-      "airport": "VIE",
-      "airportName": "Vienna",
-      "viaFlight": false,
-      "total": 105.38,
-      "wait": "bus leaves 1h55 after landing",
-      "overnight": false,
-      "steps": [
-       {
-        "kind": "flight",
-        "hop": false,
-        "from": "SAW",
-        "to": "VIE",
-        "fromName": "Sabiha Gökçen International",
-        "toName": "Vienna International Airport",
-        "dep": "2026-12-31T12:30",
-        "arr": "2026-12-31T13:00",
-        "approxArrival": false,
-        "minutes": 150,
-        "price": 67.0,
-        "carriers": [
-         "AJet"
-        ],
-        "via": [],
-        "source": "kiwi",
-        "url": "https://kiwi.com/u/7tx7mcsmry"
-       },
-       {
-        "kind": "bus",
-        "from": "Vienna Airport",
-        "to": "Zagreb",
-        "dep": "2026-12-31T14:55",
-        "arr": "2026-12-31T20:40",
-        "price": 38.38,
-        "changes": 0,
-        "url": "https://shop.flixbus.com/search?departureCity=40df34e5-8646-11e6-9066-549f350fcb0c&arrivalCity=40dea87d-8646-11e6-9066-549f350fcb0c&rideDate=31.12.2026&adult=1&_locale=en",
-        "transfer": {
-         "minutes": 5,
-         "price": 0
-        }
-       }
-      ]
-     }
-    }
-   ],
-   "alternative": {
-    "total": 242.65,
-    "nights": 1,
-    "out": {
-     "airport": "BUD",
-     "airportName": "Budapest",
-     "viaFlight": false,
-     "total": 137.27,
-     "wait": "4h50 at the airport before take-off · 🌙 overnight wait",
-     "overnight": true,
-     "steps": [
+     "day": "2026-12-27",
+     "options": [
       {
-       "kind": "bus",
-       "from": "Zagreb",
-       "to": "Budapest Népliget",
-       "dep": "2026-12-29T18:50",
-       "arr": "2026-12-29T23:10",
-       "price": 36.38,
-       "changes": 0,
-       "url": "https://shop.flixbus.com/search?departureCity=40dea87d-8646-11e6-9066-549f350fcb0c&arrivalCity=40de6527-8646-11e6-9066-549f350fcb0c&rideDate=29.12.2026&adult=1&_locale=en",
-       "transfer": {
-        "minutes": 60,
-        "price": 6
-       }
-      },
-      {
-       "kind": "flight",
-       "hop": false,
-       "from": "BUD",
-       "to": "IST",
-       "fromName": "Budapest Ferenc Liszt International",
-       "toName": "Istanbul Airport",
-       "dep": "2026-12-30T05:00",
-       "arr": "2026-12-30T09:15",
-       "approxArrival": false,
-       "minutes": 135,
-       "price": 94.89,
-       "carriers": [
-        "Wizz Air"
-       ],
-       "via": [],
-       "source": "wizz",
-       "url": "https://wizzair.com/en-gb/booking/select-flight/BUD/IST/2026-12-30/null/1/0/0/null"
+       "mode": "fly",
+       "airport": "BTS",
+       "airportName": "Bratislava",
+       "total": 254.87,
+       "minutes": 1530,
+       "steps": [
+        {
+         "kind": "bus",
+         "from": "Zagreb",
+         "to": "Bratislava centre (Most SNP)",
+         "dep": "2026-12-26T18:30",
+         "arr": "2026-12-27T02:10",
+         "minutes": 460,
+         "price": 59.37,
+         "changes": 1,
+         "url": "https://shop.flixbus.com/search?departureCity=40dea87d-8646-11e6-9066-549f350fcb0c&arrivalCity=40de54de-8646-11e6-9066-549f350fcb0c&rideDate=26.12.2026&adult=1&_locale=en",
+         "transfer": {
+          "minutes": 35,
+          "price": 1.5
+         }
+        },
+        {
+         "kind": "flight",
+         "hop": false,
+         "from": "BTS",
+         "to": "SAW",
+         "fromName": "Bratislava Airport",
+         "toName": "Sabiha Gökçen International",
+         "fromCity": "Bratislava",
+         "toCity": "Istanbul",
+         "dep": "2026-12-27T05:50",
+         "arr": "2026-12-27T22:00",
+         "approxArrival": false,
+         "minutes": 850,
+         "price": 194.0,
+         "carriers": [
+          "Wizz Air",
+          "Pegasus"
+         ],
+         "via": [
+          "SJJ"
+         ],
+         "parts": [
+          {
+           "from": "BTS",
+           "to": "SJJ",
+           "fromName": "Bratislava Airport",
+           "toName": "Sarajevo International",
+           "fromCity": "Bratislava",
+           "toCity": "Sarajevo",
+           "dep": "2026-12-27T05:50",
+           "arr": "2026-12-27T07:00",
+           "minutes": 70,
+           "carrier": "Wizz Air"
+          },
+          {
+           "from": "SJJ",
+           "to": "SAW",
+           "fromName": "Sarajevo International",
+           "toName": "Sabiha Gökçen International",
+           "fromCity": "Sarajevo",
+           "toCity": "Istanbul",
+           "dep": "2026-12-27T18:10",
+           "arr": "2026-12-27T22:00",
+           "minutes": 110,
+           "carrier": "Pegasus"
+          }
+         ],
+         "source": "kiwi",
+         "url": "https://kiwi.com/u/7khdbhb7fw"
+        }
+       ]
       }
      ]
     },
-    "back": {
-     "airport": "VIE",
-     "airportName": "Vienna",
-     "viaFlight": false,
-     "total": 105.38,
-     "wait": "bus leaves 1h55 after landing",
-     "overnight": false,
-     "steps": [
+    {
+     "day": "2026-12-28",
+     "options": [
       {
-       "kind": "flight",
-       "hop": false,
-       "from": "SAW",
-       "to": "VIE",
-       "fromName": "Sabiha Gökçen International",
-       "toName": "Vienna International Airport",
-       "dep": "2026-12-31T12:30",
-       "arr": "2026-12-31T13:00",
-       "approxArrival": false,
-       "minutes": 150,
-       "price": 67.0,
-       "carriers": [
-        "AJet"
-       ],
-       "via": [],
-       "source": "kiwi",
-       "url": "https://kiwi.com/u/7tx7mcsmry"
+       "mode": "fly",
+       "airport": "BUD",
+       "airportName": "Budapest",
+       "total": 178.2,
+       "minutes": 745,
+       "steps": [
+        {
+         "kind": "bus",
+         "from": "Zagreb",
+         "to": "Budapest Népliget",
+         "dep": "2026-12-27T18:50",
+         "arr": "2026-12-27T23:10",
+         "minutes": 260,
+         "price": 40.38,
+         "changes": 0,
+         "url": "https://shop.flixbus.com/search?departureCity=40dea87d-8646-11e6-9066-549f350fcb0c&arrivalCity=40de6527-8646-11e6-9066-549f350fcb0c&rideDate=27.12.2026&adult=1&_locale=en",
+         "transfer": {
+          "minutes": 60,
+          "price": 6
+         }
+        },
+        {
+         "kind": "flight",
+         "hop": false,
+         "from": "BUD",
+         "to": "IST",
+         "fromName": "Budapest Ferenc Liszt International",
+         "toName": "Istanbul Airport",
+         "fromCity": "Budapest",
+         "toCity": "Istanbul",
+         "dep": "2026-12-28T05:00",
+         "arr": "2026-12-28T09:15",
+         "approxArrival": false,
+         "minutes": 135,
+         "price": 131.82,
+         "carriers": [
+          "Wizz Air"
+         ],
+         "via": [],
+         "parts": [],
+         "source": "wizz",
+         "url": "https://wizzair.com/en-gb/booking/select-flight/BUD/IST/2026-12-28/null/1/0/0/null"
+        }
+       ]
       },
       {
-       "kind": "bus",
-       "from": "Vienna Airport",
-       "to": "Zagreb",
-       "dep": "2026-12-31T14:55",
-       "arr": "2026-12-31T20:40",
-       "price": 38.38,
-       "changes": 0,
-       "url": "https://shop.flixbus.com/search?departureCity=40df34e5-8646-11e6-9066-549f350fcb0c&arrivalCity=40dea87d-8646-11e6-9066-549f350fcb0c&rideDate=31.12.2026&adult=1&_locale=en",
-       "transfer": {
-        "minutes": 5,
-        "price": 0
-       }
+       "mode": "fly",
+       "airport": "ZAG",
+       "airportName": "Zagreb",
+       "total": 192.0,
+       "minutes": 645,
+       "steps": [
+        {
+         "kind": "transfer",
+         "text": "Home → Zagreb airport",
+         "minutes": 45,
+         "price": 8
+        },
+        {
+         "kind": "flight",
+         "hop": false,
+         "from": "ZAG",
+         "to": "SAW",
+         "fromName": "Zagreb",
+         "toName": "Sabiha Gökçen International",
+         "fromCity": "Zagreb",
+         "toCity": "Istanbul",
+         "dep": "2026-12-28T08:15",
+         "arr": "2026-12-28T21:00",
+         "approxArrival": false,
+         "minutes": 645,
+         "price": 184.0,
+         "carriers": [
+          "Air Serbia",
+          "Pegasus"
+         ],
+         "via": [
+          "BEG",
+          "SKP"
+         ],
+         "parts": [
+          {
+           "from": "ZAG",
+           "to": "BEG",
+           "fromName": "Zagreb",
+           "toName": "Belgrade Nikola Tesla",
+           "fromCity": "Zagreb",
+           "toCity": "Belgrade",
+           "dep": "2026-12-28T08:15",
+           "arr": "2026-12-28T09:30",
+           "minutes": 75,
+           "carrier": "Air Serbia"
+          },
+          {
+           "from": "BEG",
+           "to": "SKP",
+           "fromName": "Belgrade Nikola Tesla",
+           "toName": "Skopje Alexander the Great",
+           "fromCity": "Belgrade",
+           "toCity": "Skopje",
+           "dep": "2026-12-28T13:20",
+           "arr": "2026-12-28T14:35",
+           "minutes": 75,
+           "carrier": "Air Serbia"
+          },
+          {
+           "from": "SKP",
+           "to": "SAW",
+           "fromName": "Skopje Alexander the Great",
+           "toName": "Sabiha Gökçen International",
+           "fromCity": "Skopje",
+           "toCity": "Istanbul",
+           "dep": "2026-12-28T17:35",
+           "arr": "2026-12-28T21:00",
+           "minutes": 85,
+           "carrier": "Pegasus"
+          }
+         ],
+         "source": "kiwi",
+         "url": "https://kiwi.com/u/3ksm2sr7x3"
+        }
+       ]
       }
      ]
     },
-    "arriveShift": 1,
-    "leaveShift": 0,
-    "saving": 21.73
-   },
-   "baseline": 266.0,
-   "grid": [
     {
-     "out": "2026-12-28",
-     "back": "2026-12-30",
-     "total": 248.26
+     "day": "2026-12-29",
+     "options": [
+      {
+       "mode": "fly",
+       "airport": "BUD",
+       "airportName": "Budapest",
+       "total": 143.27,
+       "minutes": 911,
+       "steps": [
+        {
+         "kind": "bus",
+         "from": "Zagreb",
+         "to": "Budapest Mexikói út",
+         "dep": "2026-12-28T23:59",
+         "arr": "2026-12-29T05:50",
+         "minutes": 351,
+         "price": 42.38,
+         "changes": 0,
+         "url": "https://shop.flixbus.com/search?departureCity=40dea87d-8646-11e6-9066-549f350fcb0c&arrivalCity=40de6527-8646-11e6-9066-549f350fcb0c&rideDate=28.12.2026&adult=1&_locale=en",
+         "transfer": {
+          "minutes": 60,
+          "price": 6
+         }
+        },
+        {
+         "kind": "flight",
+         "hop": false,
+         "from": "BUD",
+         "to": "IST",
+         "fromName": "Budapest Ferenc Liszt International",
+         "toName": "Istanbul Airport",
+         "fromCity": "Budapest",
+         "toCity": "Istanbul",
+         "dep": "2026-12-29T12:55",
+         "arr": "2026-12-29T17:10",
+         "approxArrival": false,
+         "minutes": 135,
+         "price": 94.89,
+         "carriers": [
+          "Wizz Air"
+         ],
+         "via": [],
+         "parts": [],
+         "source": "wizz",
+         "url": "https://wizzair.com/en-gb/booking/select-flight/BUD/IST/2026-12-29/null/1/0/0/null"
+        }
+       ]
+      },
+      {
+       "mode": "fly",
+       "airport": "ZAG",
+       "airportName": "Zagreb",
+       "total": 159.0,
+       "minutes": 130,
+       "steps": [
+        {
+         "kind": "transfer",
+         "text": "Home → Zagreb airport",
+         "minutes": 45,
+         "price": 8
+        },
+        {
+         "kind": "flight",
+         "hop": false,
+         "from": "ZAG",
+         "to": "SAW",
+         "fromName": "Zagreb",
+         "toName": "Sabiha Gökçen International",
+         "fromCity": "Zagreb",
+         "toCity": "Istanbul",
+         "dep": "2026-12-29T09:30",
+         "arr": "2026-12-29T13:40",
+         "approxArrival": false,
+         "minutes": 130,
+         "price": 151.0,
+         "carriers": [
+          "Pegasus"
+         ],
+         "via": [],
+         "parts": [],
+         "source": "kiwi",
+         "url": "https://kiwi.com/u/zfgz84cnh7"
+        }
+       ]
+      }
+     ]
     },
     {
-     "out": "2026-12-28",
-     "back": "2026-12-31",
-     "total": 246.26
-    },
-    {
-     "out": "2026-12-28",
-     "back": "2027-01-01",
-     "total": 252.25
-    },
-    {
-     "out": "2026-12-29",
-     "back": "2026-12-30",
-     "total": 266.38
-    },
-    {
-     "out": "2026-12-29",
-     "back": "2026-12-31",
-     "total": 264.38
-    },
-    {
-     "out": "2026-12-29",
-     "back": "2027-01-01",
-     "total": 270.37
-    },
-    {
-     "out": "2026-12-30",
-     "back": "2026-12-30",
-     "total": 244.65
-    },
-    {
-     "out": "2026-12-30",
-     "back": "2026-12-31",
-     "total": 242.65
-    },
-    {
-     "out": "2026-12-30",
-     "back": "2027-01-01",
-     "total": 248.64
+     "day": "2026-12-30",
+     "options": [
+      {
+       "mode": "fly",
+       "airport": "LJU",
+       "airportName": "Ljubljana",
+       "total": 143.38,
+       "minutes": 455,
+       "steps": [
+        {
+         "kind": "bus",
+         "from": "Zagreb",
+         "to": "Ljubljana",
+         "dep": "2026-12-30T07:15",
+         "arr": "2026-12-30T09:36",
+         "minutes": 141,
+         "price": 16.38,
+         "changes": 0,
+         "url": "https://shop.flixbus.com/search?departureCity=40dea87d-8646-11e6-9066-549f350fcb0c&arrivalCity=40de8044-8646-11e6-9066-549f350fcb0c&rideDate=30.12.2026&adult=1&_locale=en",
+         "transfer": {
+          "minutes": 50,
+          "price": 5
+         }
+        },
+        {
+         "kind": "flight",
+         "hop": false,
+         "from": "LJU",
+         "to": "SAW",
+         "fromName": "Ljubljana Jože Pučnik",
+         "toName": "Sabiha Gökçen International",
+         "fromCity": "Ljubljana",
+         "toCity": "Istanbul",
+         "dep": "2026-12-30T12:35",
+         "arr": "2026-12-30T16:50",
+         "approxArrival": false,
+         "minutes": 135,
+         "price": 122.0,
+         "carriers": [
+          "Pegasus"
+         ],
+         "via": [],
+         "parts": [],
+         "source": "kiwi",
+         "url": "https://kiwi.com/u/zmb52ks5x7"
+        }
+       ]
+      }
+     ]
     }
    ],
-   "warnings": [
-    "Flight search BGY→ZAG failed: Kiwi search error: Something went wrong.",
-    "Flight search IST,SAW→CRL failed: Kiwi search error: Something went wrong.",
-    "Flight search CRL→ZAG failed: Kiwi search error: Something went wrong.",
-    "Flight search IST,SAW→MLA failed: Kiwi search error: Something went wrong.",
-    "Flight search MLA→ZAG failed: Kiwi search error: Something went wrong.",
-    "Flight search BVA→ZAG failed: Kiwi search error: Something went wrong.",
-    "Flight search IST,SAW→BVA failed: Kiwi search error: Something went wrong.",
-    "Flight search IST,SAW→AGP failed: Kiwi search error: Something went wrong.",
-    "Flight search AGP→ZAG failed: Kiwi search error: Something went wrong."
+   "home": [
+    {
+     "day": "2026-12-30",
+     "options": [
+      {
+       "mode": "fly",
+       "airport": "LJU",
+       "airportName": "Ljubljana",
+       "total": 105.88,
+       "minutes": 635,
+       "steps": [
+        {
+         "kind": "flight",
+         "hop": false,
+         "from": "SAW",
+         "to": "LJU",
+         "fromName": "Sabiha Gökçen International",
+         "toName": "Ljubljana Jože Pučnik",
+         "fromCity": "Istanbul",
+         "toCity": "Ljubljana",
+         "dep": "2026-12-30T11:30",
+         "arr": "2026-12-30T11:45",
+         "approxArrival": false,
+         "minutes": 135,
+         "price": 84.0,
+         "carriers": [
+          "Pegasus"
+         ],
+         "via": [],
+         "parts": [],
+         "source": "kiwi",
+         "url": "https://kiwi.com/u/76gtux56b8"
+        },
+        {
+         "kind": "bus",
+         "from": "Ljubljana",
+         "to": "Zagreb",
+         "dep": "2026-12-30T17:25",
+         "arr": "2026-12-30T20:05",
+         "minutes": 160,
+         "price": 16.88,
+         "changes": 0,
+         "url": "https://shop.flixbus.com/search?departureCity=40de8044-8646-11e6-9066-549f350fcb0c&arrivalCity=40dea87d-8646-11e6-9066-549f350fcb0c&rideDate=30.12.2026&adult=1&_locale=en",
+         "transfer": {
+          "minutes": 50,
+          "price": 5
+         }
+        }
+       ]
+      },
+      {
+       "mode": "fly",
+       "airport": "BUD",
+       "airportName": "Budapest",
+       "total": 131.37,
+       "minutes": 535,
+       "steps": [
+        {
+         "kind": "flight",
+         "hop": false,
+         "from": "IST",
+         "to": "BUD",
+         "fromName": "Istanbul Airport",
+         "toName": "Budapest Ferenc Liszt International",
+         "fromCity": "Istanbul",
+         "toCity": "Budapest",
+         "dep": "2026-12-30T09:55",
+         "arr": "2026-12-30T10:00",
+         "approxArrival": false,
+         "minutes": 125,
+         "price": 79.99,
+         "carriers": [
+          "Wizz Air"
+         ],
+         "via": [],
+         "parts": [],
+         "source": "wizz",
+         "url": "https://wizzair.com/en-gb/booking/select-flight/IST/BUD/2026-12-30/null/1/0/0/null"
+        },
+        {
+         "kind": "bus",
+         "from": "Budapest Népliget",
+         "to": "Zagreb",
+         "dep": "2026-12-30T12:30",
+         "arr": "2026-12-30T16:50",
+         "minutes": 260,
+         "price": 45.38,
+         "changes": 0,
+         "url": "https://shop.flixbus.com/search?departureCity=40de6527-8646-11e6-9066-549f350fcb0c&arrivalCity=40dea87d-8646-11e6-9066-549f350fcb0c&rideDate=30.12.2026&adult=1&_locale=en",
+         "transfer": {
+          "minutes": 60,
+          "price": 6
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "day": "2026-12-31",
+     "options": [
+      {
+       "mode": "fly",
+       "airport": "ZAG",
+       "airportName": "Zagreb",
+       "total": 107.0,
+       "minutes": 130,
+       "steps": [
+        {
+         "kind": "flight",
+         "hop": false,
+         "from": "SAW",
+         "to": "ZAG",
+         "fromName": "Sabiha Gökçen International",
+         "toName": "Zagreb",
+         "fromCity": "Istanbul",
+         "toCity": "Zagreb",
+         "dep": "2026-12-31T13:50",
+         "arr": "2026-12-31T14:00",
+         "approxArrival": false,
+         "minutes": 130,
+         "price": 99.0,
+         "carriers": [
+          "Pegasus"
+         ],
+         "via": [],
+         "parts": [],
+         "source": "kiwi",
+         "url": "https://kiwi.com/u/7y33djknpj"
+        },
+        {
+         "kind": "transfer",
+         "text": "Zagreb airport → home",
+         "minutes": 45,
+         "price": 8
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "day": "2027-01-01",
+     "options": [
+      {
+       "mode": "fly",
+       "airport": "BUD",
+       "airportName": "Budapest",
+       "total": 116.37,
+       "minutes": 535,
+       "steps": [
+        {
+         "kind": "flight",
+         "hop": false,
+         "from": "IST",
+         "to": "BUD",
+         "fromName": "Istanbul Airport",
+         "toName": "Budapest Ferenc Liszt International",
+         "fromCity": "Istanbul",
+         "toCity": "Budapest",
+         "dep": "2027-01-01T09:55",
+         "arr": "2027-01-01T10:00",
+         "approxArrival": false,
+         "minutes": 125,
+         "price": 69.99,
+         "carriers": [
+          "Wizz Air"
+         ],
+         "via": [],
+         "parts": [],
+         "source": "wizz",
+         "url": "https://wizzair.com/en-gb/booking/select-flight/IST/BUD/2027-01-01/null/1/0/0/null"
+        },
+        {
+         "kind": "bus",
+         "from": "Budapest Népliget",
+         "to": "Zagreb",
+         "dep": "2027-01-01T12:30",
+         "arr": "2027-01-01T16:50",
+         "minutes": 260,
+         "price": 40.38,
+         "changes": 0,
+         "url": "https://shop.flixbus.com/search?departureCity=40de6527-8646-11e6-9066-549f350fcb0c&arrivalCity=40dea87d-8646-11e6-9066-549f350fcb0c&rideDate=01.01.2027&adult=1&_locale=en",
+         "transfer": {
+          "minutes": 60,
+          "price": 6
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "day": "2027-01-02",
+     "options": [
+      {
+       "mode": "fly",
+       "airport": "ZAG",
+       "airportName": "Zagreb",
+       "total": 96.0,
+       "minutes": 130,
+       "steps": [
+        {
+         "kind": "flight",
+         "hop": false,
+         "from": "SAW",
+         "to": "ZAG",
+         "fromName": "Sabiha Gökçen International",
+         "toName": "Zagreb",
+         "fromCity": "Istanbul",
+         "toCity": "Zagreb",
+         "dep": "2027-01-02T13:50",
+         "arr": "2027-01-02T14:00",
+         "approxArrival": false,
+         "minutes": 130,
+         "price": 88.0,
+         "carriers": [
+          "Pegasus"
+         ],
+         "via": [],
+         "parts": [],
+         "source": "kiwi",
+         "url": "https://kiwi.com/u/2rkcbgx5gw"
+        },
+        {
+         "kind": "transfer",
+         "text": "Zagreb airport → home",
+         "minutes": 45,
+         "price": 8
+        }
+       ]
+      }
+     ]
+    }
    ]
   },
   "g-1a2387968af5f072-1": {
@@ -416,40 +598,1042 @@
    "destination": "LYS",
    "out": "2027-04-14",
    "back": "2027-04-18",
-   "format": 3,
-   "mode": "flight",
-   "searchedAt": "2026-12-25T04:17+01:00",
-   "best": [],
-   "alternative": null,
-   "baseline": null,
-   "grid": [],
-   "warnings": [
-    "Flight search ZAG→LYS failed: Kiwi search error: Something went wrong.",
-    "Flight search TRS→LYS failed: Kiwi search error: Something went wrong.",
-    "Flight search TSF→LYS failed: Kiwi search error: Something went wrong.",
-    "Flight search VIE→LYS failed: Kiwi search error: Something went wrong.",
-    "Flight search BTS→LYS failed: Kiwi search error: Something went wrong.",
-    "Flight search BUD→LYS failed: Kiwi search error: Something went wrong.",
-    "Flight search BEG→LYS failed: Kiwi search error: Something went wrong.",
-    "Flight search SPU→LYS failed: Kiwi search error: Something went wrong.",
-    "Flight search OSI→LYS failed: Kiwi search error: Something went wrong.",
-    "Flight search LYS→ZAG failed: Kiwi search error: Something went wrong.",
-    "Flight search LYS→LJU failed: Kiwi search error: Something went wrong.",
-    "Flight search ZAD→LYS failed: Kiwi search error: Something went wrong.",
-    "Flight search LYS→GRZ failed: Kiwi search error: Something went wrong.",
-    "Flight search LYS→TRS failed: Kiwi search error: Something went wrong.",
-    "Flight search LYS→VCE failed: Kiwi search error: Something went wrong.",
-    "Flight search LYS→TSF failed: Kiwi search error: Something went wrong.",
-    "Flight search LYS→VIE failed: Kiwi search error: Something went wrong.",
-    "Flight search LYS→BUD failed: Kiwi search error: Something went wrong.",
-    "Flight search LYS→BTS failed: Kiwi search error: Something went wrong.",
-    "Flight search LYS→BEG failed: Kiwi search error: Something went wrong.",
-    "Flight search LYS→ZAD failed: Kiwi search error: Something went wrong.",
-    "Flight search LYS→SPU failed: Kiwi search error: Something went wrong.",
-    "Flight search LYS→OSI failed: Kiwi search error: Something went wrong.",
-    "No return flights found from LYS to the nearby airports around 2027-04-18.",
-    "Flight search Europe→ZAG under €50 failed: Kiwi search error: Something went wrong.",
-    "Flight search ZAG→Europe under €50 failed: Kiwi search error: Something went wrong."
+   "format": 4,
+   "searchedAt": "2026-12-25T15:24+01:00",
+   "there": [
+    {
+     "day": "2027-04-12",
+     "options": [
+      {
+       "mode": "fly",
+       "airport": "VCE",
+       "airportName": "Venice Marco Polo",
+       "total": 52.37,
+       "minutes": 690,
+       "steps": [
+        {
+         "kind": "bus",
+         "from": "Zagreb",
+         "to": "Venice (Airport VCE)",
+         "dep": "2027-04-12T07:30",
+         "arr": "2027-04-12T14:00",
+         "minutes": 390,
+         "price": 20.38,
+         "changes": 0,
+         "url": "https://shop.flixbus.com/search?departureCity=40dea87d-8646-11e6-9066-549f350fcb0c&arrivalCity=b2a6981d-00be-40c6-9141-57e4977b409f&rideDate=12.04.2027&adult=1&_locale=en",
+         "transfer": {
+          "minutes": 5,
+          "price": 0
+         }
+        },
+        {
+         "kind": "flight",
+         "hop": false,
+         "from": "VCE",
+         "to": "LYS",
+         "fromName": "Venice Marco Polo",
+         "toName": "Lyon–Saint-Exupéry",
+         "fromCity": "Venice",
+         "toCity": "Lyon",
+         "dep": "2027-04-12T17:35",
+         "arr": "2027-04-12T19:00",
+         "approxArrival": false,
+         "minutes": 85,
+         "price": 31.99,
+         "carriers": [
+          "easyJet"
+         ],
+         "via": [],
+         "parts": [],
+         "source": "easyjet",
+         "url": "https://www.easyjet.com/deeplink?lang=EN&dep=VCE&dest=LYS&dd=2027-04-12&apax=1&cpax=0&ipax=0&isOneWay=on&SearchFrom=SearchPod"
+        }
+       ]
+      },
+      {
+       "mode": "fly",
+       "airport": "ZAG",
+       "airportName": "Zagreb",
+       "total": 97.0,
+       "minutes": 375,
+       "steps": [
+        {
+         "kind": "transfer",
+         "text": "Home → Zagreb airport",
+         "minutes": 45,
+         "price": 8
+        },
+        {
+         "kind": "flight",
+         "hop": false,
+         "from": "ZAG",
+         "to": "LYS",
+         "fromName": "Zagreb",
+         "toName": "Lyon–Saint-Exupéry",
+         "fromCity": "Zagreb",
+         "toCity": "Lyon",
+         "dep": "2027-04-12T09:05",
+         "arr": "2027-04-12T15:20",
+         "approxArrival": false,
+         "minutes": 375,
+         "price": 89.0,
+         "carriers": [
+          "Ryanair",
+          "Volotea"
+         ],
+         "via": [
+          "PMI"
+         ],
+         "parts": [
+          {
+           "from": "ZAG",
+           "to": "PMI",
+           "fromName": "Zagreb",
+           "toName": "Palma de Mallorca",
+           "fromCity": "Zagreb",
+           "toCity": "Palma, Majorca",
+           "dep": "2027-04-12T09:05",
+           "arr": "2027-04-12T11:25",
+           "minutes": 140,
+           "carrier": "Ryanair"
+          },
+          {
+           "from": "PMI",
+           "to": "LYS",
+           "fromName": "Palma de Mallorca",
+           "toName": "Lyon–Saint-Exupéry",
+           "fromCity": "Palma, Majorca",
+           "toCity": "Lyon",
+           "dep": "2027-04-12T13:45",
+           "arr": "2027-04-12T15:20",
+           "minutes": 95,
+           "carrier": "Volotea"
+          }
+         ],
+         "source": "kiwi",
+         "url": "https://kiwi.com/u/d6n4jqr5hq"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "day": "2027-04-13",
+     "options": [
+      {
+       "mode": "fly",
+       "airport": "VCE",
+       "airportName": "Venice Marco Polo",
+       "total": 59.38,
+       "minutes": 785,
+       "steps": [
+        {
+         "kind": "bus",
+         "from": "Zagreb",
+         "to": "Venice (Airport VCE)",
+         "dep": "2027-04-13T07:30",
+         "arr": "2027-04-13T14:00",
+         "minutes": 390,
+         "price": 19.38,
+         "changes": 0,
+         "url": "https://shop.flixbus.com/search?departureCity=40dea87d-8646-11e6-9066-549f350fcb0c&arrivalCity=b2a6981d-00be-40c6-9141-57e4977b409f&rideDate=13.04.2027&adult=1&_locale=en",
+         "transfer": {
+          "minutes": 5,
+          "price": 0
+         }
+        },
+        {
+         "kind": "flight",
+         "hop": false,
+         "from": "VCE",
+         "to": "LYS",
+         "fromName": "Venice Marco Polo",
+         "toName": "Lyon–Saint-Exupéry",
+         "fromCity": "Venice",
+         "toCity": "Lyon",
+         "dep": "2027-04-13T19:10",
+         "arr": "2027-04-13T20:35",
+         "approxArrival": false,
+         "minutes": 85,
+         "price": 40.0,
+         "carriers": [
+          "Volotea"
+         ],
+         "via": [],
+         "parts": [],
+         "source": "kiwi",
+         "url": "https://kiwi.com/u/6fnm6npg8k"
+        }
+       ]
+      },
+      {
+       "mode": "fly",
+       "airport": "ZAG",
+       "airportName": "Zagreb",
+       "total": 97.0,
+       "minutes": 380,
+       "steps": [
+        {
+         "kind": "transfer",
+         "text": "Home → Zagreb airport",
+         "minutes": 45,
+         "price": 8
+        },
+        {
+         "kind": "flight",
+         "hop": false,
+         "from": "ZAG",
+         "to": "LYS",
+         "fromName": "Zagreb",
+         "toName": "Lyon–Saint-Exupéry",
+         "fromCity": "Zagreb",
+         "toCity": "Lyon",
+         "dep": "2027-04-13T09:35",
+         "arr": "2027-04-13T15:55",
+         "approxArrival": false,
+         "minutes": 380,
+         "price": 89.0,
+         "carriers": [
+          "Ryanair",
+          "easyJet"
+         ],
+         "via": [
+          "PMI"
+         ],
+         "parts": [
+          {
+           "from": "ZAG",
+           "to": "PMI",
+           "fromName": "Zagreb",
+           "toName": "Palma de Mallorca",
+           "fromCity": "Zagreb",
+           "toCity": "Palma, Majorca",
+           "dep": "2027-04-13T09:35",
+           "arr": "2027-04-13T11:55",
+           "minutes": 140,
+           "carrier": "Ryanair"
+          },
+          {
+           "from": "PMI",
+           "to": "LYS",
+           "fromName": "Palma de Mallorca",
+           "toName": "Lyon–Saint-Exupéry",
+           "fromCity": "Palma, Majorca",
+           "toCity": "Lyon",
+           "dep": "2027-04-13T14:20",
+           "arr": "2027-04-13T15:55",
+           "minutes": 95,
+           "carrier": "easyJet"
+          }
+         ],
+         "source": "kiwi",
+         "url": "https://kiwi.com/u/y629j4wwph"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "day": "2027-04-14",
+     "options": [
+      {
+       "mode": "bus",
+       "airport": null,
+       "airportName": null,
+       "total": 64.37,
+       "minutes": 1070,
+       "steps": [
+        {
+         "kind": "bus",
+         "from": "Zagreb",
+         "to": "Lyon (Gerland)",
+         "dep": "2027-04-13T20:45",
+         "arr": "2027-04-14T14:35",
+         "minutes": 1070,
+         "price": 64.37,
+         "changes": 1,
+         "url": "https://shop.flixbus.com/search?departureCity=40dea87d-8646-11e6-9066-549f350fcb0c&arrivalCity=40df89c1-8646-11e6-9066-549f350fcb0c&rideDate=13.04.2027&adult=1&_locale=en",
+         "transfer": null
+        }
+       ]
+      },
+      {
+       "mode": "fly",
+       "airport": "MLA",
+       "airportName": "Malta International",
+       "total": 116.0,
+       "minutes": 870,
+       "steps": [
+        {
+         "kind": "transfer",
+         "text": "Home → Zagreb airport",
+         "minutes": 45,
+         "price": 8
+        },
+        {
+         "kind": "flight",
+         "hop": true,
+         "from": "ZAG",
+         "to": "MLA",
+         "fromName": "Zagreb",
+         "toName": "Malta International",
+         "fromCity": "Zagreb",
+         "toCity": "Malta",
+         "dep": "2027-04-14T08:15",
+         "arr": "2027-04-14T10:15",
+         "approxArrival": false,
+         "minutes": 120,
+         "price": 32.0,
+         "carriers": [
+          "Ryanair"
+         ],
+         "via": [],
+         "parts": [],
+         "source": "kiwi",
+         "url": "https://kiwi.com/u/kgyfy7xv8c"
+        },
+        {
+         "kind": "flight",
+         "hop": false,
+         "from": "MLA",
+         "to": "LYS",
+         "fromName": "Malta International",
+         "toName": "Lyon–Saint-Exupéry",
+         "fromCity": "Malta",
+         "toCity": "Lyon",
+         "dep": "2027-04-14T14:20",
+         "arr": "2027-04-14T22:45",
+         "approxArrival": false,
+         "minutes": 505,
+         "price": 76.0,
+         "carriers": [
+          "Wizz Air Malta",
+          "easyJet"
+         ],
+         "via": [
+          "FCO"
+         ],
+         "parts": [
+          {
+           "from": "MLA",
+           "to": "FCO",
+           "fromName": "Malta International",
+           "toName": "Leonardo da Vinci–Fiumicino Airport",
+           "fromCity": "Malta",
+           "toCity": "Rome",
+           "dep": "2027-04-14T14:20",
+           "arr": "2027-04-14T16:00",
+           "minutes": 100,
+           "carrier": "Wizz Air Malta"
+          },
+          {
+           "from": "FCO",
+           "to": "LYS",
+           "fromName": "Leonardo da Vinci–Fiumicino Airport",
+           "toName": "Lyon–Saint-Exupéry",
+           "fromCity": "Rome",
+           "toCity": "Lyon",
+           "dep": "2027-04-14T21:05",
+           "arr": "2027-04-14T22:45",
+           "minutes": 100,
+           "carrier": "easyJet"
+          }
+         ],
+         "source": "kiwi",
+         "url": "https://kiwi.com/u/9ssbpy63s5"
+        }
+       ]
+      },
+      {
+       "mode": "fly",
+       "airport": "MLA",
+       "airportName": "Malta International",
+       "total": 158.0,
+       "minutes": 640,
+       "steps": [
+        {
+         "kind": "transfer",
+         "text": "Home → Zagreb airport",
+         "minutes": 45,
+         "price": 8
+        },
+        {
+         "kind": "flight",
+         "hop": true,
+         "from": "ZAG",
+         "to": "MLA",
+         "fromName": "Zagreb",
+         "toName": "Malta International",
+         "fromCity": "Zagreb",
+         "toCity": "Malta",
+         "dep": "2027-04-14T10:15",
+         "arr": "2027-04-14T12:15",
+         "approxArrival": false,
+         "minutes": 120,
+         "price": 48.0,
+         "carriers": [
+          "Ryanair"
+         ],
+         "via": [],
+         "parts": [],
+         "source": "kiwi",
+         "url": "https://kiwi.com/u/gsd85hg6f9"
+        },
+        {
+         "kind": "flight",
+         "hop": false,
+         "from": "MLA",
+         "to": "LYS",
+         "fromName": "Malta International",
+         "toName": "Lyon–Saint-Exupéry",
+         "fromCity": "Malta",
+         "toCity": "Lyon",
+         "dep": "2027-04-14T18:35",
+         "arr": "2027-04-14T20:55",
+         "approxArrival": false,
+         "minutes": 140,
+         "price": 102.0,
+         "carriers": [
+          "Air France"
+         ],
+         "via": [],
+         "parts": [],
+         "source": "kiwi",
+         "url": "https://kiwi.com/u/dhtjq9jsu7"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "day": "2027-04-15",
+     "options": [
+      {
+       "mode": "fly",
+       "airport": "VCE",
+       "airportName": "Venice Marco Polo",
+       "total": 52.38,
+       "minutes": 615,
+       "steps": [
+        {
+         "kind": "bus",
+         "from": "Zagreb",
+         "to": "Venice (Airport VCE)",
+         "dep": "2027-04-14T14:05",
+         "arr": "2027-04-14T20:20",
+         "minutes": 375,
+         "price": 20.38,
+         "changes": 0,
+         "url": "https://shop.flixbus.com/search?departureCity=40dea87d-8646-11e6-9066-549f350fcb0c&arrivalCity=b2a6981d-00be-40c6-9141-57e4977b409f&rideDate=14.04.2027&adult=1&_locale=en",
+         "transfer": {
+          "minutes": 5,
+          "price": 0
+         }
+        },
+        {
+         "kind": "flight",
+         "hop": false,
+         "from": "VCE",
+         "to": "LYS",
+         "fromName": "Venice Marco Polo",
+         "toName": "Lyon–Saint-Exupéry",
+         "fromCity": "Venice",
+         "toCity": "Lyon",
+         "dep": "2027-04-14T22:55",
+         "arr": "2027-04-15T00:20",
+         "approxArrival": false,
+         "minutes": 85,
+         "price": 32.0,
+         "carriers": [
+          "Volotea"
+         ],
+         "via": [],
+         "parts": [],
+         "source": "kiwi",
+         "url": "https://kiwi.com/u/s44t89us8k"
+        }
+       ]
+      },
+      {
+       "mode": "fly",
+       "airport": "FCO",
+       "airportName": "Leonardo da Vinci–Fiumicino Airport",
+       "total": 110.31,
+       "minutes": 475,
+       "steps": [
+        {
+         "kind": "transfer",
+         "text": "Home → Zagreb airport",
+         "minutes": 45,
+         "price": 8
+        },
+        {
+         "kind": "flight",
+         "hop": true,
+         "from": "ZAG",
+         "to": "FCO",
+         "fromName": "Zagreb",
+         "toName": "Leonardo da Vinci–Fiumicino Airport",
+         "fromCity": "Zagreb",
+         "toCity": "Rome",
+         "dep": "2027-04-15T05:45",
+         "arr": "2027-04-15T07:10",
+         "approxArrival": false,
+         "minutes": 85,
+         "price": 33.31,
+         "carriers": [
+          "Ryanair"
+         ],
+         "via": [],
+         "parts": [],
+         "source": "ryanair",
+         "url": "https://www.ryanair.com/gb/en/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-04-15&isReturn=false&originIata=ZAG&destinationIata=FCO"
+        },
+        {
+         "kind": "flight",
+         "hop": false,
+         "from": "FCO",
+         "to": "LYS",
+         "fromName": "Leonardo da Vinci–Fiumicino Airport",
+         "toName": "Lyon–Saint-Exupéry",
+         "fromCity": "Rome",
+         "toCity": "Lyon",
+         "dep": "2027-04-15T12:10",
+         "arr": "2027-04-15T13:40",
+         "approxArrival": false,
+         "minutes": 90,
+         "price": 69.0,
+         "carriers": [
+          "Aeroitalia"
+         ],
+         "via": [],
+         "parts": [],
+         "source": "kiwi",
+         "url": "https://kiwi.com/u/v8kvbk7stk"
+        }
+       ]
+      },
+      {
+       "mode": "fly",
+       "airport": "ZAG",
+       "airportName": "Zagreb",
+       "total": 123.0,
+       "minutes": 305,
+       "steps": [
+        {
+         "kind": "transfer",
+         "text": "Home → Zagreb airport",
+         "minutes": 45,
+         "price": 8
+        },
+        {
+         "kind": "flight",
+         "hop": false,
+         "from": "ZAG",
+         "to": "LYS",
+         "fromName": "Zagreb",
+         "toName": "Lyon–Saint-Exupéry",
+         "fromCity": "Zagreb",
+         "toCity": "Lyon",
+         "dep": "2027-04-15T05:45",
+         "arr": "2027-04-15T10:50",
+         "approxArrival": false,
+         "minutes": 305,
+         "price": 115.0,
+         "carriers": [
+          "Ryanair",
+          "easyJet"
+         ],
+         "via": [
+          "FCO"
+         ],
+         "parts": [
+          {
+           "from": "ZAG",
+           "to": "FCO",
+           "fromName": "Zagreb",
+           "toName": "Leonardo da Vinci–Fiumicino Airport",
+           "fromCity": "Zagreb",
+           "toCity": "Rome",
+           "dep": "2027-04-15T05:45",
+           "arr": "2027-04-15T07:10",
+           "minutes": 85,
+           "carrier": "Ryanair"
+          },
+          {
+           "from": "FCO",
+           "to": "LYS",
+           "fromName": "Leonardo da Vinci–Fiumicino Airport",
+           "toName": "Lyon–Saint-Exupéry",
+           "fromCity": "Rome",
+           "toCity": "Lyon",
+           "dep": "2027-04-15T09:10",
+           "arr": "2027-04-15T10:50",
+           "minutes": 100,
+           "carrier": "easyJet"
+          }
+         ],
+         "source": "kiwi",
+         "url": "https://kiwi.com/u/z3kns2w83t"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "home": [
+    {
+     "day": "2027-04-17",
+     "options": [
+      {
+       "mode": "bus",
+       "airport": null,
+       "airportName": null,
+       "total": 65.38,
+       "minutes": 1265,
+       "steps": [
+        {
+         "kind": "bus",
+         "from": "Lyon (Gerland)",
+         "to": "Zagreb",
+         "dep": "2027-04-17T16:15",
+         "arr": "2027-04-18T13:20",
+         "minutes": 1265,
+         "price": 65.38,
+         "changes": 0,
+         "url": "https://shop.flixbus.com/search?departureCity=40df89c1-8646-11e6-9066-549f350fcb0c&arrivalCity=40dea87d-8646-11e6-9066-549f350fcb0c&rideDate=17.04.2027&adult=1&_locale=en",
+         "transfer": null
+        }
+       ]
+      },
+      {
+       "mode": "bus",
+       "airport": null,
+       "airportName": null,
+       "total": 67.87,
+       "minutes": 1065,
+       "steps": [
+        {
+         "kind": "bus",
+         "from": "Lyon (Gerland)",
+         "to": "Zagreb",
+         "dep": "2027-04-17T03:15",
+         "arr": "2027-04-17T21:00",
+         "minutes": 1065,
+         "price": 67.87,
+         "changes": 1,
+         "url": "https://shop.flixbus.com/search?departureCity=40df89c1-8646-11e6-9066-549f350fcb0c&arrivalCity=40dea87d-8646-11e6-9066-549f350fcb0c&rideDate=17.04.2027&adult=1&_locale=en",
+         "transfer": null
+        }
+       ]
+      },
+      {
+       "mode": "fly",
+       "airport": "VCE",
+       "airportName": "Venice Marco Polo",
+       "total": 111.38,
+       "minutes": 570,
+       "steps": [
+        {
+         "kind": "flight",
+         "hop": false,
+         "from": "LYS",
+         "to": "VCE",
+         "fromName": "Lyon–Saint-Exupéry",
+         "toName": "Venice Marco Polo",
+         "fromCity": "Lyon",
+         "toCity": "Venice",
+         "dep": "2027-04-17T11:30",
+         "arr": "2027-04-17T12:50",
+         "approxArrival": false,
+         "minutes": 80,
+         "price": 88.0,
+         "carriers": [
+          "Volotea"
+         ],
+         "via": [],
+         "parts": [],
+         "source": "kiwi",
+         "url": "https://kiwi.com/u/8bydqb9upw"
+        },
+        {
+         "kind": "bus",
+         "from": "Venice (Airport VCE)",
+         "to": "Zagreb",
+         "dep": "2027-04-17T14:40",
+         "arr": "2027-04-17T21:00",
+         "minutes": 380,
+         "price": 23.38,
+         "changes": 0,
+         "url": "https://shop.flixbus.com/search?departureCity=b2a6981d-00be-40c6-9141-57e4977b409f&arrivalCity=40dea87d-8646-11e6-9066-549f350fcb0c&rideDate=17.04.2027&adult=1&_locale=en",
+         "transfer": {
+          "minutes": 5,
+          "price": 0
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "day": "2027-04-18",
+     "options": [
+      {
+       "mode": "bus",
+       "airport": null,
+       "airportName": null,
+       "total": 69.38,
+       "minutes": 1265,
+       "steps": [
+        {
+         "kind": "bus",
+         "from": "Lyon (Gerland)",
+         "to": "Zagreb",
+         "dep": "2027-04-18T16:15",
+         "arr": "2027-04-19T13:20",
+         "minutes": 1265,
+         "price": 69.38,
+         "changes": 0,
+         "url": "https://shop.flixbus.com/search?departureCity=40df89c1-8646-11e6-9066-549f350fcb0c&arrivalCity=40dea87d-8646-11e6-9066-549f350fcb0c&rideDate=18.04.2027&adult=1&_locale=en",
+         "transfer": null
+        }
+       ]
+      },
+      {
+       "mode": "fly",
+       "airport": "VCE",
+       "airportName": "Venice Marco Polo",
+       "total": 82.38,
+       "minutes": 590,
+       "steps": [
+        {
+         "kind": "flight",
+         "hop": false,
+         "from": "LYS",
+         "to": "VCE",
+         "fromName": "Lyon–Saint-Exupéry",
+         "toName": "Venice Marco Polo",
+         "fromCity": "Lyon",
+         "toCity": "Venice",
+         "dep": "2027-04-18T06:00",
+         "arr": "2027-04-18T07:20",
+         "approxArrival": false,
+         "minutes": 80,
+         "price": 52.0,
+         "carriers": [
+          "Volotea"
+         ],
+         "via": [],
+         "parts": [],
+         "source": "kiwi",
+         "url": "https://kiwi.com/u/jmxdzbb6f2"
+        },
+        {
+         "kind": "bus",
+         "from": "Venice (Airport VCE)",
+         "to": "Zagreb",
+         "dep": "2027-04-18T10:05",
+         "arr": "2027-04-18T15:50",
+         "minutes": 345,
+         "price": 30.38,
+         "changes": 0,
+         "url": "https://shop.flixbus.com/search?departureCity=b2a6981d-00be-40c6-9141-57e4977b409f&arrivalCity=40dea87d-8646-11e6-9066-549f350fcb0c&rideDate=18.04.2027&adult=1&_locale=en",
+         "transfer": {
+          "minutes": 5,
+          "price": 0
+         }
+        }
+       ]
+      },
+      {
+       "mode": "fly",
+       "airport": "ZAG",
+       "airportName": "Zagreb",
+       "total": 119.0,
+       "minutes": 400,
+       "steps": [
+        {
+         "kind": "flight",
+         "hop": false,
+         "from": "LYS",
+         "to": "ZAG",
+         "fromName": "Lyon–Saint-Exupéry",
+         "toName": "Zagreb",
+         "fromCity": "Lyon",
+         "toCity": "Zagreb",
+         "dep": "2027-04-18T06:15",
+         "arr": "2027-04-18T12:55",
+         "approxArrival": false,
+         "minutes": 400,
+         "price": 111.0,
+         "carriers": [
+          "Volotea",
+          "Croatia Airlines"
+         ],
+         "via": [
+          "SPU"
+         ],
+         "parts": [
+          {
+           "from": "LYS",
+           "to": "SPU",
+           "fromName": "Lyon–Saint-Exupéry",
+           "toName": "Split",
+           "fromCity": "Lyon",
+           "toCity": "Split",
+           "dep": "2027-04-18T06:15",
+           "arr": "2027-04-18T08:00",
+           "minutes": 105,
+           "carrier": "Volotea"
+          },
+          {
+           "from": "SPU",
+           "to": "ZAG",
+           "fromName": "Split",
+           "toName": "Zagreb",
+           "fromCity": "Split",
+           "toCity": "Zagreb",
+           "dep": "2027-04-18T12:10",
+           "arr": "2027-04-18T12:55",
+           "minutes": 45,
+           "carrier": "Croatia Airlines"
+          }
+         ],
+         "source": "kiwi",
+         "url": "https://kiwi.com/u/s2hyh24zgy"
+        },
+        {
+         "kind": "transfer",
+         "text": "Zagreb airport → home",
+         "minutes": 45,
+         "price": 8
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "day": "2027-04-19",
+     "options": [
+      {
+       "mode": "bus",
+       "airport": null,
+       "airportName": null,
+       "total": 59.38,
+       "minutes": 1265,
+       "steps": [
+        {
+         "kind": "bus",
+         "from": "Lyon (Gerland)",
+         "to": "Zagreb",
+         "dep": "2027-04-19T16:15",
+         "arr": "2027-04-20T13:20",
+         "minutes": 1265,
+         "price": 59.38,
+         "changes": 0,
+         "url": "https://shop.flixbus.com/search?departureCity=40df89c1-8646-11e6-9066-549f350fcb0c&arrivalCity=40dea87d-8646-11e6-9066-549f350fcb0c&rideDate=19.04.2027&adult=1&_locale=en",
+         "transfer": null
+        }
+       ]
+      },
+      {
+       "mode": "bus",
+       "airport": null,
+       "airportName": null,
+       "total": 66.37,
+       "minutes": 1135,
+       "steps": [
+        {
+         "kind": "bus",
+         "from": "Lyon (Gerland)",
+         "to": "Zagreb",
+         "dep": "2027-04-19T12:45",
+         "arr": "2027-04-20T07:40",
+         "minutes": 1135,
+         "price": 66.37,
+         "changes": 1,
+         "url": "https://shop.flixbus.com/search?departureCity=40df89c1-8646-11e6-9066-549f350fcb0c&arrivalCity=40dea87d-8646-11e6-9066-549f350fcb0c&rideDate=19.04.2027&adult=1&_locale=en",
+         "transfer": null
+        }
+       ]
+      },
+      {
+       "mode": "fly",
+       "airport": "ZAG",
+       "airportName": "Zagreb",
+       "total": 125.0,
+       "minutes": 755,
+       "steps": [
+        {
+         "kind": "flight",
+         "hop": false,
+         "from": "LYS",
+         "to": "ZAG",
+         "fromName": "Lyon–Saint-Exupéry",
+         "toName": "Zagreb",
+         "fromCity": "Lyon",
+         "toCity": "Zagreb",
+         "dep": "2027-04-19T20:35",
+         "arr": "2027-04-20T09:10",
+         "approxArrival": false,
+         "minutes": 755,
+         "price": 117.0,
+         "carriers": [
+          "easyJet",
+          "Ryanair"
+         ],
+         "via": [
+          "FCO"
+         ],
+         "parts": [
+          {
+           "from": "LYS",
+           "to": "FCO",
+           "fromName": "Lyon–Saint-Exupéry",
+           "toName": "Leonardo da Vinci–Fiumicino Airport",
+           "fromCity": "Lyon",
+           "toCity": "Rome",
+           "dep": "2027-04-19T20:35",
+           "arr": "2027-04-19T22:10",
+           "minutes": 95,
+           "carrier": "easyJet"
+          },
+          {
+           "from": "FCO",
+           "to": "ZAG",
+           "fromName": "Leonardo da Vinci–Fiumicino Airport",
+           "toName": "Zagreb",
+           "fromCity": "Rome",
+           "toCity": "Zagreb",
+           "dep": "2027-04-20T07:45",
+           "arr": "2027-04-20T09:10",
+           "minutes": 85,
+           "carrier": "Ryanair"
+          }
+         ],
+         "source": "kiwi",
+         "url": "https://kiwi.com/u/h43xsx8szd"
+        },
+        {
+         "kind": "transfer",
+         "text": "Zagreb airport → home",
+         "minutes": 45,
+         "price": 8
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "day": "2027-04-20",
+     "options": [
+      {
+       "mode": "fly",
+       "airport": "VCE",
+       "airportName": "Venice Marco Polo",
+       "total": 61.38,
+       "minutes": 630,
+       "steps": [
+        {
+         "kind": "flight",
+         "hop": false,
+         "from": "LYS",
+         "to": "VCE",
+         "fromName": "Lyon–Saint-Exupéry",
+         "toName": "Venice Marco Polo",
+         "fromCity": "Lyon",
+         "toCity": "Venice",
+         "dep": "2027-04-20T21:10",
+         "arr": "2027-04-20T22:30",
+         "approxArrival": false,
+         "minutes": 80,
+         "price": 31.0,
+         "carriers": [
+          "Volotea"
+         ],
+         "via": [],
+         "parts": [],
+         "source": "kiwi",
+         "url": "https://kiwi.com/u/355cjzyhzc"
+        },
+        {
+         "kind": "bus",
+         "from": "Venice Mestre (Stazione FS)",
+         "to": "Zagreb",
+         "dep": "2027-04-21T01:50",
+         "arr": "2027-04-21T07:40",
+         "minutes": 350,
+         "price": 20.38,
+         "changes": 0,
+         "url": "https://shop.flixbus.com/search?departureCity=40dea03b-8646-11e6-9066-549f350fcb0c&arrivalCity=40dea87d-8646-11e6-9066-549f350fcb0c&rideDate=20.04.2027&adult=1&_locale=en",
+         "transfer": {
+          "minutes": 30,
+          "price": 10
+         }
+        }
+       ]
+      },
+      {
+       "mode": "fly",
+       "airport": "PMI",
+       "airportName": "Palma de Mallorca",
+       "total": 84.99,
+       "minutes": 500,
+       "steps": [
+        {
+         "kind": "flight",
+         "hop": false,
+         "from": "LYS",
+         "to": "PMI",
+         "fromName": "Lyon–Saint-Exupéry",
+         "toName": "Palma de Mallorca",
+         "fromCity": "Lyon",
+         "toCity": "Palma, Majorca",
+         "dep": "2027-04-20T06:30",
+         "arr": "2027-04-20T08:05",
+         "approxArrival": false,
+         "minutes": 95,
+         "price": 31.0,
+         "carriers": [
+          "Volotea"
+         ],
+         "via": [],
+         "parts": [],
+         "source": "kiwi",
+         "url": "https://kiwi.com/u/3kcm8863xq"
+        },
+        {
+         "kind": "flight",
+         "hop": true,
+         "from": "PMI",
+         "to": "ZAG",
+         "fromName": "Palma de Mallorca",
+         "toName": "Zagreb",
+         "fromCity": "Palma, Majorca",
+         "toCity": "Zagreb",
+         "dep": "2027-04-20T12:35",
+         "arr": "2027-04-20T14:50",
+         "approxArrival": false,
+         "minutes": 135,
+         "price": 45.99,
+         "carriers": [
+          "Ryanair"
+         ],
+         "via": [],
+         "parts": [],
+         "source": "ryanair",
+         "url": "https://www.ryanair.com/gb/en/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-04-20&isReturn=false&originIata=PMI&destinationIata=ZAG"
+        },
+        {
+         "kind": "transfer",
+         "text": "Zagreb airport → home",
+         "minutes": 45,
+         "price": 8
+        }
+       ]
+      }
+     ]
+    }
    ]
   },
   "g-1a268d835d1bd1e9-1": {
@@ -457,714 +1641,565 @@
    "destination": "bus:Bratislava",
    "out": "2027-02-16",
    "back": "2027-02-21",
-   "format": 3,
-   "mode": "bus",
-   "searchedAt": "2026-12-25T04:17+01:00",
-   "best": [
+   "format": 4,
+   "searchedAt": "2026-12-25T15:23+01:00",
+   "there": [
     {
-     "total": 51.26,
-     "nights": 5,
-     "out": {
-      "airport": "Bratislava",
-      "airportName": "Bratislava",
-      "viaFlight": false,
-      "mode": "bus",
-      "total": 22.38,
-      "wait": null,
-      "overnight": false,
-      "steps": [
-       {
-        "kind": "bus",
-        "from": "Zagreb",
-        "to": "Bratislava (bus station Mlynské Nivy)",
-        "dep": "2027-02-16T06:30",
-        "arr": "2027-02-16T12:50",
-        "price": 22.38,
-        "changes": 0,
-        "url": "https://shop.flixbus.com/search?departureCity=40dea87d-8646-11e6-9066-549f350fcb0c&arrivalCity=40de54de-8646-11e6-9066-549f350fcb0c&rideDate=16.02.2027&adult=1&_locale=en",
-        "transfer": null
-       }
-      ]
-     },
-     "back": {
-      "airport": "Bratislava",
-      "airportName": "Bratislava",
-      "viaFlight": false,
-      "mode": "bus",
-      "total": 28.88,
-      "wait": null,
-      "overnight": false,
-      "steps": [
-       {
-        "kind": "bus",
-        "from": "Bratislava (bus station Mlynské Nivy)",
-        "to": "Zagreb",
-        "dep": "2027-02-21T13:55",
-        "arr": "2027-02-21T20:40",
-        "price": 28.88,
-        "changes": 0,
-        "url": "https://shop.flixbus.com/search?departureCity=40de54de-8646-11e6-9066-549f350fcb0c&arrivalCity=40dea87d-8646-11e6-9066-549f350fcb0c&rideDate=21.02.2027&adult=1&_locale=en",
-        "transfer": null
-       }
-      ]
-     }
-    },
-    {
-     "total": 50.26,
-     "nights": 5,
-     "out": {
-      "airport": "Bratislava",
-      "airportName": "Bratislava",
-      "viaFlight": false,
-      "mode": "bus",
-      "total": 21.38,
-      "wait": null,
-      "overnight": false,
-      "steps": [
-       {
-        "kind": "bus",
-        "from": "Zagreb",
-        "to": "Bratislava (bus station Mlynské Nivy)",
-        "dep": "2027-02-16T01:45",
-        "arr": "2027-02-16T08:25",
-        "price": 21.38,
-        "changes": 0,
-        "url": "https://shop.flixbus.com/search?departureCity=40dea87d-8646-11e6-9066-549f350fcb0c&arrivalCity=40de54de-8646-11e6-9066-549f350fcb0c&rideDate=15.02.2027&adult=1&_locale=en",
-        "transfer": null
-       }
-      ]
-     },
-     "back": {
-      "airport": "Bratislava",
-      "airportName": "Bratislava",
-      "viaFlight": false,
-      "mode": "bus",
-      "total": 28.88,
-      "wait": null,
-      "overnight": false,
-      "steps": [
-       {
-        "kind": "bus",
-        "from": "Bratislava (bus station Mlynské Nivy)",
-        "to": "Zagreb",
-        "dep": "2027-02-21T13:55",
-        "arr": "2027-02-21T20:40",
-        "price": 28.88,
-        "changes": 0,
-        "url": "https://shop.flixbus.com/search?departureCity=40de54de-8646-11e6-9066-549f350fcb0c&arrivalCity=40dea87d-8646-11e6-9066-549f350fcb0c&rideDate=21.02.2027&adult=1&_locale=en",
-        "transfer": null
-       }
-      ]
-     }
-    },
-    {
-     "total": 54.75,
-     "nights": 5,
-     "out": {
-      "airport": "Bratislava",
-      "airportName": "Bratislava",
-      "viaFlight": false,
-      "mode": "bus",
-      "total": 25.87,
-      "wait": null,
-      "overnight": false,
-      "steps": [
-       {
-        "kind": "bus",
-        "from": "Zagreb",
-        "to": "Bratislava centre (Most SNP)",
-        "dep": "2027-02-16T08:35",
-        "arr": "2027-02-16T17:00",
-        "price": 25.87,
-        "changes": 1,
-        "url": "https://shop.flixbus.com/search?departureCity=40dea87d-8646-11e6-9066-549f350fcb0c&arrivalCity=40de54de-8646-11e6-9066-549f350fcb0c&rideDate=16.02.2027&adult=1&_locale=en",
-        "transfer": null
-       }
-      ]
-     },
-     "back": {
-      "airport": "Bratislava",
-      "airportName": "Bratislava",
-      "viaFlight": false,
-      "mode": "bus",
-      "total": 28.88,
-      "wait": null,
-      "overnight": false,
-      "steps": [
-       {
-        "kind": "bus",
-        "from": "Bratislava (bus station Mlynské Nivy)",
-        "to": "Zagreb",
-        "dep": "2027-02-21T13:55",
-        "arr": "2027-02-21T20:40",
-        "price": 28.88,
-        "changes": 0,
-        "url": "https://shop.flixbus.com/search?departureCity=40de54de-8646-11e6-9066-549f350fcb0c&arrivalCity=40dea87d-8646-11e6-9066-549f350fcb0c&rideDate=21.02.2027&adult=1&_locale=en",
-        "transfer": null
-       }
-      ]
-     }
-    }
-   ],
-   "alternative": {
-    "total": 47.26,
-    "nights": 5,
-    "out": {
-     "airport": "Bratislava",
-     "airportName": "Bratislava",
-     "viaFlight": false,
-     "mode": "bus",
-     "total": 22.38,
-     "wait": null,
-     "overnight": false,
-     "steps": [
+     "day": "2027-02-14",
+     "options": [
       {
-       "kind": "bus",
-       "from": "Zagreb",
-       "to": "Bratislava (bus station Mlynské Nivy)",
-       "dep": "2027-02-15T06:30",
-       "arr": "2027-02-15T12:50",
-       "price": 22.38,
-       "changes": 0,
-       "url": "https://shop.flixbus.com/search?departureCity=40dea87d-8646-11e6-9066-549f350fcb0c&arrivalCity=40de54de-8646-11e6-9066-549f350fcb0c&rideDate=15.02.2027&adult=1&_locale=en",
-       "transfer": null
+       "mode": "bus",
+       "airport": null,
+       "airportName": null,
+       "total": 24.38,
+       "minutes": 380,
+       "steps": [
+        {
+         "kind": "bus",
+         "from": "Zagreb",
+         "to": "Bratislava (bus station Mlynské Nivy)",
+         "dep": "2027-02-14T06:30",
+         "arr": "2027-02-14T12:50",
+         "minutes": 380,
+         "price": 24.38,
+         "changes": 0,
+         "url": "https://shop.flixbus.com/search?departureCity=40dea87d-8646-11e6-9066-549f350fcb0c&arrivalCity=40de54de-8646-11e6-9066-549f350fcb0c&rideDate=14.02.2027&adult=1&_locale=en",
+         "transfer": null
+        }
+       ]
       }
      ]
     },
-    "back": {
-     "airport": "Bratislava",
-     "airportName": "Bratislava",
-     "viaFlight": false,
-     "mode": "bus",
-     "total": 24.88,
-     "wait": null,
-     "overnight": false,
-     "steps": [
+    {
+     "day": "2027-02-15",
+     "options": [
       {
-       "kind": "bus",
-       "from": "Bratislava (bus station Mlynské Nivy)",
-       "to": "Zagreb",
-       "dep": "2027-02-20T13:55",
-       "arr": "2027-02-20T20:40",
-       "price": 24.88,
-       "changes": 0,
-       "url": "https://shop.flixbus.com/search?departureCity=40de54de-8646-11e6-9066-549f350fcb0c&arrivalCity=40dea87d-8646-11e6-9066-549f350fcb0c&rideDate=20.02.2027&adult=1&_locale=en",
-       "transfer": null
+       "mode": "bus",
+       "airport": null,
+       "airportName": null,
+       "total": 22.38,
+       "minutes": 380,
+       "steps": [
+        {
+         "kind": "bus",
+         "from": "Zagreb",
+         "to": "Bratislava (bus station Mlynské Nivy)",
+         "dep": "2027-02-15T06:30",
+         "arr": "2027-02-15T12:50",
+         "minutes": 380,
+         "price": 22.38,
+         "changes": 0,
+         "url": "https://shop.flixbus.com/search?departureCity=40dea87d-8646-11e6-9066-549f350fcb0c&arrivalCity=40de54de-8646-11e6-9066-549f350fcb0c&rideDate=15.02.2027&adult=1&_locale=en",
+         "transfer": null
+        }
+       ]
       }
      ]
     },
-    "arriveShift": -1,
-    "leaveShift": -1,
-    "saving": 4.0
-   },
-   "baseline": null,
-   "grid": [
     {
-     "out": "2027-02-14",
-     "back": "2027-02-20",
-     "total": 52.75
+     "day": "2027-02-16",
+     "options": [
+      {
+       "mode": "bus",
+       "airport": null,
+       "airportName": null,
+       "total": 22.38,
+       "minutes": 380,
+       "steps": [
+        {
+         "kind": "bus",
+         "from": "Zagreb",
+         "to": "Bratislava (bus station Mlynské Nivy)",
+         "dep": "2027-02-16T06:30",
+         "arr": "2027-02-16T12:50",
+         "minutes": 380,
+         "price": 22.38,
+         "changes": 0,
+         "url": "https://shop.flixbus.com/search?departureCity=40dea87d-8646-11e6-9066-549f350fcb0c&arrivalCity=40de54de-8646-11e6-9066-549f350fcb0c&rideDate=16.02.2027&adult=1&_locale=en",
+         "transfer": null
+        }
+       ]
+      }
+     ]
     },
     {
-     "out": "2027-02-14",
-     "back": "2027-02-21",
-     "total": 55.75
-    },
-    {
-     "out": "2027-02-14",
-     "back": "2027-02-22",
-     "total": 53.75
-    },
-    {
-     "out": "2027-02-15",
-     "back": "2027-02-20",
-     "total": 47.26
-    },
-    {
-     "out": "2027-02-15",
-     "back": "2027-02-21",
-     "total": 50.26
-    },
-    {
-     "out": "2027-02-15",
-     "back": "2027-02-22",
-     "total": 48.26
-    },
-    {
-     "out": "2027-02-16",
-     "back": "2027-02-20",
-     "total": 46.26
-    },
-    {
-     "out": "2027-02-16",
-     "back": "2027-02-21",
-     "total": 49.26
-    },
-    {
-     "out": "2027-02-16",
-     "back": "2027-02-22",
-     "total": 47.26
-    },
-    {
-     "out": "2027-02-17",
-     "back": "2027-02-20",
-     "total": 47.26
-    },
-    {
-     "out": "2027-02-17",
-     "back": "2027-02-21",
-     "total": 50.26
-    },
-    {
-     "out": "2027-02-17",
-     "back": "2027-02-22",
-     "total": 48.26
+     "day": "2027-02-17",
+     "options": [
+      {
+       "mode": "bus",
+       "airport": null,
+       "airportName": null,
+       "total": 22.38,
+       "minutes": 380,
+       "steps": [
+        {
+         "kind": "bus",
+         "from": "Zagreb",
+         "to": "Bratislava (bus station Mlynské Nivy)",
+         "dep": "2027-02-17T06:30",
+         "arr": "2027-02-17T12:50",
+         "minutes": 380,
+         "price": 22.38,
+         "changes": 0,
+         "url": "https://shop.flixbus.com/search?departureCity=40dea87d-8646-11e6-9066-549f350fcb0c&arrivalCity=40de54de-8646-11e6-9066-549f350fcb0c&rideDate=17.02.2027&adult=1&_locale=en",
+         "transfer": null
+        }
+       ]
+      }
+     ]
     }
    ],
-   "warnings": []
+   "home": [
+    {
+     "day": "2027-02-20",
+     "options": [
+      {
+       "mode": "bus",
+       "airport": null,
+       "airportName": null,
+       "total": 24.88,
+       "minutes": 405,
+       "steps": [
+        {
+         "kind": "bus",
+         "from": "Bratislava (bus station Mlynské Nivy)",
+         "to": "Zagreb",
+         "dep": "2027-02-20T13:55",
+         "arr": "2027-02-20T20:40",
+         "minutes": 405,
+         "price": 24.88,
+         "changes": 0,
+         "url": "https://shop.flixbus.com/search?departureCity=40de54de-8646-11e6-9066-549f350fcb0c&arrivalCity=40dea87d-8646-11e6-9066-549f350fcb0c&rideDate=20.02.2027&adult=1&_locale=en",
+         "transfer": null
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "day": "2027-02-21",
+     "options": [
+      {
+       "mode": "bus",
+       "airport": null,
+       "airportName": null,
+       "total": 28.88,
+       "minutes": 405,
+       "steps": [
+        {
+         "kind": "bus",
+         "from": "Bratislava (bus station Mlynské Nivy)",
+         "to": "Zagreb",
+         "dep": "2027-02-21T13:55",
+         "arr": "2027-02-21T20:40",
+         "minutes": 405,
+         "price": 28.88,
+         "changes": 0,
+         "url": "https://shop.flixbus.com/search?departureCity=40de54de-8646-11e6-9066-549f350fcb0c&arrivalCity=40dea87d-8646-11e6-9066-549f350fcb0c&rideDate=21.02.2027&adult=1&_locale=en",
+         "transfer": null
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "day": "2027-02-22",
+     "options": [
+      {
+       "mode": "bus",
+       "airport": null,
+       "airportName": null,
+       "total": 25.88,
+       "minutes": 405,
+       "steps": [
+        {
+         "kind": "bus",
+         "from": "Bratislava (bus station Mlynské Nivy)",
+         "to": "Zagreb",
+         "dep": "2027-02-22T13:55",
+         "arr": "2027-02-22T20:40",
+         "minutes": 405,
+         "price": 25.88,
+         "changes": 0,
+         "url": "https://shop.flixbus.com/search?departureCity=40de54de-8646-11e6-9066-549f350fcb0c&arrivalCity=40dea87d-8646-11e6-9066-549f350fcb0c&rideDate=22.02.2027&adult=1&_locale=en",
+         "transfer": null
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "day": "2027-02-23",
+     "options": [
+      {
+       "mode": "bus",
+       "airport": null,
+       "airportName": null,
+       "total": 25.88,
+       "minutes": 405,
+       "steps": [
+        {
+         "kind": "bus",
+         "from": "Bratislava (bus station Mlynské Nivy)",
+         "to": "Zagreb",
+         "dep": "2027-02-23T13:55",
+         "arr": "2027-02-23T20:40",
+         "minutes": 405,
+         "price": 25.88,
+         "changes": 0,
+         "url": "https://shop.flixbus.com/search?departureCity=40de54de-8646-11e6-9066-549f350fcb0c&arrivalCity=40dea87d-8646-11e6-9066-549f350fcb0c&rideDate=23.02.2027&adult=1&_locale=en",
+         "transfer": null
+        }
+       ]
+      }
+     ]
+    }
+   ]
   },
   "g-1a2810b32fb5246f-1": {
    "title": "Winter Motivational Weekend 2027 – Erlangen",
    "destination": "NUE",
    "out": "2027-01-15",
    "back": "2027-01-18",
-   "format": 3,
-   "mode": "flight",
-   "searchedAt": "2026-12-25T04:17+01:00",
-   "best": [
+   "format": 4,
+   "searchedAt": "2026-12-25T15:23+01:00",
+   "there": [
     {
-     "total": 87.74,
-     "nights": 3,
-     "out": {
-      "airport": "BUD",
-      "airportName": "Budapest",
-      "viaFlight": false,
-      "total": 45.87,
-      "wait": "2h55 at the airport before take-off · 🌙 overnight wait",
-      "overnight": true,
-      "steps": [
-       {
-        "kind": "bus",
-        "from": "Zagreb",
-        "to": "Budapest Airport",
-        "dep": "2027-01-14T23:59",
-        "arr": "2027-01-15T04:50",
-        "price": 17.88,
-        "changes": 0,
-        "url": "https://shop.flixbus.com/search?departureCity=40dea87d-8646-11e6-9066-549f350fcb0c&arrivalCity=07a78aaa-755f-4071-bb35-739b1fc741e6&rideDate=14.01.2027&adult=1&_locale=en",
-        "transfer": {
-         "minutes": 5,
-         "price": 0
-        }
-       },
-       {
-        "kind": "flight",
-        "hop": false,
-        "from": "BUD",
-        "to": "NUE",
-        "fromName": "BUD",
-        "toName": "NUE",
-        "dep": "2027-01-15T07:50",
-        "arr": "2027-01-15T09:15",
-        "approxArrival": false,
-        "minutes": null,
-        "price": 27.99,
-        "carriers": [
-         "Ryanair"
-        ],
-        "via": [],
-        "source": "ryanair",
-        "url": "https://www.ryanair.com/gb/en/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-01-15&isReturn=false&originIata=BUD&destinationIata=NUE"
-       }
-      ]
-     },
-     "back": {
-      "airport": "BUD",
-      "airportName": "Budapest",
-      "viaFlight": false,
-      "total": 41.87,
-      "wait": "bus leaves 2h30 after landing",
-      "overnight": false,
-      "steps": [
-       {
-        "kind": "flight",
-        "hop": false,
-        "from": "NUE",
-        "to": "BUD",
-        "fromName": "NUE",
-        "toName": "BUD",
-        "dep": "2027-01-18T14:00",
-        "arr": "2027-01-18T15:25",
-        "approxArrival": false,
-        "minutes": null,
-        "price": 14.99,
-        "carriers": [
-         "Ryanair"
-        ],
-        "via": [],
-        "source": "ryanair",
-        "url": "https://www.ryanair.com/gb/en/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-01-18&isReturn=false&originIata=NUE&destinationIata=BUD"
-       },
-       {
-        "kind": "bus",
-        "from": "Budapest Népliget",
-        "to": "Zagreb",
-        "dep": "2027-01-18T17:55",
-        "arr": "2027-01-18T22:15",
-        "price": 20.88,
-        "changes": 0,
-        "url": "https://shop.flixbus.com/search?departureCity=40de6527-8646-11e6-9066-549f350fcb0c&arrivalCity=40dea87d-8646-11e6-9066-549f350fcb0c&rideDate=18.01.2027&adult=1&_locale=en",
-        "transfer": {
-         "minutes": 60,
-         "price": 6
-        }
-       }
-      ]
-     }
-    },
-    {
-     "total": 139.75,
-     "nights": 3,
-     "out": {
-      "airport": "BUD",
-      "airportName": "Budapest",
-      "viaFlight": false,
-      "total": 45.87,
-      "wait": "2h55 at the airport before take-off · 🌙 overnight wait",
-      "overnight": true,
-      "steps": [
-       {
-        "kind": "bus",
-        "from": "Zagreb",
-        "to": "Budapest Airport",
-        "dep": "2027-01-14T23:59",
-        "arr": "2027-01-15T04:50",
-        "price": 17.88,
-        "changes": 0,
-        "url": "https://shop.flixbus.com/search?departureCity=40dea87d-8646-11e6-9066-549f350fcb0c&arrivalCity=07a78aaa-755f-4071-bb35-739b1fc741e6&rideDate=14.01.2027&adult=1&_locale=en",
-        "transfer": {
-         "minutes": 5,
-         "price": 0
-        }
-       },
-       {
-        "kind": "flight",
-        "hop": false,
-        "from": "BUD",
-        "to": "NUE",
-        "fromName": "BUD",
-        "toName": "NUE",
-        "dep": "2027-01-15T07:50",
-        "arr": "2027-01-15T09:15",
-        "approxArrival": false,
-        "minutes": null,
-        "price": 27.99,
-        "carriers": [
-         "Ryanair"
-        ],
-        "via": [],
-        "source": "ryanair",
-        "url": "https://www.ryanair.com/gb/en/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-01-15&isReturn=false&originIata=BUD&destinationIata=NUE"
-       }
-      ]
-     },
-     "back": {
-      "airport": "LJU",
-      "airportName": "Ljubljana",
-      "viaFlight": false,
-      "total": 93.88,
-      "wait": "bus leaves 2h after landing",
-      "overnight": false,
-      "steps": [
-       {
-        "kind": "flight",
-        "hop": false,
-        "from": "NUE",
-        "to": "LJU",
-        "fromName": "Nuremberg",
-        "toName": "Ljubljana Jože Pučnik",
-        "dep": "2027-01-18T20:15",
-        "arr": "2027-01-19T09:00",
-        "approxArrival": false,
-        "minutes": 765,
-        "price": 78.0,
-        "carriers": [
-         "Air Serbia"
-        ],
-        "via": [
-         "BEG"
-        ],
-        "source": "kiwi",
-        "url": "https://kiwi.com/u/d39uj9cw7x"
-       },
-       {
-        "kind": "bus",
-        "from": "Ljubljana",
-        "to": "Zagreb",
-        "dep": "2027-01-19T11:00",
-        "arr": "2027-01-19T13:20",
-        "price": 10.88,
-        "changes": 0,
-        "url": "https://shop.flixbus.com/search?departureCity=40de8044-8646-11e6-9066-549f350fcb0c&arrivalCity=40dea87d-8646-11e6-9066-549f350fcb0c&rideDate=19.01.2027&adult=1&_locale=en",
-        "transfer": {
-         "minutes": 50,
-         "price": 5
-        }
-       }
-      ]
-     }
-    },
-    {
-     "total": 183.25,
-     "nights": 3,
-     "out": {
-      "airport": "TRS",
-      "airportName": "Trieste",
-      "viaFlight": false,
-      "total": 141.38,
-      "wait": "4h25 at the airport before take-off · 🌙 overnight wait",
-      "overnight": true,
-      "steps": [
-       {
-        "kind": "bus",
-        "from": "Zagreb",
-        "to": "Trieste (Autostazione)",
-        "dep": "2027-01-14T20:40",
-        "arr": "2027-01-15T00:45",
-        "price": 16.38,
-        "changes": 0,
-        "url": "https://shop.flixbus.com/search?departureCity=40dea87d-8646-11e6-9066-549f350fcb0c&arrivalCity=40de9f2f-8646-11e6-9066-549f350fcb0c&rideDate=14.01.2027&adult=1&_locale=en",
-        "transfer": {
-         "minutes": 50,
-         "price": 5
-        }
-       },
-       {
-        "kind": "flight",
-        "hop": false,
-        "from": "TRS",
-        "to": "NUE",
-        "fromName": "Trieste – Friuli Venezia Giulia",
-        "toName": "Nuremberg",
-        "dep": "2027-01-15T06:00",
-        "arr": "2027-01-15T19:15",
-        "approxArrival": false,
-        "minutes": 795,
-        "price": 120.0,
-        "carriers": [
-         "Ryanair"
-        ],
-        "via": [
-         "STN"
-        ],
-        "source": "kiwi",
-        "url": "https://kiwi.com/u/npychtg9cz"
-       }
-      ]
-     },
-     "back": {
-      "airport": "BUD",
-      "airportName": "Budapest",
-      "viaFlight": false,
-      "total": 41.87,
-      "wait": "bus leaves 2h30 after landing",
-      "overnight": false,
-      "steps": [
-       {
-        "kind": "flight",
-        "hop": false,
-        "from": "NUE",
-        "to": "BUD",
-        "fromName": "NUE",
-        "toName": "BUD",
-        "dep": "2027-01-18T14:00",
-        "arr": "2027-01-18T15:25",
-        "approxArrival": false,
-        "minutes": null,
-        "price": 14.99,
-        "carriers": [
-         "Ryanair"
-        ],
-        "via": [],
-        "source": "ryanair",
-        "url": "https://www.ryanair.com/gb/en/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-01-18&isReturn=false&originIata=NUE&destinationIata=BUD"
-       },
-       {
-        "kind": "bus",
-        "from": "Budapest Népliget",
-        "to": "Zagreb",
-        "dep": "2027-01-18T17:55",
-        "arr": "2027-01-18T22:15",
-        "price": 20.88,
-        "changes": 0,
-        "url": "https://shop.flixbus.com/search?departureCity=40de6527-8646-11e6-9066-549f350fcb0c&arrivalCity=40dea87d-8646-11e6-9066-549f350fcb0c&rideDate=18.01.2027&adult=1&_locale=en",
-        "transfer": {
-         "minutes": 60,
-         "price": 6
-        }
-       }
-      ]
-     }
-    }
-   ],
-   "alternative": {
-    "total": 143.87,
-    "nights": 3,
-    "out": {
-     "airport": "ZAG",
-     "airportName": "Zagreb",
-     "viaFlight": false,
-     "total": 102.0,
-     "wait": null,
-     "overnight": false,
-     "steps": [
+     "day": "2027-01-13",
+     "options": [
       {
-       "kind": "transfer",
-       "text": "Home → Zagreb airport",
-       "minutes": 45,
-       "price": 8
+       "mode": "bus",
+       "airport": null,
+       "airportName": null,
+       "total": 30.38,
+       "minutes": 685,
+       "steps": [
+        {
+         "kind": "bus",
+         "from": "Zagreb",
+         "to": "Nuremberg",
+         "dep": "2027-01-12T16:40",
+         "arr": "2027-01-13T04:05",
+         "minutes": 685,
+         "price": 30.38,
+         "changes": 0,
+         "url": "https://shop.flixbus.com/search?departureCity=40dea87d-8646-11e6-9066-549f350fcb0c&arrivalCity=40d90d0f-8646-11e6-9066-549f350fcb0c&rideDate=12.01.2027&adult=1&_locale=en",
+         "transfer": null
+        }
+       ]
       },
       {
-       "kind": "flight",
-       "hop": false,
-       "from": "ZAG",
-       "to": "NUE",
-       "fromName": "Zagreb",
-       "toName": "Nuremberg",
-       "dep": "2027-01-14T09:55",
-       "arr": "2027-01-15T08:55",
-       "approxArrival": false,
-       "minutes": 1380,
-       "price": 94.0,
-       "carriers": [
-        "Ryanair"
-       ],
-       "via": [
-        "STN"
-       ],
-       "source": "kiwi",
-       "url": "https://kiwi.com/u/jhx24zuf2y"
+       "mode": "bus",
+       "airport": null,
+       "airportName": null,
+       "total": 35.38,
+       "minutes": 580,
+       "steps": [
+        {
+         "kind": "bus",
+         "from": "Zagreb",
+         "to": "Nuremberg",
+         "dep": "2027-01-12T19:15",
+         "arr": "2027-01-13T04:55",
+         "minutes": 580,
+         "price": 35.38,
+         "changes": 0,
+         "url": "https://shop.flixbus.com/search?departureCity=40dea87d-8646-11e6-9066-549f350fcb0c&arrivalCity=40d90d0f-8646-11e6-9066-549f350fcb0c&rideDate=12.01.2027&adult=1&_locale=en",
+         "transfer": null
+        }
+       ]
       }
      ]
     },
-    "back": {
-     "airport": "BUD",
-     "airportName": "Budapest",
-     "viaFlight": false,
-     "total": 41.87,
-     "wait": "bus leaves 2h30 after landing",
-     "overnight": false,
-     "steps": [
+    {
+     "day": "2027-01-14",
+     "options": [
       {
-       "kind": "flight",
-       "hop": false,
-       "from": "NUE",
-       "to": "BUD",
-       "fromName": "NUE",
-       "toName": "BUD",
-       "dep": "2027-01-18T14:00",
-       "arr": "2027-01-18T15:25",
-       "approxArrival": false,
-       "minutes": null,
-       "price": 14.99,
-       "carriers": [
-        "Ryanair"
-       ],
-       "via": [],
-       "source": "ryanair",
-       "url": "https://www.ryanair.com/gb/en/trip/flights/select?adults=1&teens=0&children=0&infants=0&dateOut=2027-01-18&isReturn=false&originIata=NUE&destinationIata=BUD"
+       "mode": "bus",
+       "airport": null,
+       "airportName": null,
+       "total": 30.38,
+       "minutes": 675,
+       "steps": [
+        {
+         "kind": "bus",
+         "from": "Zagreb",
+         "to": "Nuremberg",
+         "dep": "2027-01-14T10:15",
+         "arr": "2027-01-14T21:30",
+         "minutes": 675,
+         "price": 30.38,
+         "changes": 0,
+         "url": "https://shop.flixbus.com/search?departureCity=40dea87d-8646-11e6-9066-549f350fcb0c&arrivalCity=40d90d0f-8646-11e6-9066-549f350fcb0c&rideDate=14.01.2027&adult=1&_locale=en",
+         "transfer": null
+        }
+       ]
       },
       {
-       "kind": "bus",
-       "from": "Budapest Népliget",
-       "to": "Zagreb",
-       "dep": "2027-01-18T17:55",
-       "arr": "2027-01-18T22:15",
-       "price": 20.88,
-       "changes": 0,
-       "url": "https://shop.flixbus.com/search?departureCity=40de6527-8646-11e6-9066-549f350fcb0c&arrivalCity=40dea87d-8646-11e6-9066-549f350fcb0c&rideDate=18.01.2027&adult=1&_locale=en",
-       "transfer": {
-        "minutes": 60,
-        "price": 6
-       }
+       "mode": "bus",
+       "airport": null,
+       "airportName": null,
+       "total": 34.38,
+       "minutes": 580,
+       "steps": [
+        {
+         "kind": "bus",
+         "from": "Zagreb",
+         "to": "Nuremberg",
+         "dep": "2027-01-13T19:15",
+         "arr": "2027-01-14T04:55",
+         "minutes": 580,
+         "price": 34.38,
+         "changes": 0,
+         "url": "https://shop.flixbus.com/search?departureCity=40dea87d-8646-11e6-9066-549f350fcb0c&arrivalCity=40d90d0f-8646-11e6-9066-549f350fcb0c&rideDate=13.01.2027&adult=1&_locale=en",
+         "transfer": null
+        }
+       ]
       }
      ]
     },
-    "arriveShift": 0,
-    "leaveShift": 0,
-    "saving": -56.13
-   },
-   "baseline": null,
-   "grid": [
     {
-     "out": "2027-01-14",
-     "back": "2027-01-17",
-     "total": 248.38
+     "day": "2027-01-15",
+     "options": [
+      {
+       "mode": "bus",
+       "airport": null,
+       "airportName": null,
+       "total": 31.38,
+       "minutes": 675,
+       "steps": [
+        {
+         "kind": "bus",
+         "from": "Zagreb",
+         "to": "Nuremberg",
+         "dep": "2027-01-15T10:15",
+         "arr": "2027-01-15T21:30",
+         "minutes": 675,
+         "price": 31.38,
+         "changes": 0,
+         "url": "https://shop.flixbus.com/search?departureCity=40dea87d-8646-11e6-9066-549f350fcb0c&arrivalCity=40d90d0f-8646-11e6-9066-549f350fcb0c&rideDate=15.01.2027&adult=1&_locale=en",
+         "transfer": null
+        }
+       ]
+      },
+      {
+       "mode": "bus",
+       "airport": null,
+       "airportName": null,
+       "total": 34.38,
+       "minutes": 580,
+       "steps": [
+        {
+         "kind": "bus",
+         "from": "Zagreb",
+         "to": "Nuremberg",
+         "dep": "2027-01-14T19:15",
+         "arr": "2027-01-15T04:55",
+         "minutes": 580,
+         "price": 34.38,
+         "changes": 0,
+         "url": "https://shop.flixbus.com/search?departureCity=40dea87d-8646-11e6-9066-549f350fcb0c&arrivalCity=40d90d0f-8646-11e6-9066-549f350fcb0c&rideDate=14.01.2027&adult=1&_locale=en",
+         "transfer": null
+        }
+       ]
+      }
+     ]
     },
     {
-     "out": "2027-01-14",
-     "back": "2027-01-18",
-     "total": 143.87
-    },
-    {
-     "out": "2027-01-14",
-     "back": "2027-01-19",
-     "total": 243.88
-    },
-    {
-     "out": "2027-01-15",
-     "back": "2027-01-17",
-     "total": 192.25
-    },
-    {
-     "out": "2027-01-15",
-     "back": "2027-01-18",
-     "total": 87.74
-    },
-    {
-     "out": "2027-01-15",
-     "back": "2027-01-19",
-     "total": 187.75
-    },
-    {
-     "out": "2027-01-16",
-     "back": "2027-01-17",
-     "total": 228.38
-    },
-    {
-     "out": "2027-01-16",
-     "back": "2027-01-18",
-     "total": 123.87
-    },
-    {
-     "out": "2027-01-16",
-     "back": "2027-01-19",
-     "total": 223.88
+     "day": "2027-01-16",
+     "options": [
+      {
+       "mode": "bus",
+       "airport": null,
+       "airportName": null,
+       "total": 31.38,
+       "minutes": 675,
+       "steps": [
+        {
+         "kind": "bus",
+         "from": "Zagreb",
+         "to": "Nuremberg",
+         "dep": "2027-01-16T10:15",
+         "arr": "2027-01-16T21:30",
+         "minutes": 675,
+         "price": 31.38,
+         "changes": 0,
+         "url": "https://shop.flixbus.com/search?departureCity=40dea87d-8646-11e6-9066-549f350fcb0c&arrivalCity=40d90d0f-8646-11e6-9066-549f350fcb0c&rideDate=16.01.2027&adult=1&_locale=en",
+         "transfer": null
+        }
+       ]
+      },
+      {
+       "mode": "bus",
+       "airport": null,
+       "airportName": null,
+       "total": 36.38,
+       "minutes": 580,
+       "steps": [
+        {
+         "kind": "bus",
+         "from": "Zagreb",
+         "to": "Nuremberg",
+         "dep": "2027-01-15T19:15",
+         "arr": "2027-01-16T04:55",
+         "minutes": 580,
+         "price": 36.38,
+         "changes": 0,
+         "url": "https://shop.flixbus.com/search?departureCity=40dea87d-8646-11e6-9066-549f350fcb0c&arrivalCity=40d90d0f-8646-11e6-9066-549f350fcb0c&rideDate=15.01.2027&adult=1&_locale=en",
+         "transfer": null
+        }
+       ]
+      }
+     ]
     }
    ],
-   "warnings": [
-    "Flight search VCE→NUE failed: Kiwi search error: Something went wrong.",
-    "Flight search TSF→NUE failed: Kiwi search error: Something went wrong.",
-    "Flight search VIE→NUE failed: Kiwi search error: Something went wrong.",
-    "Flight search BUD→NUE failed: Kiwi search error: Something went wrong.",
-    "Flight search BTS→NUE failed: Kiwi search error: Something went wrong.",
-    "Flight search BEG→NUE failed: Kiwi search error: Something went wrong.",
-    "Flight search ZAD→NUE failed: Kiwi search error: Something went wrong.",
-    "Flight search SPU→NUE failed: Kiwi search error: Something went wrong.",
-    "Flight search OSI→NUE failed: Kiwi search error: Something went wrong.",
-    "Flight search NUE→ZAG failed: Kiwi search error: Something went wrong.",
-    "Flight search NUE→GRZ failed: Kiwi search error: Something went wrong.",
-    "Flight search NUE→TRS failed: Kiwi search error: Something went wrong.",
-    "Flight search NUE→TSF failed: Kiwi search error: Something went wrong.",
-    "Flight search NUE→VCE failed: Kiwi search error: Something went wrong.",
-    "Flight search NUE→BTS failed: Kiwi search error: Something went wrong.",
-    "Flight search NUE→BEG failed: Kiwi search error: Something went wrong.",
-    "Flight search NUE→BUD failed: Kiwi search error: Something went wrong.",
-    "Flight search NUE→ZAD failed: Kiwi search error: Something went wrong.",
-    "Flight search NUE→SPU failed: Kiwi search error: Something went wrong.",
-    "Flight search NUE→OSI failed: Kiwi search error: Something went wrong.",
-    "Flight search NUE→VIE failed: Kiwi search error: Something went wrong.",
-    "Flight search Europe→ZAG under €50 failed: Kiwi search error: Something went wrong.",
-    "Flight search ZAG→Europe under €50 failed: Kiwi search error: Something went wrong."
+   "home": [
+    {
+     "day": "2027-01-17",
+     "options": [
+      {
+       "mode": "bus",
+       "airport": null,
+       "airportName": null,
+       "total": 29.38,
+       "minutes": 660,
+       "steps": [
+        {
+         "kind": "bus",
+         "from": "Nuremberg",
+         "to": "Zagreb",
+         "dep": "2027-01-17T07:30",
+         "arr": "2027-01-17T18:30",
+         "minutes": 660,
+         "price": 29.38,
+         "changes": 0,
+         "url": "https://shop.flixbus.com/search?departureCity=40d90d0f-8646-11e6-9066-549f350fcb0c&arrivalCity=40dea87d-8646-11e6-9066-549f350fcb0c&rideDate=17.01.2027&adult=1&_locale=en",
+         "transfer": null
+        }
+       ]
+      },
+      {
+       "mode": "bus",
+       "airport": null,
+       "airportName": null,
+       "total": 34.38,
+       "minutes": 560,
+       "steps": [
+        {
+         "kind": "bus",
+         "from": "Nuremberg",
+         "to": "Zagreb",
+         "dep": "2027-01-17T23:30",
+         "arr": "2027-01-18T08:50",
+         "minutes": 560,
+         "price": 34.38,
+         "changes": 0,
+         "url": "https://shop.flixbus.com/search?departureCity=40d90d0f-8646-11e6-9066-549f350fcb0c&arrivalCity=40dea87d-8646-11e6-9066-549f350fcb0c&rideDate=17.01.2027&adult=1&_locale=en",
+         "transfer": null
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "day": "2027-01-18",
+     "options": [
+      {
+       "mode": "bus",
+       "airport": null,
+       "airportName": null,
+       "total": 27.88,
+       "minutes": 660,
+       "steps": [
+        {
+         "kind": "bus",
+         "from": "Nuremberg",
+         "to": "Zagreb",
+         "dep": "2027-01-18T07:30",
+         "arr": "2027-01-18T18:30",
+         "minutes": 660,
+         "price": 27.88,
+         "changes": 0,
+         "url": "https://shop.flixbus.com/search?departureCity=40d90d0f-8646-11e6-9066-549f350fcb0c&arrivalCity=40dea87d-8646-11e6-9066-549f350fcb0c&rideDate=18.01.2027&adult=1&_locale=en",
+         "transfer": null
+        }
+       ]
+      },
+      {
+       "mode": "bus",
+       "airport": null,
+       "airportName": null,
+       "total": 31.38,
+       "minutes": 560,
+       "steps": [
+        {
+         "kind": "bus",
+         "from": "Nuremberg",
+         "to": "Zagreb",
+         "dep": "2027-01-18T23:30",
+         "arr": "2027-01-19T08:50",
+         "minutes": 560,
+         "price": 31.38,
+         "changes": 0,
+         "url": "https://shop.flixbus.com/search?departureCity=40d90d0f-8646-11e6-9066-549f350fcb0c&arrivalCity=40dea87d-8646-11e6-9066-549f350fcb0c&rideDate=18.01.2027&adult=1&_locale=en",
+         "transfer": null
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "day": "2027-01-19",
+     "options": [
+      {
+       "mode": "bus",
+       "airport": null,
+       "airportName": null,
+       "total": 26.88,
+       "minutes": 690,
+       "steps": [
+        {
+         "kind": "bus",
+         "from": "Nuremberg",
+         "to": "Zagreb",
+         "dep": "2027-01-19T16:15",
+         "arr": "2027-01-20T03:45",
+         "minutes": 690,
+         "price": 26.88,
+         "changes": 0,
+         "url": "https://shop.flixbus.com/search?departureCity=40d90d0f-8646-11e6-9066-549f350fcb0c&arrivalCity=40dea87d-8646-11e6-9066-549f350fcb0c&rideDate=19.01.2027&adult=1&_locale=en",
+         "transfer": null
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "day": "2027-01-20",
+     "options": [
+      {
+       "mode": "bus",
+       "airport": null,
+       "airportName": null,
+       "total": 30.38,
+       "minutes": 560,
+       "steps": [
+        {
+         "kind": "bus",
+         "from": "Nuremberg",
+         "to": "Zagreb",
+         "dep": "2027-01-20T23:30",
+         "arr": "2027-01-21T08:50",
+         "minutes": 560,
+         "price": 30.38,
+         "changes": 0,
+         "url": "https://shop.flixbus.com/search?departureCity=40d90d0f-8646-11e6-9066-549f350fcb0c&arrivalCity=40dea87d-8646-11e6-9066-549f350fcb0c&rideDate=20.01.2027&adult=1&_locale=en",
+         "transfer": null
+        }
+       ]
+      }
+     ]
+    }
    ]
   }
  }

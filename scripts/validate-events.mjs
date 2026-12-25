@@ -178,6 +178,27 @@ if (stateFile) {
   }
 }
 
+// One day of travel: { day, options: [{ total, minutes, steps }] }. Every ticket needs a real price (an airline
+// that doesn't know a fare may send 0), and the steps have to add up to the total.
+const LOCAL_TIME = /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}$/; // the clock where it happens, so no offset
+function checkDay(at, d) {
+  if (parseWhen(d?.day)?.timed !== false || !Array.isArray(d.options)) return fail(at, "every day needs a date and a list of options");
+  d.options.forEach((o, i) => {
+    const where = `${at} ${d.day} option ${i + 1}`;
+    if (typeof o?.total !== "number" || typeof o.minutes !== "number" || !Array.isArray(o.steps)) {
+      return fail(where, "needs a numeric total and minutes, and a list of steps");
+    }
+    const rides = o.steps.filter((s) => s.kind !== "transfer");
+    if (!rides.length) fail(where, "has no bus or flight");
+    for (const s of rides) {
+      if (!(s.price > 0)) fail(where, `the ${s.kind} from ${s.from} has no real price`);
+      if (!LOCAL_TIME.test(s.dep) || !LOCAL_TIME.test(s.arr)) fail(where, `the ${s.kind} from ${s.from} needs dep and arr times`);
+    }
+    const sum = o.steps.reduce((n, s) => n + (s.price || 0) + (s.transfer?.price || 0), 0);
+    if (Math.abs(sum - o.total) > 0.02) fail(where, `the steps add up to ${sum.toFixed(2)}, not ${o.total}`);
+  });
+}
+
 // Travel prices written by the routine (zagflights events). Optional.
 const warnings = [];
 if (flightsFile && existsSync(flightsFile)) {
@@ -190,11 +211,9 @@ if (flightsFile && existsSync(flightsFile)) {
       for (const [id, entry] of Object.entries(fl.events)) {
         const at = `${flightsFile} events.${id}`;
         if (!ids.has(id)) warnings.push(`${at}: no event with this id (it is dropped on the next price refresh)`);
-        if (!entry || typeof entry !== "object" || !Array.isArray(entry.best)) fail(at, "best must be a list of trips");
-        else if (!entry.best.every((t) => t && typeof t.total === "number" && t.out && t.back)) fail(at, "every trip needs a numeric total, out and back");
-        const alt = entry?.alternative;
-        if (alt != null && !(typeof alt.total === "number" && alt.out && alt.back && Number.isInteger(alt.arriveShift) && Number.isInteger(alt.leaveShift))) {
-          fail(at, "alternative needs a numeric total, out, back, arriveShift and leaveShift");
+        for (const way of ["there", "home"]) {
+          if (!Array.isArray(entry?.[way])) { fail(at, `${way} must be a list of days`); continue; }
+          for (const d of entry[way]) checkDay(`${at}.${way}`, d);
         }
       }
       checkStrings(flightsFile, fl);
