@@ -17,7 +17,6 @@ A public month calendar of BEST International events and application deadlines. 
 | `data/flights.json` | The ways from Zagreb to each upcoming event and back, day by day; written by zagflights, never by hand |
 | `scripts/validate-events.mjs` | Checks the data files; the routine runs it before every push |
 | `.claude/skills/sync-events/` | The steps the nightly routine follows |
-| `.github/workflows/prices.yml` | The earlier price job on GitHub, being replaced by the nightly routine |
 | `designs/` | The first design round, with three layout options and sample data |
 
 ## Turning the site on
