@@ -6,7 +6,7 @@ A public month calendar of BEST International events and application deadlines. 
 
 1. **Emails arrive** in Gmail from the BEST Zagreb international list (subject `[BEST International]`). Local `[BEST Active]` emails are not included.
 2. **Every night at midnight, a Claude routine** reads the new international emails through the Gmail connector. It pulls out each event's dates, place, type and a short description, and saves them in `data/events.json`. The full instructions are in `.claude/skills/sync-events/SKILL.md`.
-3. **A GitHub Actions workflow prices the trip** from Zagreb to each upcoming event abroad and saves it in `data/flights.json` (see [Travel prices](#travel-prices)). It runs every night, and again whenever the routine changes `events.json`.
+3. **The same routine then prices the trip** from Zagreb to each upcoming event abroad, for every day you could travel, and saves it in `data/flights.json` (see [Travel prices](#travel-prices)).
 4. **GitHub Pages** republishes the site. `index.html` loads `data/events.json` and draws the month grid. An open page also reloads the data every 10 minutes.
 
 | Path | What it is |
@@ -14,10 +14,10 @@ A public month calendar of BEST International events and application deadlines. 
 | `index.html`, `assets/` | The site: month grid, type filters, list of the selected day's events, event details |
 | `data/events.json` | All events, in the shape described below |
 | `data/sync-state.json` | Which emails have already been read, so none is processed twice, and when Gmail was last checked (the site shows it) |
-| `data/flights.json` | The cheapest trips from Zagreb to each upcoming event; written by the workflow, never by hand |
+| `data/flights.json` | The ways from Zagreb to each upcoming event and back, day by day; written by zagflights, never by hand |
 | `scripts/validate-events.mjs` | Checks the data files; the routine runs it before every push |
 | `.claude/skills/sync-events/` | The steps the nightly routine follows |
-| `.github/workflows/prices.yml` | The travel-price workflow |
+| `.github/workflows/prices.yml` | The earlier price job on GitHub, being replaced by the nightly routine |
 | `designs/` | The first design round, with three layout options and sample data |
 
 ## Turning the site on
@@ -78,6 +78,6 @@ Each upcoming event abroad shows how to get there from Zagreb and back, with a p
   - cheap first flights out of Zagreb.
   Every airport and every day is searched on its own. The way out and the way back are priced separately, so you can fly into one airport and out of another.
 - **Which events:** in-person events with an `airports` list (bus + flight) or a `bus` city (FlixBus alone, for places an easy bus ride from Zagreb such as Ljubljana, Budapest, Graz, Vienna, Trieste or Belgrade). The routine fills in one of the two when it adds an event.
-- **How fresh:** every night the workflow re-prices each event whose prices are older than 20 hours, so every event is re-checked once a day. New or changed events are priced as soon as the routine adds them. The site shows when each price was checked. To refresh by hand, open the repo's **Actions** tab, pick **Travel prices** and press **Run workflow**.
+- **How fresh:** after the emails, the nightly routine re-prices each event whose prices are older than 20 hours, and any that are new or changed. The site shows when each price was checked. GitHub Actions isn't a good place for this: Kiwi stops answering GitHub's shared addresses after about ten searches. If a search fails, the last good prices stay for up to three days.
 
 Prices are snapshots for one person with a small bag. Every bus and flight is a separate ticket, so check the booking page before you buy, and leave time between connections.
