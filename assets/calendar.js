@@ -596,6 +596,11 @@ function fmtReceived(r) {
    with any way home that leaves after you've arrived. */
 const euro = (n) => "€" + (Math.round(n * 100) / 100).toFixed(2).replace(/\.00$/, "");
 const SELLER = { ryanair: "Ryanair", wizz: "Wizz Air", easyjet: "easyJet", kiwi: "Kiwi.com" };
+const AIRLINE_SITE = { // airlines whose own prices we can't look up
+  "Pegasus": "https://www.flypgs.com/", "Volotea": "https://www.volotea.com/en/", "Vueling": "https://www.vueling.com/en",
+  "Croatia Airlines": "https://www.croatiaairlines.com/", "Air Serbia": "https://www.airserbia.com/", "Turkish Airlines": "https://www.turkishairlines.com/",
+  "Aeroitalia": "https://www.aeroitalia.com/", "Air France": "https://www.airfrance.com/", "Lufthansa": "https://www.lufthansa.com/", "Austrian Airlines": "https://www.austrian.com/",
+};
 const wall = (w) => w.day * 1440 + w.min;
 const timedSteps = (leg) =>
   (leg?.steps || []).filter((s) => s.kind !== "transfer")
@@ -704,6 +709,15 @@ function howText(leg, way) { // "bus, then flight from Venice"
   if (!bus) return flight;
   return way === "there" ? `bus, then ${flight} from ${leg.airportName}` : `${flight} to ${leg.airportName}, then bus`;
 }
+/* Kiwi often charges a little more than the airline, so its flights point to the airline's own site too.
+   Not for Ryanair, Wizz Air and easyJet (the price finder already took the cheaper of the two), nor when
+   two airlines are combined (only Kiwi sells those as one booking). */
+function ownSiteHtml(s) {
+  const [name, other] = new Set(s.carriers || []);
+  if (!name || other || (s.source && s.source !== "kiwi") || /^(Ryanair|Wizz|easyJet)/i.test(name)) return "";
+  const words = `${esc(name)}${/Airlines$/.test(name) ? "'" : "'s"} own site`, site = AIRLINE_SITE[name];
+  return `<small class="own">Often a few euros cheaper on ${site ? `<a href="${site}" target="_blank" rel="noopener">${words}</a>` : words}</small>`;
+}
 function stepHtml(s, days) {
   const flight = s.kind === "flight", a = parseWhen(s.dep), b = parseWhen(s.arr);
   if (!a || !b) return "";
@@ -724,6 +738,7 @@ function stepHtml(s, days) {
       <small>${esc(by.filter(Boolean).join(", "))}</small>
     </div>
     ${url ? `<a class="book" href="${esc(url.href)}" target="_blank" rel="noopener" aria-label="Book the ${flight ? "flight" : "bus"}, ${euro(s.price)}, opens ${esc(flight ? seller : "FlixBus")}">Book ${euro(s.price)}</a>` : `<span class="st-p">${euro(s.price)}</span>`}
+    ${flight ? ownSiteHtml(s) : ""}
   </li>`;
 }
 function groundHtml(text, minutes, price) {
