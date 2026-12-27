@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T00:06+01:00",
+ "updatedAt": "2026-12-28T00:06+01:00",
  "origin": "Zagreb",
  "events": {
   "g-1a1029406d87e7fc-1": {
@@ -8,7 +8,7 @@
    "out": "2026-12-29",
    "back": "2026-12-31",
    "format": 4,
-   "searchedAt": "2026-12-27T00:05+01:00",
+   "searchedAt": "2026-12-28T00:04+01:00",
    "there": [
     {
      "day": "2026-12-27",
@@ -16,128 +16,7 @@
     },
     {
      "day": "2026-12-28",
-     "options": [
-      {
-       "mode": "fly",
-       "airport": "TRS",
-       "airportName": "Trieste",
-       "total": 208.88,
-       "minutes": 1115,
-       "steps": [
-        {
-         "kind": "bus",
-         "from": "Zagreb",
-         "to": "Trieste (Autostazione)",
-         "dep": "2026-12-27T20:40",
-         "arr": "2026-12-28T00:45",
-         "minutes": 245,
-         "price": 30.88,
-         "changes": 0,
-         "url": "https://shop.flixbus.com/search?departureCity=40dea87d-8646-11e6-9066-549f350fcb0c&arrivalCity=40de9f2f-8646-11e6-9066-549f350fcb0c&rideDate=27.12.2026&adult=1&_locale=en",
-         "transfer": {
-          "minutes": 50,
-          "price": 5
-         }
-        },
-        {
-         "kind": "flight",
-         "hop": false,
-         "from": "TRS",
-         "to": "SAW",
-         "fromName": "Trieste – Friuli Venezia Giulia",
-         "toName": "Sabiha Gökçen International",
-         "fromCity": "Trieste",
-         "toCity": "Istanbul",
-         "dep": "2026-12-28T08:05",
-         "arr": "2026-12-28T17:15",
-         "approxArrival": false,
-         "minutes": 430,
-         "price": 173.0,
-         "carriers": [
-          "Ryanair",
-          "AJet"
-         ],
-         "via": [
-          "TIA"
-         ],
-         "parts": [
-          {
-           "from": "TRS",
-           "to": "TIA",
-           "fromName": "Trieste – Friuli Venezia Giulia",
-           "toName": "Tirana International Airport Nënë Tereza",
-           "fromCity": "Trieste",
-           "toCity": "Tirana",
-           "dep": "2026-12-28T08:05",
-           "arr": "2026-12-28T09:40",
-           "minutes": 95,
-           "carrier": "Ryanair"
-          },
-          {
-           "from": "TIA",
-           "to": "SAW",
-           "fromName": "Tirana International Airport Nënë Tereza",
-           "toName": "Sabiha Gökçen International",
-           "fromCity": "Tirana",
-           "toCity": "Istanbul",
-           "dep": "2026-12-28T13:30",
-           "arr": "2026-12-28T17:15",
-           "minutes": 105,
-           "carrier": "AJet"
-          }
-         ],
-         "source": "kiwi",
-         "url": "https://kiwi.com/u/tm2vg2ty7p"
-        }
-       ]
-      },
-      {
-       "mode": "fly",
-       "airport": "BUD",
-       "airportName": "Budapest",
-       "total": 255.38,
-       "minutes": 850,
-       "steps": [
-        {
-         "kind": "bus",
-         "from": "Zagreb",
-         "to": "Budapest Népliget",
-         "dep": "2026-12-27T17:05",
-         "arr": "2026-12-27T21:25",
-         "minutes": 260,
-         "price": 44.38,
-         "changes": 0,
-         "url": "https://shop.flixbus.com/search?departureCity=40dea87d-8646-11e6-9066-549f350fcb0c&arrivalCity=40de6527-8646-11e6-9066-549f350fcb0c&rideDate=27.12.2026&adult=1&_locale=en",
-         "transfer": {
-          "minutes": 60,
-          "price": 6
-         }
-        },
-        {
-         "kind": "flight",
-         "hop": false,
-         "from": "BUD",
-         "to": "IST",
-         "fromName": "Budapest Ferenc Liszt International",
-         "toName": "Istanbul Airport",
-         "fromCity": "Budapest",
-         "toCity": "Istanbul",
-         "dep": "2026-12-28T05:00",
-         "arr": "2026-12-28T09:15",
-         "approxArrival": false,
-         "minutes": 135,
-         "price": 205.0,
-         "carriers": [
-          "Wizz Air"
-         ],
-         "via": [],
-         "parts": [],
-         "source": "kiwi",
-         "url": "https://kiwi.com/u/mjgumtmdr6"
-        }
-       ]
-      }
-     ]
+     "options": []
     },
     {
      "day": "2026-12-29",
@@ -146,7 +25,7 @@
        "mode": "fly",
        "airport": "ZAG",
        "airportName": "Zagreb",
-       "total": 169.0,
+       "total": 176.0,
        "minutes": 130,
        "steps": [
         {
@@ -168,14 +47,14 @@
          "arr": "2026-12-29T13:40",
          "approxArrival": false,
          "minutes": 130,
-         "price": 161.0,
+         "price": 168.0,
          "carriers": [
           "Pegasus"
          ],
          "via": [],
          "parts": [],
          "source": "kiwi",
-         "url": "https://kiwi.com/u/k29mnpxqjs"
+         "url": "https://kiwi.com/u/g23zwj85s7"
         }
        ]
       }
@@ -188,7 +67,7 @@
        "mode": "fly",
        "airport": "LJU",
        "airportName": "Ljubljana",
-       "total": 148.38,
+       "total": 152.38,
        "minutes": 455,
        "steps": [
         {
@@ -198,7 +77,7 @@
          "dep": "2026-12-30T07:15",
          "arr": "2026-12-30T09:36",
          "minutes": 141,
-         "price": 21.38,
+         "price": 25.38,
          "changes": 0,
          "url": "https://shop.flixbus.com/search?departureCity=40dea87d-8646-11e6-9066-549f350fcb0c&arrivalCity=40de8044-8646-11e6-9066-549f350fcb0c&rideDate=30.12.2026&adult=1&_locale=en",
          "transfer": {
@@ -226,7 +105,7 @@
          "via": [],
          "parts": [],
          "source": "kiwi",
-         "url": "https://kiwi.com/u/4djgh5znvg"
+         "url": "https://kiwi.com/u/kyq22pjj9t"
         }
        ]
       }
@@ -241,7 +120,7 @@
        "mode": "fly",
        "airport": "LJU",
        "airportName": "Ljubljana",
-       "total": 112.38,
+       "total": 111.38,
        "minutes": 690,
        "steps": [
         {
@@ -264,7 +143,7 @@
          "via": [],
          "parts": [],
          "source": "kiwi",
-         "url": "https://kiwi.com/u/sts6dzj5k5"
+         "url": "https://kiwi.com/u/kfqxdvnkzb"
         },
         {
          "kind": "bus",
@@ -273,7 +152,7 @@
          "dep": "2026-12-30T18:45",
          "arr": "2026-12-30T21:00",
          "minutes": 135,
-         "price": 19.38,
+         "price": 18.38,
          "changes": 0,
          "url": "https://shop.flixbus.com/search?departureCity=40de8044-8646-11e6-9066-549f350fcb0c&arrivalCity=40dea87d-8646-11e6-9066-549f350fcb0c&rideDate=30.12.2026&adult=1&_locale=en",
          "transfer": {
@@ -287,7 +166,7 @@
        "mode": "fly",
        "airport": "BUD",
        "airportName": "Budapest",
-       "total": 126.37,
+       "total": 136.37,
        "minutes": 535,
        "steps": [
         {
@@ -303,7 +182,7 @@
          "arr": "2026-12-30T10:00",
          "approxArrival": false,
          "minutes": 125,
-         "price": 79.99,
+         "price": 89.99,
          "carriers": [
           "Wizz Air"
          ],
@@ -338,7 +217,7 @@
        "mode": "fly",
        "airport": "ZAG",
        "airportName": "Zagreb",
-       "total": 102.0,
+       "total": 100.0,
        "minutes": 130,
        "steps": [
         {
@@ -354,14 +233,14 @@
          "arr": "2026-12-31T14:00",
          "approxArrival": false,
          "minutes": 130,
-         "price": 94.0,
+         "price": 92.0,
          "carriers": [
           "Pegasus"
          ],
          "via": [],
          "parts": [],
          "source": "kiwi",
-         "url": "https://kiwi.com/u/dpr3hr93n2"
+         "url": "https://kiwi.com/u/5qcxzzj9fh"
         },
         {
          "kind": "transfer",
@@ -380,8 +259,8 @@
        "mode": "fly",
        "airport": "BUD",
        "airportName": "Budapest",
-       "total": 126.37,
-       "minutes": 535,
+       "total": 125.37,
+       "minutes": 725,
        "steps": [
         {
          "kind": "flight",
@@ -407,10 +286,56 @@
         },
         {
          "kind": "bus",
+         "from": "Budapest Mexikói út",
+         "to": "Zagreb",
+         "dep": "2027-01-01T14:25",
+         "arr": "2027-01-01T20:00",
+         "minutes": 335,
+         "price": 39.38,
+         "changes": 0,
+         "url": "https://shop.flixbus.com/search?departureCity=40de6527-8646-11e6-9066-549f350fcb0c&arrivalCity=40dea87d-8646-11e6-9066-549f350fcb0c&rideDate=01.01.2027&adult=1&_locale=en",
+         "transfer": {
+          "minutes": 60,
+          "price": 6
+         }
+        }
+       ]
+      },
+      {
+       "mode": "fly",
+       "airport": "BUD",
+       "airportName": "Budapest",
+       "total": 153.38,
+       "minutes": 605,
+       "steps": [
+        {
+         "kind": "flight",
+         "hop": false,
+         "from": "SAW",
+         "to": "BUD",
+         "fromName": "Sabiha Gökçen International",
+         "toName": "Budapest Ferenc Liszt International",
+         "fromCity": "Istanbul",
+         "toCity": "Budapest",
+         "dep": "2027-01-01T14:10",
+         "arr": "2027-01-01T14:15",
+         "approxArrival": false,
+         "minutes": 125,
+         "price": 107.0,
+         "carriers": [
+          "Pegasus"
+         ],
+         "via": [],
+         "parts": [],
+         "source": "kiwi",
+         "url": "https://kiwi.com/u/zv7cjtwt9w"
+        },
+        {
+         "kind": "bus",
          "from": "Budapest Népliget",
          "to": "Zagreb",
-         "dep": "2027-01-01T12:30",
-         "arr": "2027-01-01T16:50",
+         "dep": "2027-01-01T17:55",
+         "arr": "2027-01-01T22:15",
          "minutes": 260,
          "price": 40.38,
          "changes": 0,
@@ -454,7 +379,7 @@
          "via": [],
          "parts": [],
          "source": "kiwi",
-         "url": "https://kiwi.com/u/gs5zck97v9"
+         "url": "https://kiwi.com/u/hjbbcgp894"
         },
         {
          "kind": "transfer",
@@ -474,7 +399,7 @@
    "out": "2027-04-14",
    "back": "2027-04-18",
    "format": 4,
-   "searchedAt": "2026-12-27T00:06+01:00",
+   "searchedAt": "2026-12-28T00:06+01:00",
    "there": [
     {
      "day": "2027-04-12",
@@ -530,7 +455,7 @@
        "airport": "ZAG",
        "airportName": "Zagreb",
        "total": 97.0,
-       "minutes": 375,
+       "minutes": 360,
        "steps": [
         {
          "kind": "transfer",
@@ -548,13 +473,13 @@
          "fromCity": "Zagreb",
          "toCity": "Lyon",
          "dep": "2027-04-12T09:05",
-         "arr": "2027-04-12T15:20",
+         "arr": "2027-04-12T15:05",
          "approxArrival": false,
-         "minutes": 375,
+         "minutes": 360,
          "price": 89.0,
          "carriers": [
           "Ryanair",
-          "Volotea"
+          "easyJet"
          ],
          "via": [
           "PMI"
@@ -579,14 +504,14 @@
            "toName": "Lyon–Saint-Exupéry",
            "fromCity": "Palma, Majorca",
            "toCity": "Lyon",
-           "dep": "2027-04-12T13:45",
-           "arr": "2027-04-12T15:20",
+           "dep": "2027-04-12T13:30",
+           "arr": "2027-04-12T15:05",
            "minutes": 95,
-           "carrier": "Volotea"
+           "carrier": "easyJet"
           }
          ],
          "source": "kiwi",
-         "url": "https://kiwi.com/u/ss8ubs67h7"
+         "url": "https://kiwi.com/u/9xqjtjbyrm"
         }
        ]
       }
@@ -637,7 +562,7 @@
          "via": [],
          "parts": [],
          "source": "kiwi",
-         "url": "https://kiwi.com/u/brt6p5vyhd"
+         "url": "https://kiwi.com/u/q4z8mvrj8f"
         }
        ]
       },
@@ -702,7 +627,7 @@
           }
          ],
          "source": "kiwi",
-         "url": "https://kiwi.com/u/d53cggndvy"
+         "url": "https://kiwi.com/u/nnmjx8y2dt"
         }
        ]
       }
@@ -765,7 +690,7 @@
          "via": [],
          "parts": [],
          "source": "kiwi",
-         "url": "https://kiwi.com/u/u7zpsrqwt3"
+         "url": "https://kiwi.com/u/s4vxzmrzpg"
         },
         {
          "kind": "flight",
@@ -815,7 +740,7 @@
           }
          ],
          "source": "kiwi",
-         "url": "https://kiwi.com/u/v695vh2wyk"
+         "url": "https://kiwi.com/u/tjmcc89vum"
         }
        ]
       },
@@ -823,7 +748,7 @@
        "mode": "fly",
        "airport": "MLA",
        "airportName": "Malta International",
-       "total": 158.0,
+       "total": 157.0,
        "minutes": 640,
        "steps": [
         {
@@ -852,7 +777,7 @@
          "via": [],
          "parts": [],
          "source": "kiwi",
-         "url": "https://kiwi.com/u/48dxkmqb8g"
+         "url": "https://kiwi.com/u/p88szm2x76"
         },
         {
          "kind": "flight",
@@ -867,14 +792,14 @@
          "arr": "2027-04-14T20:55",
          "approxArrival": false,
          "minutes": 140,
-         "price": 102.0,
+         "price": 101.0,
          "carriers": [
           "Air France"
          ],
          "via": [],
          "parts": [],
          "source": "kiwi",
-         "url": "https://kiwi.com/u/dqpqq96327"
+         "url": "https://kiwi.com/u/psqhzfxxdh"
         }
        ]
       }
@@ -925,7 +850,7 @@
          "via": [],
          "parts": [],
          "source": "kiwi",
-         "url": "https://kiwi.com/u/3nkufhpc8k"
+         "url": "https://kiwi.com/u/8wfmdnutuw"
         }
        ]
       },
@@ -933,7 +858,7 @@
        "mode": "fly",
        "airport": "FCO",
        "airportName": "Leonardo da Vinci–Fiumicino Airport",
-       "total": 110.31,
+       "total": 118.65,
        "minutes": 475,
        "steps": [
         {
@@ -955,7 +880,7 @@
          "arr": "2027-04-15T07:10",
          "approxArrival": false,
          "minutes": 85,
-         "price": 33.31,
+         "price": 41.65,
          "carriers": [
           "Ryanair"
          ],
@@ -984,7 +909,7 @@
          "via": [],
          "parts": [],
          "source": "kiwi",
-         "url": "https://kiwi.com/u/bvrdpy2xrq"
+         "url": "https://kiwi.com/u/btmx8cvxzp"
         }
        ]
       }
@@ -1064,7 +989,7 @@
          "via": [],
          "parts": [],
          "source": "kiwi",
-         "url": "https://kiwi.com/u/z2uumbg3wm"
+         "url": "https://kiwi.com/u/wyx9wrk945"
         },
         {
          "kind": "bus",
@@ -1136,7 +1061,7 @@
          "via": [],
          "parts": [],
          "source": "kiwi",
-         "url": "https://kiwi.com/u/g296gcm8u2"
+         "url": "https://kiwi.com/u/vh4vp92sjs"
         },
         {
          "kind": "bus",
@@ -1210,7 +1135,7 @@
           }
          ],
          "source": "kiwi",
-         "url": "https://kiwi.com/u/4bfb2qwvkn"
+         "url": "https://kiwi.com/u/tudnwqrj2g"
         },
         {
          "kind": "transfer",
@@ -1322,7 +1247,7 @@
           }
          ],
          "source": "kiwi",
-         "url": "https://kiwi.com/u/kgkk42fz7q"
+         "url": "https://kiwi.com/u/tvdd6uktpx"
         },
         {
          "kind": "flight",
@@ -1344,7 +1269,7 @@
          "via": [],
          "parts": [],
          "source": "kiwi",
-         "url": "https://kiwi.com/u/5hmu2ypgrr"
+         "url": "https://kiwi.com/u/d9ytyf9wnu"
         },
         {
          "kind": "transfer",
@@ -1386,7 +1311,7 @@
          "via": [],
          "parts": [],
          "source": "kiwi",
-         "url": "https://kiwi.com/u/5sbkus8kj3"
+         "url": "https://kiwi.com/u/ngxyw3nudg"
         },
         {
          "kind": "bus",
@@ -1432,7 +1357,7 @@
          "via": [],
          "parts": [],
          "source": "kiwi",
-         "url": "https://kiwi.com/u/nn2tw6q2mx"
+         "url": "https://kiwi.com/u/9bvc68uqhb"
         },
         {
          "kind": "flight",
@@ -1474,7 +1399,7 @@
    "out": "2027-02-16",
    "back": "2027-02-21",
    "format": 4,
-   "searchedAt": "2026-12-27T00:05+01:00",
+   "searchedAt": "2026-12-28T00:05+01:00",
    "there": [
     {
      "day": "2027-02-14",
@@ -1483,7 +1408,7 @@
        "mode": "bus",
        "airport": null,
        "airportName": null,
-       "total": 24.38,
+       "total": 25.88,
        "minutes": 380,
        "steps": [
         {
@@ -1493,7 +1418,7 @@
          "dep": "2027-02-14T06:30",
          "arr": "2027-02-14T12:50",
          "minutes": 380,
-         "price": 24.38,
+         "price": 25.88,
          "changes": 0,
          "url": "https://shop.flixbus.com/search?departureCity=40dea87d-8646-11e6-9066-549f350fcb0c&arrivalCity=40de54de-8646-11e6-9066-549f350fcb0c&rideDate=14.02.2027&adult=1&_locale=en",
          "transfer": null
@@ -1694,7 +1619,7 @@
    "out": "2027-01-15",
    "back": "2027-01-18",
    "format": 4,
-   "searchedAt": "2026-12-27T00:05+01:00",
+   "searchedAt": "2026-12-28T00:05+01:00",
    "there": [
     {
      "day": "2027-01-13",
@@ -1750,7 +1675,7 @@
        "mode": "bus",
        "airport": null,
        "airportName": null,
-       "total": 30.38,
+       "total": 29.38,
        "minutes": 675,
        "steps": [
         {
@@ -1760,7 +1685,7 @@
          "dep": "2027-01-14T10:15",
          "arr": "2027-01-14T21:30",
          "minutes": 675,
-         "price": 30.38,
+         "price": 29.38,
          "changes": 0,
          "url": "https://shop.flixbus.com/search?departureCity=40dea87d-8646-11e6-9066-549f350fcb0c&arrivalCity=40d90d0f-8646-11e6-9066-549f350fcb0c&rideDate=14.01.2027&adult=1&_locale=en",
          "transfer": null
@@ -1818,7 +1743,7 @@
        "mode": "bus",
        "airport": null,
        "airportName": null,
-       "total": 34.38,
+       "total": 33.38,
        "minutes": 580,
        "steps": [
         {
@@ -1828,7 +1753,7 @@
          "dep": "2027-01-14T19:15",
          "arr": "2027-01-15T04:55",
          "minutes": 580,
-         "price": 34.38,
+         "price": 33.38,
          "changes": 0,
          "url": "https://shop.flixbus.com/search?departureCity=40dea87d-8646-11e6-9066-549f350fcb0c&arrivalCity=40d90d0f-8646-11e6-9066-549f350fcb0c&rideDate=14.01.2027&adult=1&_locale=en",
          "transfer": null
@@ -1914,7 +1839,7 @@
        "mode": "bus",
        "airport": null,
        "airportName": null,
-       "total": 34.38,
+       "total": 35.38,
        "minutes": 560,
        "steps": [
         {
@@ -1924,7 +1849,7 @@
          "dep": "2027-01-17T23:30",
          "arr": "2027-01-18T08:50",
          "minutes": 560,
-         "price": 34.38,
+         "price": 35.38,
          "changes": 0,
          "url": "https://shop.flixbus.com/search?departureCity=40d90d0f-8646-11e6-9066-549f350fcb0c&arrivalCity=40dea87d-8646-11e6-9066-549f350fcb0c&rideDate=17.01.2027&adult=1&_locale=en",
          "transfer": null
@@ -2013,7 +1938,7 @@
        "mode": "bus",
        "airport": null,
        "airportName": null,
-       "total": 30.38,
+       "total": 31.38,
        "minutes": 560,
        "steps": [
         {
@@ -2023,7 +1948,7 @@
          "dep": "2027-01-20T23:30",
          "arr": "2027-01-21T08:50",
          "minutes": 560,
-         "price": 30.38,
+         "price": 31.38,
          "changes": 0,
          "url": "https://shop.flixbus.com/search?departureCity=40d90d0f-8646-11e6-9066-549f350fcb0c&arrivalCity=40dea87d-8646-11e6-9066-549f350fcb0c&rideDate=20.01.2027&adult=1&_locale=en",
          "transfer": null
