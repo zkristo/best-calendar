@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T00:03+01:00",
+  "updatedAt": "2026-12-29T00:04+01:00",
   "events": [
     {
       "id": "g-1a05749f727dd5d2-1",
@@ -2089,6 +2089,23 @@
       }
     },
     {
+      "id": "g-1a2bcdc33d5b3ea1-2",
+      "title": "Sign-up closes: BEST Niš 20th Birthday Party",
+      "tag": "deadline",
+      "start": "2027-01-02",
+      "end": null,
+      "location": null,
+      "url": "https://forms.gle/j4ZcW5racH9QNxzv8",
+      "description": "Sign up with the form for the 20th birthday party of LBG Nis on 9 January. Fee €15; spots are limited.",
+      "status": "confirmed",
+      "source": {
+        "from": "BEST Zagreb International list",
+        "subject": "[BEST International] [Call][BEST Nis] XX BEST Nis Birthday Party Invitation",
+        "receivedAt": "2026-12-28T14:33+01:00",
+        "messageId": "1a2bcdc33d5b3ea1"
+      }
+    },
+    {
       "id": "g-1a2387968af5f072-2",
       "title": "Express interest: CE in Lyon 2027",
       "tag": "deadline",
@@ -2102,6 +2119,32 @@
         "subject": "[BEST International] Fwd: [Call][CE] LBG Lyon is looking for LBGs to do a Cultural Exchange :D !",
         "receivedAt": "2026-12-02T21:36+01:00",
         "messageId": "1a2387968af5f072"
+      }
+    },
+    {
+      "id": "g-1a2bcdc33d5b3ea1-1",
+      "title": "BEST Niš 20th Birthday Party",
+      "tag": "social",
+      "start": "2027-01-09T20:00+01:00",
+      "end": null,
+      "location": {
+        "name": "Restaurant Aleksića Tvrđava",
+        "city": "Niš, Serbia"
+      },
+      "lbg": "Nis",
+      "airports": [
+        "INI",
+        "SOF"
+      ],
+      "url": "https://forms.gle/j4ZcW5racH9QNxzv8",
+      "description": "LBG Nis celebrates its 20th birthday with a formal evening followed by other activities. Fee €15; spots are limited, sign up with the form by 2 January.",
+      "fee": "€15",
+      "status": "confirmed",
+      "source": {
+        "from": "BEST Zagreb International list",
+        "subject": "[BEST International] [Call][BEST Nis] XX BEST Nis Birthday Party Invitation",
+        "receivedAt": "2026-12-28T14:33+01:00",
+        "messageId": "1a2bcdc33d5b3ea1"
       }
     },
     {
