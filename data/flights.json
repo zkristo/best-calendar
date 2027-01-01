@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T00:06+01:00",
+ "updatedAt": "2027-01-02T00:10+01:00",
  "origin": "Zagreb",
  "events": {
   "g-1a2387968af5f072-1": {
@@ -8,7 +8,7 @@
    "out": "2027-04-14",
    "back": "2027-04-18",
    "format": 4,
-   "searchedAt": "2027-01-01T00:06+01:00",
+   "searchedAt": "2027-01-02T00:10+01:00",
    "there": [
     {
      "day": "2027-04-12",
@@ -63,7 +63,7 @@
        "mode": "fly",
        "airport": "ZAG",
        "airportName": "Zagreb",
-       "total": 93.0,
+       "total": 97.0,
        "minutes": 360,
        "steps": [
         {
@@ -85,7 +85,7 @@
          "arr": "2027-04-12T15:05",
          "approxArrival": false,
          "minutes": 360,
-         "price": 85.0,
+         "price": 89.0,
          "carriers": [
           "Ryanair",
           "easyJet"
@@ -120,7 +120,7 @@
           }
          ],
          "source": "kiwi",
-         "url": "https://kiwi.com/u/kznqq4r75q"
+         "url": "https://kiwi.com/u/yj3p5347sw"
         }
        ]
       }
@@ -171,7 +171,7 @@
          "via": [],
          "parts": [],
          "source": "kiwi",
-         "url": "https://kiwi.com/u/4htz96wctg"
+         "url": "https://kiwi.com/u/74bsg6f8nh"
         }
        ]
       },
@@ -236,7 +236,7 @@
           }
          ],
          "source": "kiwi",
-         "url": "https://kiwi.com/u/f6k8ysx6ub"
+         "url": "https://kiwi.com/u/yvbjvh3kkv"
         }
        ]
       }
@@ -270,7 +270,7 @@
        "mode": "fly",
        "airport": "MLA",
        "airportName": "Malta International",
-       "total": 102.99,
+       "total": 103.99,
        "minutes": 870,
        "steps": [
         {
@@ -314,7 +314,7 @@
          "arr": "2027-04-14T22:45",
          "approxArrival": false,
          "minutes": 505,
-         "price": 73.0,
+         "price": 74.0,
          "carriers": [
           "Wizz Air Malta",
           "easyJet"
@@ -349,7 +349,7 @@
           }
          ],
          "source": "kiwi",
-         "url": "https://kiwi.com/u/vhgnm4x8xz"
+         "url": "https://kiwi.com/u/6b6tvz58qs"
         }
        ]
       },
@@ -386,7 +386,7 @@
          "via": [],
          "parts": [],
          "source": "kiwi",
-         "url": "https://kiwi.com/u/5gjfnxgc9s"
+         "url": "https://kiwi.com/u/r3j3pfvg24"
         },
         {
          "kind": "flight",
@@ -408,7 +408,7 @@
          "via": [],
          "parts": [],
          "source": "kiwi",
-         "url": "https://kiwi.com/u/wur96upgnm"
+         "url": "https://kiwi.com/u/d7ru8gwj7k"
         }
        ]
       }
@@ -459,7 +459,7 @@
          "via": [],
          "parts": [],
          "source": "kiwi",
-         "url": "https://kiwi.com/u/sjdzfd49py"
+         "url": "https://kiwi.com/u/sv4s5u6b2s"
         }
        ]
       },
@@ -467,7 +467,7 @@
        "mode": "fly",
        "airport": "FCO",
        "airportName": "Leonardo da Vinci–Fiumicino Airport",
-       "total": 108.8,
+       "total": 115.64,
        "minutes": 475,
        "steps": [
         {
@@ -489,7 +489,7 @@
          "arr": "2027-04-15T07:10",
          "approxArrival": false,
          "minutes": 85,
-         "price": 47.8,
+         "price": 48.64,
          "carriers": [
           "Ryanair"
          ],
@@ -511,14 +511,14 @@
          "arr": "2027-04-15T13:40",
          "approxArrival": false,
          "minutes": 90,
-         "price": 53.0,
+         "price": 59.0,
          "carriers": [
           "Aeroitalia"
          ],
          "via": [],
          "parts": [],
          "source": "kiwi",
-         "url": "https://kiwi.com/u/g92xsp68sy"
+         "url": "https://kiwi.com/u/9n3kqrwj5p"
         }
        ]
       }
@@ -598,7 +598,7 @@
          "via": [],
          "parts": [],
          "source": "kiwi",
-         "url": "https://kiwi.com/u/g7t6vg8q6q"
+         "url": "https://kiwi.com/u/ybsbnhug73"
         },
         {
          "kind": "bus",
@@ -649,7 +649,7 @@
          "via": [],
          "parts": [],
          "source": "kiwi",
-         "url": "https://kiwi.com/u/8kkwzwmbrs"
+         "url": "https://kiwi.com/u/bzz44rcm8p"
         },
         {
          "kind": "bus",
@@ -723,7 +723,7 @@
           }
          ],
          "source": "kiwi",
-         "url": "https://kiwi.com/u/hp2gjw6hs5"
+         "url": "https://kiwi.com/u/wmck882qc4"
         },
         {
          "kind": "transfer",
@@ -835,7 +835,7 @@
           }
          ],
          "source": "kiwi",
-         "url": "https://kiwi.com/u/nqu4nu4q8f"
+         "url": "https://kiwi.com/u/4dwh99rvhz"
         },
         {
          "kind": "flight",
@@ -899,7 +899,7 @@
          "via": [],
          "parts": [],
          "source": "kiwi",
-         "url": "https://kiwi.com/u/p5ppf5cjby"
+         "url": "https://kiwi.com/u/tdc79jzq7q"
         },
         {
          "kind": "bus",
@@ -945,7 +945,7 @@
          "via": [],
          "parts": [],
          "source": "kiwi",
-         "url": "https://kiwi.com/u/66qcwpvkxz"
+         "url": "https://kiwi.com/u/qmfbmk8zzc"
         },
         {
          "kind": "flight",
@@ -987,7 +987,7 @@
    "out": "2027-02-16",
    "back": "2027-02-21",
    "format": 4,
-   "searchedAt": "2027-01-01T00:05+01:00",
+   "searchedAt": "2027-01-02T00:08+01:00",
    "there": [
     {
      "day": "2027-02-14",
@@ -1207,7 +1207,7 @@
    "out": "2027-01-15",
    "back": "2027-01-18",
    "format": 4,
-   "searchedAt": "2027-01-01T00:05+01:00",
+   "searchedAt": "2027-01-02T00:08+01:00",
    "there": [
     {
      "day": "2027-01-13",
@@ -1284,7 +1284,7 @@
        "mode": "bus",
        "airport": null,
        "airportName": null,
-       "total": 33.38,
+       "total": 34.38,
        "minutes": 580,
        "steps": [
         {
@@ -1294,7 +1294,7 @@
          "dep": "2027-01-13T19:15",
          "arr": "2027-01-14T04:55",
          "minutes": 580,
-         "price": 33.38,
+         "price": 34.38,
          "changes": 0,
          "url": "https://shop.flixbus.com/search?departureCity=40dea87d-8646-11e6-9066-549f350fcb0c&arrivalCity=40d90d0f-8646-11e6-9066-549f350fcb0c&rideDate=13.01.2027&adult=1&_locale=en",
          "transfer": null
@@ -1427,7 +1427,7 @@
        "mode": "bus",
        "airport": null,
        "airportName": null,
-       "total": 35.38,
+       "total": 36.38,
        "minutes": 560,
        "steps": [
         {
@@ -1437,7 +1437,7 @@
          "dep": "2027-01-17T23:30",
          "arr": "2027-01-18T08:50",
          "minutes": 560,
-         "price": 35.38,
+         "price": 36.38,
          "changes": 0,
          "url": "https://shop.flixbus.com/search?departureCity=40d90d0f-8646-11e6-9066-549f350fcb0c&arrivalCity=40dea87d-8646-11e6-9066-549f350fcb0c&rideDate=17.01.2027&adult=1&_locale=en",
          "transfer": null
@@ -1553,7 +1553,7 @@
    "out": "2027-01-09",
    "back": "2027-01-09",
    "format": 4,
-   "searchedAt": "2027-01-01T00:04+01:00",
+   "searchedAt": "2027-01-02T00:07+01:00",
    "there": [
     {
      "day": "2027-01-07",
@@ -1583,7 +1583,7 @@
        "mode": "fly",
        "airport": "BUD",
        "airportName": "Budapest",
-       "total": 52.81,
+       "total": 55.5,
        "minutes": 560,
        "steps": [
         {
@@ -1593,7 +1593,7 @@
          "dep": "2027-01-07T07:30",
          "arr": "2027-01-07T12:20",
          "minutes": 290,
-         "price": 24.88,
+         "price": 25.38,
          "changes": 0,
          "url": "https://shop.flixbus.com/search?departureCity=40dea87d-8646-11e6-9066-549f350fcb0c&arrivalCity=40de6527-8646-11e6-9066-549f350fcb0c&rideDate=07.01.2027&adult=1&_locale=en",
          "transfer": {
@@ -1614,7 +1614,7 @@
          "arr": "2027-01-07T17:50",
          "approxArrival": false,
          "minutes": 80,
-         "price": 21.93,
+         "price": 24.12,
          "carriers": [
           "Wizz Air"
          ],
@@ -1655,7 +1655,7 @@
        "mode": "fly",
        "airport": "BUD",
        "airportName": "Budapest",
-       "total": 54.31,
+       "total": 57.0,
        "minutes": 565,
        "steps": [
         {
@@ -1665,7 +1665,7 @@
          "dep": "2027-01-08T07:30",
          "arr": "2027-01-08T12:20",
          "minutes": 290,
-         "price": 26.38,
+         "price": 26.88,
          "changes": 0,
          "url": "https://shop.flixbus.com/search?departureCity=40dea87d-8646-11e6-9066-549f350fcb0c&arrivalCity=40de6527-8646-11e6-9066-549f350fcb0c&rideDate=08.01.2027&adult=1&_locale=en",
          "transfer": {
@@ -1686,7 +1686,7 @@
          "arr": "2027-01-08T17:55",
          "approxArrival": false,
          "minutes": 80,
-         "price": 21.93,
+         "price": 24.12,
          "carriers": [
           "Wizz Air"
          ],
@@ -1799,7 +1799,7 @@
        "mode": "fly",
        "airport": "VIE",
        "airportName": "Vienna",
-       "total": 47.87,
+       "total": 48.37,
        "minutes": 580,
        "steps": [
         {
@@ -1809,7 +1809,7 @@
          "dep": "2027-01-10T03:35",
          "arr": "2027-01-10T09:00",
          "minutes": 325,
-         "price": 24.38,
+         "price": 24.88,
          "changes": 0,
          "url": "https://shop.flixbus.com/search?departureCity=40dea87d-8646-11e6-9066-549f350fcb0c&arrivalCity=40de1f31-8646-11e6-9066-549f350fcb0c&rideDate=10.01.2027&adult=1&_locale=en",
          "transfer": {
@@ -1873,7 +1873,7 @@
        "mode": "fly",
        "airport": "BUD",
        "airportName": "Budapest",
-       "total": 112.37,
+       "total": 102.37,
        "minutes": 520,
        "steps": [
         {
@@ -1889,7 +1889,7 @@
          "arr": "2027-01-08T15:00",
          "approxArrival": false,
          "minutes": 85,
-         "price": 79.99,
+         "price": 69.99,
          "carriers": [
           "Wizz Air"
          ],
@@ -1924,19 +1924,19 @@
        "mode": "bus",
        "airport": null,
        "airportName": null,
-       "total": 58.57,
-       "minutes": 740,
+       "total": 53.51,
+       "minutes": 695,
        "steps": [
         {
          "kind": "bus",
-         "from": "Niš Železnička st.",
+         "from": "Niš AS",
          "to": "Zagreb",
-         "dep": "2027-01-09T17:40",
-         "arr": "2027-01-10T06:00",
-         "minutes": 740,
-         "price": 58.57,
+         "dep": "2027-01-09T01:25",
+         "arr": "2027-01-09T13:00",
+         "minutes": 695,
+         "price": 53.51,
          "changes": 1,
-         "url": "https://shop.flixbus.com/search?departureCity=104463c0-b499-43fe-9a8d-a1deaaedb0fc&arrivalCity=40dea87d-8646-11e6-9066-549f350fcb0c&rideDate=09.01.2027&adult=1&_locale=en",
+         "url": "https://shop.flixbus.com/search?departureCity=104463c0-b499-43fe-9a8d-a1deaaedb0fc&arrivalCity=40dea87d-8646-11e6-9066-549f350fcb0c&rideDate=08.01.2027&adult=1&_locale=en",
          "transfer": null
         }
        ]
@@ -1945,7 +1945,7 @@
        "mode": "fly",
        "airport": "BUD",
        "airportName": "Budapest",
-       "total": 63.87,
+       "total": 61.37,
        "minutes": 560,
        "steps": [
         {
@@ -1961,7 +1961,7 @@
          "arr": "2027-01-09T14:20",
          "approxArrival": false,
          "minutes": 85,
-         "price": 32.99,
+         "price": 29.99,
          "carriers": [
           "Ryanair"
          ],
@@ -1977,7 +1977,7 @@
          "dep": "2027-01-09T17:55",
          "arr": "2027-01-09T22:15",
          "minutes": 260,
-         "price": 24.88,
+         "price": 25.38,
          "changes": 0,
          "url": "https://shop.flixbus.com/search?departureCity=40de6527-8646-11e6-9066-549f350fcb0c&arrivalCity=40dea87d-8646-11e6-9066-549f350fcb0c&rideDate=09.01.2027&adult=1&_locale=en",
          "transfer": {
@@ -2041,7 +2041,7 @@
           }
          ],
          "source": "kiwi",
-         "url": "https://kiwi.com/u/3u2z3hcqfj"
+         "url": "https://kiwi.com/u/2fcygzxtq9"
         },
         {
          "kind": "transfer",
@@ -2060,7 +2060,7 @@
        "mode": "bus",
        "airport": null,
        "airportName": null,
-       "total": 35.38,
+       "total": 36.38,
        "minutes": 760,
        "steps": [
         {
@@ -2070,7 +2070,7 @@
          "dep": "2027-01-10T22:50",
          "arr": "2027-01-11T10:30",
          "minutes": 760,
-         "price": 35.38,
+         "price": 36.38,
          "changes": 0,
          "url": "https://shop.flixbus.com/search?departureCity=40e09335-8646-11e6-9066-549f350fcb0c&arrivalCity=40dea87d-8646-11e6-9066-549f350fcb0c&rideDate=10.01.2027&adult=1&_locale=en",
          "transfer": null
@@ -2081,7 +2081,7 @@
        "mode": "fly",
        "airport": "BUD",
        "airportName": "Budapest",
-       "total": 54.41,
+       "total": 62.87,
        "minutes": 515,
        "steps": [
         {
@@ -2097,7 +2097,7 @@
          "arr": "2027-01-10T12:50",
          "approxArrival": false,
          "minutes": 85,
-         "price": 24.53,
+         "price": 31.99,
          "carriers": [
           "Wizz Air"
          ],
@@ -2113,7 +2113,7 @@
          "dep": "2027-01-10T15:00",
          "arr": "2027-01-10T20:00",
          "minutes": 300,
-         "price": 23.88,
+         "price": 24.88,
          "changes": 0,
          "url": "https://shop.flixbus.com/search?departureCity=40de6527-8646-11e6-9066-549f350fcb0c&arrivalCity=40dea87d-8646-11e6-9066-549f350fcb0c&rideDate=10.01.2027&adult=1&_locale=en",
          "transfer": {
@@ -2153,7 +2153,7 @@
        "mode": "fly",
        "airport": "BUD",
        "airportName": "Budapest",
-       "total": 47.21,
+       "total": 58.37,
        "minutes": 490,
        "steps": [
         {
@@ -2169,7 +2169,7 @@
          "arr": "2027-01-11T15:30",
          "approxArrival": false,
          "minutes": 85,
-         "price": 20.83,
+         "price": 31.99,
          "carriers": [
           "Wizz Air"
          ],
